@@ -1,5 +1,4 @@
-
-DISCLAIMER: we are currently in the process of updating our documentation which we will be working on through to the end of June. An older version of the wiki can be found at [https://code.soundsoftware.ac.uk/projects/beaglert/wiki](https://code.soundsoftware.ac.uk/projects/beaglert/wiki)
+**DISCLAIMER:** we are currently in the process of updating our documentation which we'll be working on through to the end of June. An older version of the wiki can be found at [https://code.soundsoftware.ac.uk/projects/beaglert/wiki](https://code.soundsoftware.ac.uk/projects/beaglert/wiki)
 
 #  Getting started with Bela
 
@@ -57,7 +56,7 @@ If you are running *El Capitan*:
 
 Now you should be ready to go:
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* open a browser and go to http://192.168.7.2, the IDE should show up.
+* open a browser and go to http://192.168.7.2, the IDE should show up. Now go to [Build your first project](#build-your-first-project).
 
 ##### Troubleshooting
 
@@ -66,14 +65,14 @@ In case the IDE is not showing up try the following:
 ![MacNetwork](https://github.com/giuliomoro/bela-core/blob/master/bela-wiki-images/ss_dhcp.png)
 * now set the "Configure IP v4" field to "Using DHCP with manual address" and set the IP address to 192.168.7.1
 * click apply and wait a few seconds, the indicator close to the icon should turn green
-* open a browser and go to http://192.168.7.2, the IDE should show up. Alternatively if you're comfortable with the terminal jump to the [Test ssh connection](#test-ssh-connection) section below to check that everything is working properly.
+* open a browser and go to http://192.168.7.2, the IDE should show up or go to [[Build your first project]]. Alternatively if you're comfortable with the terminal jump to the [Test ssh connection](#test-ssh-connection) section below to check that everything is working properly.
 
 ### Linux users
 
 In you're using Linux everything you need should already be on your machine!
 
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* open a browser and go to http://192.168.7.2, the IDE should show up. 
+* open a browser and go to http://192.168.7.2, the IDE should show up or go to [Build your first project](#build-your-first-project). 
 
 In case it does not (or if it does but you plan to use ssh via the terminal as well) jump to the [Test ssh connection](#test-ssh-connection) section below to check that everything is working properly.
 
@@ -96,7 +95,7 @@ If you're using Windows you'll need to install the following network drivers and
 
 ![MacNetwork](https://github.com/giuliomoro/bela-core/blob/master/bela-wiki-images/win.png)
 
-* Open a browser and go to http://192.168.7.2, the IDE should show up. In case it does not (or if it does but you plan to use ssh as well) jump to the *Test the ssh connection* section below to check that everything is working properly.
+* Open a browser and go to http://192.168.7.2, the IDE should show up or go to [Build your first project](#build-your-first-project). In case it does not (or if it does but you plan to use ssh as well) jump to the *Test the ssh connection* section below to check that everything is working properly.
 
 NOTE: if you're using Windows you will need a toolkit that allows you to use ssh and some other basic shell tools. The shell scripts in this project have been tested with *mingw* http://sourceforge.net/projects/mingw/. Make sure you install also a copy of rsync with it. You will want to note that in order to paste code into the mingw terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
 
@@ -130,4 +129,4 @@ type `yes` and press the return key.
 
 If everything is ok, you will now be displayed the BBB prompt:
 
-`root@bela ~$`
+`root@arm ~$`
