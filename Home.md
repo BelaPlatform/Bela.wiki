@@ -117,7 +117,7 @@ When using the USB network connection, the BBB has a self-assigned IP of 192.168
 
 If you have gone through operating system-specific steps above, you should be able to connect to the beaglebone with 
 
-`$ ssh root/@192.168.7.2`
+`$ ssh root@192.168.7.2`
 
 According to the settings of your ssh client, you might, or might not, be prompted with something along the lines of 
 
@@ -129,4 +129,4 @@ type `yes` and press the return key.
 
 If everything is ok, you will now be displayed the BBB prompt:
 
-`root`arm ~\$`
+`root@arm ~$`
