@@ -22,9 +22,7 @@ You can also use ethernet, USB (including MIDI), SD card storage and other featu
 ## Voltage levels
 
 * *Audio I/O* levels depend on the adjustable settings of the audio codec. You can comfortably plug in a guitar, a dynamic microphone, a piezo pickup, most stuff really, having up to 59.5dB of gain at your disposal. You can refer to the TLV320AIC3104 datasheet for more details.
-The gain can be set for each channel using the command lines switches `--pga-gain-left` and `--pga-gain-right`
-
-NOTE: update to mention how to change gain via the browser IDE.
+The gain can be set via the **Project Settings** tab in the IDE.
 
 * *Analog ins* are in the range *0-4.096V* (inputs are 5V tolerant).
 
