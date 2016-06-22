@@ -93,7 +93,7 @@ If you're using Windows you'll need to install the following network drivers and
 * http://beagleboard.org/static/Drivers/Windows/BONE_DRV.exe (Windows 32bit)
 * in the network connections manually set the IP address for the BBB to 192.168.7.1
 
-![MacNetwork](https://github.com/giuliomoro/bela-core/blob/master/bela-wiki-images/win.png)
+![MacNetwork](/Images/win.png)
 
 * Open a browser and go to http://192.168.7.2, the IDE should show up or go to [Build your first project](#build-your-first-project). In case it does not (or if it does but you plan to use ssh as well) jump to the *Test the ssh connection* section below to check that everything is working properly.
 
