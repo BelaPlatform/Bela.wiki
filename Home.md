@@ -62,7 +62,9 @@ Now you should be ready to go:
 
 In case the IDE is not showing up try the following:
 * go to System Preferences->Network, click the + symbol at the bottom left. From the popup window, select "Beaglebone Black"
+
 ![MacNetwork](/Images/ss_dhcp.png)
+
 * now set the "Configure IP v4" field to "Using DHCP with manual address" and set the IP address to 192.168.7.1
 * click apply and wait a few seconds, the indicator close to the icon should turn green
 * open a browser and go to http://192.168.7.2, the IDE should show up or go to [[Build your first project]]. Alternatively if you're comfortable with the terminal jump to the [Test ssh connection](#test-ssh-connection) section below to check that everything is working properly.
