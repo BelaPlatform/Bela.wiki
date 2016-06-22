@@ -8,7 +8,7 @@ Bela's audio capabilities make it the perfect platform for creating musical inst
 * Audio Output: 16-bit stereo audio output at 44.1kHz
 * Audio power output: 2x 1W 8ohm speaker amplifiers (available when powered from DC jack)
 
-With the audio expander caplet [LINK] it is possible to extend Bela to have eight six audio inputs and six audio outputs for audio heavy projects.
+With the audio expander caplet it is possible to extend Bela to have eight six audio inputs and six audio outputs for audio heavy projects.
 
 Bela also provides you with many ways of connecting with the physical world:
 
@@ -16,8 +16,6 @@ Bela also provides you with many ways of connecting with the physical world:
 * Analog Out: 8x 16-bit analog outputs at 22.05kHz
 * Digital channels: 16x digital GPIO at 44.1kHz or 88.2kHz
 * Analogue I/O is also software configurable to give 4 channels at 44.1kHz or 2 channels at 88.1kHz
-
-NOTE: remove reference to sampling rate above and instead provide a table of the different configurations possible on Bela, for example 4 analog in at 44.1kHz, 2 analog ins at 88.2kHz.
 
 You can also use ethernet, USB (including MIDI), SD card storage and other features of the BeagleBone Black. [link to specific example projects].
 
