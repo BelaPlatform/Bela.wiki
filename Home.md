@@ -19,11 +19,11 @@ Before starting, make sure you have:
 * 2GB or larger micro-SD card
 * Optional, but recommended: up to two 3-ways female connectors for audio in/out from the cape. You will probably want some sort of stereo female jack connector at the other end.
 
-![Cape and BBB](https://github.com/giuliomoro/bela-core/blob/master/bela-wiki-images/cape_n_bela.JPG)
+![Cape and BBB](Images/cape_n_bela.JPG)
 
 Stack the audio cape on top of the Beaglebone Black (BBB). Make sure all the pins from the cape fit into the socket header of the BBB and that no pin gets bent in the process.
 
-![Sideview](https://github.com/giuliomoro/bela-core/blob/master/bela-wiki-images/sideview.jpg)
+![Sideview](Images/sideview.jpg)
 
 # Software Setup
 
