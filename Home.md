@@ -56,7 +56,7 @@ If you are running *El Capitan*:
 
 Now you should be ready to go:
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* open a browser and go to http://192.168.7.2, the IDE should show up.
+* open a browser and go to http://192.168.7.2, the IDE should show up. Now go to [
 
 ##### Troubleshooting
 
@@ -72,7 +72,7 @@ In case the IDE is not showing up try the following:
 In you're using Linux everything you need should already be on your machine!
 
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* open a browser and go to http://192.168.7.2, the IDE should show up or go to [[Build your first project]]. 
+* open a browser and go to http://192.168.7.2, the IDE should show up or go to [Build your first project](#build-your-first-project). 
 
 In case it does not (or if it does but you plan to use ssh via the terminal as well) jump to the [Test ssh connection](#test-ssh-connection) section below to check that everything is working properly.
 
