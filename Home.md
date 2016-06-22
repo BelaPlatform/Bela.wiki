@@ -19,11 +19,11 @@ Before starting, make sure you have:
 * 2GB or larger micro-SD card
 * Optional, but recommended: up to two 3-ways female connectors for audio in/out from the cape. You will probably want some sort of stereo female jack connector at the other end.
 
-![Cape and BBB](BelaPlatform/bela/wiki/Images/cape_n_bela.jpg)
+![Cape and BBB](https://github.com/BelaPlatform/bela/wiki/Images/cape_n_bela.jpg)
 
 Stack the audio cape on top of the Beaglebone Black (BBB). Make sure all the pins from the cape fit into the socket header of the BBB and that no pin gets bent in the process.
 
-![Sideview](/Images/sideview.jpg)
+![Sideview](https://github.com/BelaPlatform/bela/wiki/Images/sideview.jpg)
 
 # Software Setup
 
@@ -63,7 +63,7 @@ Now you should be ready to go:
 In case the IDE is not showing up try the following:
 * go to System Preferences->Network, click the + symbol at the bottom left. From the popup window, select "Beaglebone Black"
 
-![MacNetwork](/Images/ss_dhcp.png)
+![MacNetwork](https://github.com/BelaPlatform/bela/wiki/Images/ss_dhcp.png)
 
 * now set the "Configure IP v4" field to "Using DHCP with manual address" and set the IP address to 192.168.7.1
 * click apply and wait a few seconds, the indicator close to the icon should turn green
@@ -95,7 +95,7 @@ If you're using Windows you'll need to install the following network drivers and
 * http://beagleboard.org/static/Drivers/Windows/BONE_DRV.exe (Windows 32bit)
 * in the network connections manually set the IP address for the BBB to 192.168.7.1
 
-![MacNetwork](/Images/win.png)
+![MacNetwork](https://github.com/BelaPlatform/bela/wiki/Images/win.png)
 
 * Open a browser and go to http://192.168.7.2, the IDE should show up or go to [Build your first project](#build-your-first-project). In case it does not (or if it does but you plan to use ssh as well) jump to the *Test the ssh connection* section below to check that everything is working properly.
 
