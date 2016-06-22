@@ -56,7 +56,7 @@ If you are running *El Capitan*:
 
 Now you should be ready to go:
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* open a browser and go to http://192.168.7.2, the IDE should show up. Now go to [
+* open a browser and go to http://192.168.7.2, the IDE should show up. Now go to [Build your first project](#build-your-first-project).
 
 ##### Troubleshooting
 
@@ -95,7 +95,7 @@ If you're using Windows you'll need to install the following network drivers and
 
 ![MacNetwork](https://github.com/giuliomoro/bela-core/blob/master/bela-wiki-images/win.png)
 
-* Open a browser and go to http://192.168.7.2, the IDE should show up or go to [[Build your first project]]. In case it does not (or if it does but you plan to use ssh as well) jump to the *Test the ssh connection* section below to check that everything is working properly.
+* Open a browser and go to http://192.168.7.2, the IDE should show up or go to [Build your first project](#build-your-first-project). In case it does not (or if it does but you plan to use ssh as well) jump to the *Test the ssh connection* section below to check that everything is working properly.
 
 NOTE: if you're using Windows you will need a toolkit that allows you to use ssh and some other basic shell tools. The shell scripts in this project have been tested with *mingw* http://sourceforge.net/projects/mingw/. Make sure you install also a copy of rsync with it. You will want to note that in order to paste code into the mingw terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
 
