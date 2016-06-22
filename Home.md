@@ -1,4 +1,4 @@
-![logo](https://github.com/BelaPlatform/bela/wiki/Images/belaLogo_june2016_black.pdf)
+![logo](https://github.com/BelaPlatform/bela/wiki/Images/belaLogo_june2016_black.png)
 
 **DISCLAIMER:** we are currently in the process of updating our documentation which we'll be working on through to the end of June. An older version of the wiki can be found at [https://code.soundsoftware.ac.uk/projects/beaglert/wiki](https://code.soundsoftware.ac.uk/projects/beaglert/wiki)
 
