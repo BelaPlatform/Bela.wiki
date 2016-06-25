@@ -18,7 +18,7 @@ Otherwise just start working your way through the below pages.
 
 Here you'll find a step-by-step guide to setting up the hardware and installing the necessary drivers to get Bela up and running.
 
-### [[Building projects with Bela]] 
+### Building projects with Bela
 
 There are two main ways of building projects with Bela:
 
