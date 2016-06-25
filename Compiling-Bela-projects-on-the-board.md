@@ -3,7 +3,7 @@
 A number of shell scripts are available in the scripts/ folder that allow you to edit your C++ files on the host machine, copy them over to the BBB and have your project built on the BBB without the need to install any tools on your host. This way you can, e.g.: keep using your favourite text editor and feel a bit geek on the CLI.
 You have to cd into the `scripts/` folder before running the scripts below.
 
-## `setup_board.sh`
+## `update_board.sh`
 
 This script copies the core Bela files to the BeagleBone, REMOVING any previous files found at that location. This should be done before running any of the other build scripts in this directory.
 
@@ -15,11 +15,11 @@ This script copies the core Bela files to the BeagleBone, REMOVING any previous 
 ### Usage:
 
 ````
-setup_board.sh [-b path]
+update_board.sh [-b path]
 ````
 Run it with
 ````
-$ ./setup_board.sh
+$ ./update_board.sh
 ````
 You will be prompted with 
 ````
@@ -30,13 +30,13 @@ Press *y* to accept.
 
 ## `build_project.sh`
 
-This script copies a directory of source files to the BeagleBone, compiles and runs it. The Bela core files should have first been copied over using the `setup_board.sh` script supplied with Bela.
+This script copies a directory of source files to the BeagleBone, compiles and runs it. The Bela core files should have first been copied over using the `update_board.sh` script supplied with Bela.
 The source directory should contain at least one .c, .cpp or .S file.
 
 ### Arguments:
 
 * *-n* : the executable will not be run after compiling.
-* *-b path* : will change the local path on the BeagleBone where the Bela files are found (must match the one used for `setup_board.ssh`.
+* *-b path* : will change the local path on the BeagleBone where the Bela files are found (must match the one used for `update_board.ssh`.
 * *-c* : passes command-line arguments to the Bela program; enclose the argument string in quotes.
 * *-f* : runs the project in the foreground of the current terminal, within a screen session that can be detached later (ctrl-a ctrl-d to detach from the screen session).
 * *-F*: runs the project in the foreground of the current terminal, without using screen
