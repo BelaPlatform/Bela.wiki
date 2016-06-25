@@ -1,6 +1,6 @@
 #  Hardware explained
 
-![PINS](https://github.com/giuliomoro/bela-core/blob/master/bela-wiki-images/pins_labelled_replaceme.png)
+![PINS](https://github.com/BelaPlatform/bela/blob/master/bela-wiki-images/pins_labelled_replaceme.png)
 
 Bela's audio capabilities make it the perfect platform for creating musical instruments, modular synths or audio effect boxes. On the cape you have the following:
 
@@ -36,3 +36,4 @@ The voltage ranges are translated into numbers in software: analog inputs are de
 
 See an interactive reference map of the pins and features of the cape:
 http://bela.io/belaDiagram/
+This interactive reference map is also available in the **Pin Diagram** tab of the IDE.

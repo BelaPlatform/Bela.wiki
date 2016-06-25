@@ -18,7 +18,7 @@ Your volumes will be listed - at least one will be your hard drive, and one will
 
 NOTE: on MacOS, if your SD card is, e.g.: in /dev/disk3, you will be able to write to the corresponding "raw" disk /dev/rdisk3 (note the additional 'r'). This will make the copy faster.
 
-We assume for the rest of this document that your SD card is /dev/mydisk. Other valid values could be, e.g.: /dev/rdisk3 or /dev/mmcblk0 . In any case, make sure you:
+We assume for the rest of this document that your SD card is /dev/sdc. Other valid values could be, e.g.: /dev/rdisk3 or /dev/mmcblk0 . In any case, make sure you:
 * select a disk (e.g.: sdc, disk3, mmcblk0) and _not_ a partition (e.g.: sdc1, disk3s1, mmcblk0p0)
 * select the correct disk (you could delete the entire content of your computer if you were to write to the wrong disk).
 
@@ -26,31 +26,30 @@ We assume for the rest of this document that your SD card is /dev/mydisk. Other 
 ## Unmount the SD card partitions
 Always start by unmounting the SD card. Do this on Linux by:
 ```
-$ sudo umount /dev/mydisk
+$ sudo umount /dev/sdc
 ```
 And for MacOS:
 ```
-$ sudo diskutil unmountDisk /dev/mydisk
+$ sudo diskutil unmountDisk /dev/sdc
 ```
 
 ## Flashing an SD card
 
-Once you have downloaded the desired image file from the [releases page](https://github.com/BelaPlatform/bela-image/releases), you will need to uncompress it. Various tools for uncompressing _xz_-compressed files are readily available for Linux, Mac and Windows. If you are using xz from the command line, for instance, you would run:
+Once you have downloaded the desired image file from the [releases page](https://github.com/BelaPlatform/bela-image/releases), you will need to uncompress it. If you are using xz from the command line, run:
 ```bash
 $ unxz -k bela_version_date.img.xz
 ```
 
 Then, make sure that the SD card is inserted and it is unmounted (as explained in the previous step) and:
 ```bash
-$ sudo dd if=~/bbb_images/inputFile.img of=/dev/mydisk bs=1024k
+$ sudo dd if=~/bbb_images/inputFile.img of=/dev/sdc bs=1024k
 ```
-(again, on Mac it would be faster if it was `of=/dev/rmydisk)
 
 ## Backing up your SD card
 
 The simplest, most straightforward way is to make sure that the SD card is inserted and unmount all of its partitions as explained above and then run the following command:
 <pre>
-$ sudo dd conv=sparse if=/dev/mydisk of=outputFile.img
+$ sudo dd conv=sparse if=/dev/sdc of=outputFile.img
 </pre>
 
 The following are optional steps which would reduce the size of the .img file:
@@ -75,12 +74,12 @@ $ sudo fdisk -u -l /dev/mmcblk0
 You will get something along the lines of
 ```
             Device Boot      Start         End      Blocks   Id  System
-    /dev/mydisk1     *          63      144584       72261    c  W95 FAT32 (LBA)
-    /dev/mydisk2            144585     3743144     1799280   83  Linux
+    /dev/mmcblk0p1   *          63      144584       72261    c  W95 FAT32 (LBA)
+    /dev/mmcblk0p2          144585     3743144     1799280   83  Linux
 ```
 You are interested in the higher value in the "End" column. Pass that value to dd as the count parameter:
 ```
-$ sudo dd conv=sparse count=3743144 if=/dev/mydisk of=outputFile.img
+$ sudo dd conv=sparse count=3743144 if=/dev/sdc of=outputFile.img
 ```
 
 #Resizing partitions on an existing SD card

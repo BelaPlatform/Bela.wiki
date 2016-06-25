@@ -1,137 +1,61 @@
-![logo](https://github.com/BelaPlatform/bela/wiki/Images/belaLogo_june2016_black.png)
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/belaLogo_june2016_black.png)
 
-**DISCLAIMER:** we are currently in the process of updating our documentation which we'll be working on through to the end of June. An older version of the wiki can be found at [https://code.soundsoftware.ac.uk/projects/beaglert/wiki](https://code.soundsoftware.ac.uk/projects/beaglert/wiki)
+# Introducing Bela
 
-#  Getting started with Bela
+[Bela](http://www.bela.io) is an open-source embedded system for real-time audio processing with ultra-low latency. Based on the [BeagleBone Black](http://beagleboard.org/bone) single-board computer and featuring a custom hardware and software environment, Bela integrates audio processing and sensor connectivity in a single high-performance package. Bela has been designed to be a flexible platform for musicians, instrument designers, audio enthusiasts and interactive artists.
 
-1. [Hardware Setup](#hardware-setup)
+On this Wiki you'll find all the information you'll need to get started making projects with Bela. Before getting set up and going through the example projects it's a good idea to read the following:
 
-2. [Software Setup](#software-setup)
+- To find out more about Bela and how and why it was built visit [[ What is Bela?]]
+- To learn about the browser-based IDE visit [[Bela IDE]]
+- To get an overview of coding in Bela visit [[Introduction to Bela Code]]
+- To see what is possible to make with Bela visit [Made with Bela](http://bela.io)
+- To understand the hardware available on Bela visit [[Hardware Explained]]
 
-3. [Build your first project](#build-your-first-project)
+Otherwise just start working your way through the below pages.
 
-# Hardware Setup
+### [[Getting started with Bela]]
 
-## What you'll need
+Here you'll find a step-by-step guide to setting up the hardware and installing the necessary drivers to get Bela up and running.
 
-Before starting, make sure you have:
-* Beaglebone Black
-* Bela cape
-* standard-A to mini-B USB cable
-* 2GB or larger micro-SD card
-* Optional, but recommended: up to two 3-ways female connectors for audio in/out from the cape. You will probably want some sort of stereo female jack connector at the other end.
+### [[Building projects with Bela]] 
 
-![Cape and BBB](https://github.com/BelaPlatform/bela/wiki/Images/cape_n_bela.jpg)
+There are two main ways of building projects with Bela:
 
-Stack the audio cape on top of the Beaglebone Black (BBB). Make sure all the pins from the cape fit into the socket header of the BBB and that no pin gets bent in the process.
+* [[ Building Bela projects with the IDE]] (recommended)
 
-![Sideview](https://github.com/BelaPlatform/bela/wiki/Images/sideview.jpg)
+* [[ Running Puredata patches on Bela]] (for everyone)
 
-# Software Setup
+Plus a handful of more experimental ways for the adventurous:
 
-## Bela SD card image
+* [[ Compiling Bela projects on the board]] (for terminal enthusiasts)
 
-In case you did not get a Bela SD card with your kit, you will need to follow the instructions detailed here to flash your own SD card:
-[[ Flashing or backing up your SD card]]
-Once you have your SD card, Insert it into the BBB and plug it into your computer with the USB cable. The BBB will boot up after around 40 seconds and advertise itself to your computer as a network interface.
+* [[ Compiling Bela projects in Eclipse]] (for core developers)
 
-## Installing network drivers
+* [[ Compiling Faust code for Bela]]
 
-Communication between the BBB and the host pc takes place through the Ethernet over USB network connection. In order to log into the BBB you need an ssh client and you may need some network drivers according to your operating system, as detailed below.
+* [[ Pyo and Bela]]
 
-[MacOS users](#macos-users)
+### [[Example projects and tutorials]]
 
-[Linux users](#linux-users)
+Here you'll find documentation for the built-in examples that will guide you through all the basic commands of Bela.
 
-[Windows users](#windows-users)
+### [[FAQs and extra info]]
 
+* [[ Flashing or backing up your SD card ]]
 
-### MacOS users
+* [[ Running Bela projects automatically on boot ]]
 
-If you are running *Yosemite* or earlier:
-* install network drivers for the BBB from http://beagleboard.org/static/beaglebone/latest/Drivers/MacOSX/RNDIS/HoRNDIS.pkg  
-NOTE: this requires a reboot.
+* [[ Connecting Bela to the wifi ]]
 
-If you are running *El Capitan*:
-* make sure you upgrade to 10.11.4 or later. NOTE: earlier versions of *El Capitan* may have troubles with the Beaglebone Black over USB.
-* install HoRNDIS-rel8pre2.pkg instead  (from http://nyus.joshuawise.com/HoRNDIS-rel8pre2-dbg.pkg).  
-NOTE: this requires a reboot.
+* [[ Timing and IO in Bela ]]
 
-Now you should be ready to go:
-* make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* open a browser and go to http://192.168.7.2, the IDE should show up. Now go to [Build your first project](#build-your-first-project).
+* [[ Hardware explained]]
 
-##### Troubleshooting
+* [[ Command-line arguments ]]
 
-In case the IDE is not showing up try the following:
-* go to System Preferences->Network, click the + symbol at the bottom left. From the popup window, select "Beaglebone Black"
+* [[ Troubleshooting ]]
 
-![MacNetwork](https://github.com/BelaPlatform/bela/wiki/Images/ss_dhcp.png)
+* [[ Nerdy notes ]]
 
-* now set the "Configure IP v4" field to "Using DHCP with manual address" and set the IP address to 192.168.7.1
-* click apply and wait a few seconds, the indicator close to the icon should turn green
-* open a browser and go to http://192.168.7.2, the IDE should show up or go to [Build your first project](#build-your-first-project). Alternatively if you're comfortable with the terminal jump to the [Test ssh connection](#test-ssh-connection) section below to check that everything is working properly.
-
-### Linux users
-
-In you're using Linux everything you need should already be on your machine!
-
-* make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* open a browser and go to http://192.168.7.2, the IDE should show up or go to [Build your first project](#build-your-first-project). 
-
-In case it does not (or if it does but you plan to use ssh via the terminal as well) jump to the [Test ssh connection](#test-ssh-connection) section below to check that everything is working properly.
-
-If you are having trouble, you may have to manually turn the interface on: the 
-
-`ifconfig`
-
-command will show you the list of available interfaces on your computer, one of them will be the BeagleBone Black. Once you identify the name of the interface, you have to assign your computer an IP address on that interface:
-
-`ifconfig interfaceName up 192.168.7.1`
-
-where you will have to replace interfaceName with the name of the machine connected to the BeagleBone Black.
-
-### Windows users
-
-If you're using Windows you'll need to install the following network drivers and follow these steps: 
-* http://beagleboard.org/static/Drivers/Windows/BONE_D64.exe (Windows 64 bit) or 
-* http://beagleboard.org/static/Drivers/Windows/BONE_DRV.exe (Windows 32bit)
-* in the network connections manually set the IP address for the BBB to 192.168.7.1
-
-![MacNetwork](https://github.com/BelaPlatform/bela/wiki/Images/win.png)
-
-* Open a browser and go to http://192.168.7.2, the IDE should show up or go to [Build your first project](#build-your-first-project). In case it does not (or if it does but you plan to use ssh as well) jump to the *Test the ssh connection* section below to check that everything is working properly.
-
-NOTE: if you're using Windows you will need a toolkit that allows you to use ssh and some other basic shell tools. The shell scripts in this project have been tested with *mingw* http://sourceforge.net/projects/mingw/. Make sure you install also a copy of rsync with it. You will want to note that in order to paste code into the mingw terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
-
-# Build your first project
-
-Before building your first project it's a good idea to acquaint yourself with Bela's hardware. An explanation of everything that you have at your disposal and how it works can be found in the [[ Hardware explained]] section.
-
-Building projects with the browser-based IDE couldn't be easier. Just plug in the your BBB to the computer and once it is up and running, open a browser and go to http://192.168.7.2/
-
-You can edit the code in the browser window, click the button to compile and run it on the board. The IDE also allows you to manage projects in the *Project Explorer* tab, to edit project settings in the *Project Settings* tab, to explore many examples in the *Code Examples* tab and to browse the built-in documentation in the *Documentation* tab. Messages from the compiler will be displayed in the browser window.
- 
-
-## Troubleshooting
-
-### Test ssh connection
-### (for terminal users)
-
-When using the USB network connection, the BBB has a self-assigned IP of 192.168.7.2, we will log in with username *root* and an empty password (older images have a password 'a').
-
-If you have gone through operating system-specific steps above, you should be able to connect to the beaglebone with 
-
-`$ ssh root@192.168.7.2`
-
-According to the settings of your ssh client, you might, or might not, be prompted with something along the lines of 
-
-`The authenticity of host '192.168.7.2 (192.168.7.2)' can't be established.
-RSA key fingerprint is 35:b2:ff:ae:c2:02:30:af:84:1e:0d:f5:c9:c8:4b:34.
-Are you sure you want to continue connecting (yes/no)? `
-
-type `yes` and press the return key.
-
-If everything is ok, you will now be displayed the BBB prompt:
-
-`root@arm ~$`
+* [[ Style guide ]]
