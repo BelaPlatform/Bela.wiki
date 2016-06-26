@@ -12,8 +12,8 @@ Below is a list of the sample sketches, and what they do.
 - [print](#print)
 
 #### Digital:
-- [digital-input](#digital-input)
 - [digital-output](#digital-output)
+- [digital-input](#digital-input)
 - [level-meter](#level-meter)
 
 #### Analog:
@@ -189,7 +189,33 @@ after a specified interval has passed. A counter variable is used to keep track 
 of samples elapsed after starting the program.
 The usage of rt_printf() is identical to printf(): http://en.cppreference.com/w/cpp/io/c/fprintf
 
+# digital-input
 
+Blinking an LED
+---------------
+
+This sketch shows the simplest case of digital out. 
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/02-Digital_digital-output_bb.png)
+
+- Connect an LED in series with a 470ohm resistor between P8_07 and ground. 
+
+The led is blinked on and off by setting the digital pin `HIGH` and `LOW` every interval seconds which is set in 
+`render()`.
+
+In `setup()` the pin mode must be set to output mode via `pinMode()`. For example: 
+`pinMode(context, 0, P8_07, OUTPUT)`. 
+In `render()` the output of the digital pins is set by `digitalWrite()`. For example: 
+`digitalWrite(context, n, P8_07, status)` where `status` can be equal to 
+either `HIGH` or `LOW`. When set `HIGH` the pin will give 3.3V, when set to 
+`LOW` 0V.
+
+Note that there are two ways of specifying the digital pin: using the GPIO label (e.g. `P8_07`), or using the digital IO index (e.g. 0)
+
+To keep track of elapsed time we have a sample counter count. When the count reaches 
+a certain limit it switches state to either `HIGH` or `LOW` depending on its current 
+value. In this case the limit is `context->digitalSampleRate*interval` which 
+allows us to write the desired interval in seconds, stored in `interval`.
 # digital-input
 
 Switching an LED on and off
@@ -220,40 +246,15 @@ or using the digital IO index (e.g. 0)
 As an exercise try and change the code so that the LED only turns off when 
 the button is pressed.
 
-# digital-input
-
-Blinking an LED
----------------
-
-This sketch shows the simplest case of digital out. 
-
-![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/02-Digital_digital-output_bb.png)
-
-- Connect an LED in series with a 470ohm resistor between P8_07 and ground. 
-
-The led is blinked on and off by setting the digital pin `HIGH` and `LOW` every interval seconds which is set in 
-`render()`.
-
-In `setup()` the pin mode must be set to output mode via `pinMode()`. For example: 
-`pinMode(context, 0, P8_07, OUTPUT)`. 
-In `render()` the output of the digital pins is set by `digitalWrite()`. For example: 
-`digitalWrite(context, n, P8_07, status)` where `status` can be equal to 
-either `HIGH` or `LOW`. When set `HIGH` the pin will give 3.3V, when set to 
-`LOW` 0V.
-
-Note that there are two ways of specifying the digital pin: using the GPIO label (e.g. `P8_07`), or using the digital IO index (e.g. 0)
-
-To keep track of elapsed time we have a sample counter count. When the count reaches 
-a certain limit it switches state to either `HIGH` or `LOW` depending on its current 
-value. In this case the limit is `context->digitalSampleRate*interval` which 
-allows us to write the desired interval in seconds, stored in `interval`.
-
 # level-meter
 
 Visualise music with leds
 -------------------------
 
 This sketch shows the simplest case of digital out. 
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/02-Digital_level-meter_bb.png)
+
 
 - Connect an LED in series with a 470ohm resistor between every Digital pin 0 - 9 and ground.
 
