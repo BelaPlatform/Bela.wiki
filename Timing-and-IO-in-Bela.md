@@ -59,7 +59,7 @@ The 8 analog outputs are not sequential but their numbers are silkscreened on th
 
 Digital input/output pins are available on P8 and P9 connectors. The correspondency between physical pins and the digital pin numbers used in the software is outlined below.
 
-Refer to the interactive diagram to find your way around the available pins on the cape: http://www.astridbin.com/bbb_diagram/ .
+Refer to the interactive diagram to find your way around the available pins on the cape: http://bela.io/belaDiagram/ .
 
  Pin     Digital in/out number
  P8_07    0
