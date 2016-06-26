@@ -4,27 +4,27 @@ You can access the example projects through the **Example Projects** tab of the 
 
 Below is a list of the sample sketches, and what they do.
 
-##### Basics:
+#### Basics:
 - minimal
 - passthrough
 - scope
 - sinetone
 - print
 
-##### Digital:
+#### Digital:
 - digital-input
 - digital-output
 - level-meter
 
-##### Analog:
+#### Analog:
 - analog-input
 - analog-output
 - scope-analog
 
-##### Audio:
+#### Audio:
 - tremolo
 
-##### Communication
+#### Communication
 - midi
 
 
