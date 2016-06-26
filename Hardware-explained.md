@@ -1,6 +1,6 @@
 #  Hardware explained
 
-![PINS](https://github.com/BelaPlatform/bela/blob/master/bela-wiki-images/HARDWARE/pins_labelled_replaceme.png)
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/HARDWARE/pins_labelled_replaceme.png)
 
 Bela's audio capabilities make it the perfect platform for creating musical instruments, modular synths or audio effect boxes. On the cape you have the following:
 
