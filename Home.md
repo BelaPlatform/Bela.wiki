@@ -46,7 +46,7 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Running Bela projects automatically on boot ]]
 
-* [[ Connecting Bela to the wifi ]]
+* [[ Connecting Bela to wifi ]]
 
 * [[ Timing and IO in Bela ]]
 
