@@ -12,20 +12,15 @@ Below is a list of the sample sketches, and what they do.
 - [print](#print)
 
 #### Digital:
-- digital-input
-- digital-output
-- level-meter
+- [digital-input](#digital-input)
+- [digital-output](#digital-output)
+- [level-meter](#level-meter)
 
 #### Analog:
-- analog-input
-- analog-output
-- scope-analog
+- [analog-input](#analog-input)
+- [analog-output](#analog-output)
+- [scope-analog](#scope-analog)
 
-#### Audio:
-- tremolo
-
-#### Communication
-- midi
 
 # minimal
 
@@ -194,4 +189,160 @@ after a specified interval has passed. A counter variable is used to keep track 
 of samples elapsed after starting the program.
 The usage of rt_printf() is identical to printf(): http://en.cppreference.com/w/cpp/io/c/fprintf
 
+
+# digital-input
+
+Switching an LED on and off
+---------------------------
+
+This example brings together digital input and digital output. The program will read 
+a button and turn the LED on and off according to the state of the button.
+
+- connect an LED in series with a 470ohm resistor between P8_07 and ground.
+- connect a 1k resistor to P9_03 (+3.3V),
+- connect the other end of the resistor to both a button and P8_08
+- connect the other end of the button to ground.
+
+Before using the digital pins we need to set whether they are input or output.
+This is done via `pinMode(context, 0, P8_08, INPUT);`.
+
+You will notice that the LED will normally stay off and will turn on as long as 
+the button is pressed. This is due to the fact that the LED is set to the same 
+value read at input P8_08. When the button is not pressed, P8_08 is `LOW` and so 
+P8_07 is set to `LOW` as well, so that the LED conducts and emits light. When 
+the button is pressed, P8_08 goes `HIGH` and P8_07 is set to `HIGH`, turning off the LED.
+
+Note that there are two ways of specifying the digital pin: using the GPIO label (e.g. `P8_07`), 
+or using the digital IO index (e.g. 0)
+
+As an exercise try and change the code so that the LED only turns off when 
+the button is pressed.
+
+# digital-input
+
+Blinking an LED
+---------------
+
+This sketch shows the simplest case of digital out. 
+
+- Connect an LED in series with a 470ohm resistor between P8_07 and ground. 
+
+The led is blinked on and off by setting the digital pin `HIGH` and `LOW` every interval seconds which is set in 
+`render()`.
+
+In `setup()` the pin mode must be set to output mode via `pinMode()`. For example: 
+`pinMode(context, 0, P8_07, OUTPUT)`. 
+In `render()` the output of the digital pins is set by `digitalWrite()`. For example: 
+`digitalWrite(context, n, P8_07, status)` where `status` can be equal to 
+either `HIGH` or `LOW`. When set `HIGH` the pin will give 3.3V, when set to 
+`LOW` 0V.
+
+Note that there are two ways of specifying the digital pin: using the GPIO label (e.g. `P8_07`), or using the digital IO index (e.g. 0)
+
+To keep track of elapsed time we have a sample counter count. When the count reaches 
+a certain limit it switches state to either `HIGH` or `LOW` depending on its current 
+value. In this case the limit is `context->digitalSampleRate*interval` which 
+allows us to write the desired interval in seconds, stored in `interval`.
+
+# level-meter
+
+Visualise music with leds
+-------------------------
+
+This sketch shows the simplest case of digital out. 
+
+- Connect an LED in series with a 470ohm resistor between every Digital pin 0 - 9 and ground.
+
+# analog-input
+
+Connecting potentiometers
+-------------------------
+
+This sketch produces a sine tone, the frequency and amplitude of which are 
+modulated by data received on the analog input pins. Before looping through each audio 
+frame, we declare a value for the `frequency` and `amplitude` of our sine tone; 
+we adjust these values by taking in data from analog sensors (for example potentiometers)
+with `analogRead()`.
+
+- connect a 10K pot to 3.3V and GND on its 1st and 3rd pins.
+- connect the 2nd middle pin of the pot to analogIn 0.
+- connect another 10K pot in the same way but with the middle pin connected to analogIn 1.
+
+The important thing to notice is that audio is sampled twice as often as analog 
+data. The audio sampling rate is 44.1kHz (44100 frames per second) and the 
+analog sampling rate is 22.05kHz (22050 frames per second). Notice that we are 
+processing the analog data and updating frequency and amplitude only on every 
+second audio sample, since the analog sampling rate is half that of the audio.
+
+````
+if(!(n % gAudioFramesPerAnalogFrame)) {
+    // Even audio samples: update frequency and amplitude from the matrix
+    frequency = map(analogRead(context, n/gAudioFramesPerAnalogFrame, gSensorInputFrequency), 0, 1, 100, 1000);
+    amplitude = analogRead(context, n/gAudioFramesPerAnalogFrame, gSensorInputAmplitude);
+}
+````
+
+# analog-output
+
+Fading LEDs
+-----------
+
+This sketch uses a sine wave to drive the brightness of a series of LEDs 
+connected to the eight analog out pins. Again you can see the nested `for` loop 
+structure but this time for the analog output channels rather than the audio.
+
+- connect an LED in series with a 470ohm resistor between each of the analogOut pins and ground.
+
+Within the first for loop in render we cycle through each frame in the analog 
+output matrix. At each frame we then cycle through the analog output channels 
+with another for loop and set the output voltage according to the phase of a 
+sine tone that acts as an LFO. The analog output pins can provide a voltage of 
+~4.092V.
+
+The output on each pin is set with `analogWrite()` within the for loop that 
+cycles through the analog output channels. This needs to be provided with 
+arguments as follows `analogWrite(context, n, channel, out)`. Channel is 
+where the you give the address of the analog output pin (in this case we cycle 
+through each pin address in the for loop), out is the variable that holds the 
+desired output (in this case set by the sine wave) and `n` is the frame number 
+(given by the other for loop).
+
+Notice that the phase of the brightness cycle for each led is different. This 
+is achieved by updating a variable that stores a relative phase value. This 
+variable is advanced by pi/4 (1/8 of a full rotation) for each channel giving 
+each of the eight LEDs a different phase.
+
+# scope-analog
+
+Scoping sensor input
+-------------------------
+
+This example reads from analogue inputs 0 and 1 via `analogRead()` and 
+generates a sine wave with amplitude and frequency determined by their values. 
+It's best to connect a 10K potentiometer to each of these analog inputs. Far 
+left and far right pins of the pot go to 3.3V and GND, the middle should be 
+connected to the analog in pins.
+
+The sine wave is then plotted on the oscilloscope. Click the Open Scope button to 
+view the results. As you turn the potentiometers you will see the amplitude and 
+frequency of the sine wave change. You can also see the two sensor readings plotted
+on the oscilloscope.
+
+The scope is initialised in `setup()` where the number of channels and sampling rate
+are set.
+
+`````
+scope.setup(3, context->audioSampleRate);
+`````
+
+We can then pass signals to the scope in `render()` using:
+
+``````
+scope.log(out, gIn1, gIn2);
+``````
+
+This project also shows as example of `map()` which allows you to re-scale a number 
+from one range to another. Note that `map()` does not constrain your variable 
+within the upper and lower limits. If you want to do this use the `constrain()`
+function.
 
