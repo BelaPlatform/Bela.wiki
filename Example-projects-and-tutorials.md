@@ -24,6 +24,10 @@ Analog:
 Audio:
 - 
 
+Communication
+-
+-
+
 
 ### The structure of a Bela project
 
