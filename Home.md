@@ -11,7 +11,7 @@ On this Wiki you'll find all the information you'll need to get started making p
 - To find out more about Bela and how and why it was built visit [[ What is Bela?]]
 - To learn about the browser-based IDE visit [[Bela IDE]]
 - To get an overview of coding in Bela visit [[Introduction to Bela Code]]
-- To see what is possible to make with Bela visit [Made with Bela](http://bela.io)
+- To see what is possible to make with Bela visit [Made with Bela](http://bela.io/#portfolio)
 - To understand the hardware available on Bela visit [[Hardware Explained]]
 
 Otherwise just start working your way through the below pages.
