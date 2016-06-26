@@ -198,6 +198,8 @@ Switching an LED on and off
 This example brings together digital input and digital output. The program will read 
 a button and turn the LED on and off according to the state of the button.
 
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/02-Digital_digital-input_bb.png)
+
 - connect an LED in series with a 470ohm resistor between P8_07 and ground.
 - connect a 1k resistor to P9_03 (+3.3V),
 - connect the other end of the resistor to both a button and P8_08
@@ -224,6 +226,8 @@ Blinking an LED
 ---------------
 
 This sketch shows the simplest case of digital out. 
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/02-Digital_digital-output_bb.png)
 
 - Connect an LED in series with a 470ohm resistor between P8_07 and ground. 
 
@@ -264,6 +268,8 @@ frame, we declare a value for the `frequency` and `amplitude` of our sine tone;
 we adjust these values by taking in data from analog sensors (for example potentiometers)
 with `analogRead()`.
 
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/03-Analog_analog-input_bb.png)
+
 - connect a 10K pot to 3.3V and GND on its 1st and 3rd pins.
 - connect the 2nd middle pin of the pot to analogIn 0.
 - connect another 10K pot in the same way but with the middle pin connected to analogIn 1.
@@ -290,6 +296,8 @@ Fading LEDs
 This sketch uses a sine wave to drive the brightness of a series of LEDs 
 connected to the eight analog out pins. Again you can see the nested `for` loop 
 structure but this time for the analog output channels rather than the audio.
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/03-Analog_analog-output_bb.png)
 
 - connect an LED in series with a 470ohm resistor between each of the analogOut pins and ground.
 
@@ -322,6 +330,8 @@ generates a sine wave with amplitude and frequency determined by their values.
 It's best to connect a 10K potentiometer to each of these analog inputs. Far 
 left and far right pins of the pot go to 3.3V and GND, the middle should be 
 connected to the analog in pins.
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/03-Analog_analog-input_bb.png)
 
 The sine wave is then plotted on the oscilloscope. Click the Open Scope button to 
 view the results. As you turn the potentiometers you will see the amplitude and 
