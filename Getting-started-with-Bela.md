@@ -110,9 +110,10 @@ You can edit the code in the browser window, click the button to compile and run
 
 To find out more about building projects with Bela visit:
 
--
+- [[Building Bela projects with the IDE]]
+- [[Running Puredata patches on Bela]]
 
--
+------------------------------
  
 
 ## Troubleshooting
