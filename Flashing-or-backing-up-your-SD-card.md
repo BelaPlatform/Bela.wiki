@@ -223,7 +223,7 @@ The filesystem on /dev/mmcblk0p2 is now 926054 blocks long.
 
 * Done! You can test the size of your filesystem with
 ```bash
-$df -h /
+$ df -h /
 ```
 which will return something like:
 ```
