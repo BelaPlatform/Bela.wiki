@@ -91,8 +91,9 @@ In this section we are going to show you how to resize the filesystem on your SD
 
 So, let's get started:
 for the rest of this guide, we assume that your BeagleBone's network address is `192.168.7.2` and the username is `root`. You may have to change these values according to your configuration.
-Needless to say, following the instructions below YOU MAY LOSE ALL YOUR DATA, so please backup your SD card first.
-Also, note that you cannot use the procedure below to shrink a live filesystem, only to expand it. Shrinking an existing filesystem would cause data loss even if the amount of space in use on the disk is smaller than the new size.
+
+_NOTE: Needless to say, by following the instructions below YOU MAY LOSE ALL YOUR DATA, so make a backup of your SD card first.
+Also, note that you cannot use the procedure below to shrink a live filesystem, only to expand it. Shrinking an existing filesystem would cause data loss even if the amount of space in use on the disk is smaller than the new size._
 
 * Make sure the SD card is properly inserted, connect your BeagleBone to your computer and wait about 30 seconds
 * Open up a terminal window and make sure you can connect to the BeagleBone by typing
@@ -109,9 +110,9 @@ You are prompted
 ```
 Command (m for help):
 ```
-You can now have a look at the help pressing `m`, if you want.
+You can now have a look at the help pressing *m*, if you want.
 
-* Press `p` to check the current state of the disk. You will see something like this
+* Press *p* to check the current state of the disk. You will see something like this (note: the actual values displayed depend on the size and content of your SD card).
 ```
 Disk /dev/mmcblk0: 7969 MB, 7969177600 bytes
 4 heads, 16 sectors/track, 243200 cylinders, total 15564800 sectors
@@ -130,7 +131,8 @@ The two partitions `/dev/mmcblk0p1` and `/dev/mmcblk0p2` are the small FAT32 boo
 In this example you can see that /dev/mmcblk0p2 ends at 6289407*512=3220176384 bytes, that is about 3GB. So there are about 5GB unused in this SD card.
 
 * We now need to delete the large Linux partition and recreate it. The first sector of the new partition will need to match the one of the old partition, so make a not of the values in the _Start_ column above. Also, the End value of the new partition will have to be greater or equal than the value in the End column.
-NOTE: changes made within `fdisk` are not applied to disk until they are written in the final step, so it is safe to exit (using ctrl-C) at any time.
+
+_NOTE: changes made within `fdisk` are not applied to disk until they are written in the final step, so it is safe to exit (using ctrl-C) at any time._
 
 So let us press *d* to delete a partition. The successive prompt:
 ```
@@ -153,7 +155,7 @@ Partition number (1-4, default 2):
 ```
 again, we are happy with the default value of _2_, as it matches the value of the old partition, so we can just press enter.
 
-Now we need to set the _First sector_ of the partition. This HAS TO match the value of the old partition, which you read earlier. Make sure that either the default value is ok or you enter the correct _Start_ value of the old partition.
+Now we need to set the _First sector_ of the partition. This _HAS TO_ match the value of the old partition, which you read earlier. Make sure that either the default value is ok or you enter the correct _Start_ value of the old partition before pressing enter.
 ```
 First sector (144585-15564799, default 144585):
 ```
