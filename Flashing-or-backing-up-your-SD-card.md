@@ -83,15 +83,138 @@ You are interested in the higher value in the "End" column. Pass that value to d
 $ sudo dd conv=sparse count=3743144 if=/dev/mydisk of=outputFile.img
 ```
 
-#Resizing partitions on an existing SD card
+#Resizing filesystems on an existing SD card
 
-The images that we provide try to use smaller filesystem sizes, so that they can be flashed on smaller SD cards. On the other hand, this means you will not be able to use all of the space available on your SD card if it is larger than the size of the image. In order to use all of the space available on your SD card you will need to resize your partition.
+The images that we provide use smaller filesystem sizes, so that they can be flashed on a small SD cards and also on the BeagleBone's internal eMMC which is just under 4GB. On the other hand, this means you will not be able to use all of the space available on your SD card if it is larger than the size of the image. In order to use all of the space available on your SD card you will need to resize your partition or create a new one.
 
-If you are on Linux, you can probably use gParted, if it is available for your distribution. Otherwise, the easiest way to do this is to boot the Beaglebone from the EMMC image and resize the SD card inserted in the slot.
-To do so:
-* remove the SD card from your Beaglebone
-* power up the Beaglebone
-* ssh into it (you may receive a warning from your ssh client)
-* insert the SD card. It will show up as /dev/mmcblk1
-* follow instructions here https://access.redhat.com/articles/1190213 to unmount and resize the SD card. Remember to run `resize2fs /dev/mmcblk1p2` at the end.
-* reboot
+In this section we are going to show you how to resize the filesystem on your SD card from the command line, from within the BeagleBone itself. If you prefer to use a GUI tool, you can consider [GParted](http://gparted.org/), if you are on Linux, or [GParted live on a USB stick](http://gparted.org/livecd.php) otherwise.
+
+So, let's get started:
+for the rest of this guide, we assume that your BeagleBone's network address is `192.168.7.2` and the username is `root`. You may have to change these values according to your configuration.
+Needless to say, following the instructions below YOU MAY LOSE ALL YOUR DATA, so please backup your SD card first.
+Also, note that you cannot use the procedure below to shrink a live filesystem, only to expand it. Shrinking an existing filesystem would cause data loss even if the amount of space in use on the disk is smaller than the new size.
+
+* Make sure the SD card is properly inserted, connect your BeagleBone to your computer and wait about 30 seconds
+* Open up a terminal window and make sure you can connect to the BeagleBone by typing
+```bash
+$ ssh root@192.168.7.2
+```
+* You should now be displayed the prompt `root@bela`
+* Run
+```bash
+$ fdisk /dev/mmcblk0
+```
+where `/dev/mmcblk0` is the device file corresponding to your SD card.
+You are prompted
+```
+Command (m for help):
+```
+You can now have a look at the help pressing `m`, if you want.
+
+* Press `p` to check the current state of the disk. You will see something like this
+```
+Disk /dev/mmcblk0: 7969 MB, 7969177600 bytes
+4 heads, 16 sectors/track, 243200 cylinders, total 15564800 sectors
+Units = sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disk identifier: 0x000a671b
+
+        Device Boot      Start         End      Blocks   Id  System
+/dev/mmcblk0p1   *          63      144584       72261    c  W95 FAT32 (LBA)
+/dev/mmcblk0p2          144585     6289407     3072411+  83  Linux
+```
+The value in MB at the top is the size of your SD card, while the _Start_ and _End_ columns are the boundaries of the partitions, expressed in the Units displayed on the third line (512bytes in this case), while Blocks is the number of blocks in the partition (the unit for Blocks is, confusingly, 1024bytes).
+
+The two partitions `/dev/mmcblk0p1` and `/dev/mmcblk0p2` are the small FAT32 boot partition (a few MB) and your root filesystem, respectively.
+In this example you can see that /dev/mmcblk0p2 ends at 6289407*512=3220176384 bytes, that is about 3GB. So there are about 5GB unused in this SD card.
+
+* We now need to delete the large Linux partition and recreate it. The first sector of the new partition will need to match the one of the old partition, so make a not of the values in the _Start_ column above. Also, the End value of the new partition will have to be greater or equal than the value in the End column.
+NOTE: changes made within `fdisk` are not applied to disk until they are written in the final step, so it is safe to exit (using ctrl-C) at any time.
+
+So let us press *d* to delete a partition. The successive prompt:
+```
+Partition number (1-4):
+```
+asks which partition to delete. We want to delete the large Linux partition, which is partition 2 from the list above.
+
+* Now we create a new primary partition by pressing *n*.
+```
+Command (m for help): n
+Partition type:
+   p   primary (1 primary, 0 extended, 3 free)
+   e   extended
+Select (default p):
+```
+we want to create a primary partition so we can just press enter.
+The next prompt is for the partition number:
+```
+Partition number (1-4, default 2):
+```
+again, we are happy with the default value of _2_, as it matches the value of the old partition, so we can just press enter.
+
+Now we need to set the _First sector_ of the partition. This HAS TO match the value of the old partition, which you read earlier. Make sure that either the default value is ok or you enter the correct _Start_ value of the old partition.
+```
+First sector (144585-15564799, default 144585):
+```
+Last, we are asked for the _Last sector_. This is the one value that ultimately sets the size of the partition. Again, the value entered here should be greater than _End_ value of the old partition (and NOT the _blocks_ columns), otherwise data loss will occur.
+```
+Last sector, +sectors or +size{K,M,G} (144585-15564799, default 15564799):
+```
+Again, this value is in 512bytes sectors and the size of the partition will be ( Last sector - First sector )*512bytes. The default value will resize your partition to occupy all the space available on disk. Enter your value of choice, or accept the default, and press enter. 
+
+* Almost done!
+If you now use the *p* command again, you will see your partition with its the new size 
+```
+Disk /dev/mmcblk0: 7969 MB, 7969177600 bytes
+4 heads, 16 sectors/track, 243200 cylinders, total 15564800 sectors
+Units = sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disk identifier: 0x000a671b
+
+        Device Boot      Start         End      Blocks   Id  System
+/dev/mmcblk0p1   *          63      144584       72261    c  W95 FAT32 (LBA)
+/dev/mmcblk0p2          144585     7553023     3704219+  83  Linux
+```
+
+* Spend one second to check again that _Start_ matches the one of the old partition and _End_ is greater or equal than the old value. Once you are sure everything is alright, press *w* and enter to write your changes to disk.
+
+You will then see something like this 
+```
+Command (m for help): w
+The partition table has been altered!
+
+Calling ioctl() to re-read partition table.
+
+WARNING: Re-reading the partition table failed with error 16: Device or resource busy.
+The kernel still uses the old table. The new table will be used at
+the next reboot or after you run partprobe(8) or kpartx(8)
+Syncing disks.
+```
+
+Nothing to be worried about.
+
+* We now need to reboot:
+```bash
+$ reboot
+```
+
+* After reboot, you can ssh back into the board with 
+```bash
+$ ssh root@192.168.7.2
+```
+
+* Now the partition size has changed, but the filesystem hasn't yet. You can run
+```bash
+$ resize2fs /dev/mmcblk0p2
+```
+to extend the filesystem to use the whole partition.
+
+The output of the program will look like this
+```
+resize2fs 1.42.5 (29-Jul-2012)
+Filesystem at /dev/mmcblk0p2 is mounted on /; on-line resizing required
+old_desc_blocks = 1, new_desc_blocks = 1
+The filesystem on /dev/mmcblk0p2 is now 926054 blocks long.
+```
