@@ -230,3 +230,4 @@ which will return something like:
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/mmcblk0p2  3.5G  1.9G  1.5G  57% /
 ```
+The _Size_ column tells you the size of the filesystem you extended. The _G_ unit stays for "gigabyte".
