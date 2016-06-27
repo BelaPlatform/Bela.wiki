@@ -63,7 +63,7 @@ $ sudo dd if=/dev/zero of=/path/to/the/mounted/sdcard/bigfile bs=1024k
 # delete the file you just created
 $ sudo rm /path/to/the/mounted/sdcard/bigfile
 ```
-To run the commands above you need to be able to mount the ext4 partition on the SD card. For instance, you could run them straight from the Beaglebone terminal.
+To run the commands above you need to be able to mount the ext4 partition on the SD card. Note that it is not advised to run these commands on the drive where your running operating system resides, as it could become unresponsive. If you have to do so, then make sure you set a `count=` parameter to dd with the number of block of size `bs` that need to be written. Set this value so that you fill, e.g.: 99% of the space, but not all of it.
 
 ##### 2. (optional) Determine the amount of data you need to copy
 
