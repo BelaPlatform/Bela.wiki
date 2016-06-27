@@ -6,6 +6,8 @@
 
 3. [Build your first project](#build-your-first-project)
 
+------------------------------
+
 # Hardware Setup
 
 ## What you'll need
@@ -22,6 +24,8 @@ Before starting, make sure you have:
 Stack the audio cape on top of the Beaglebone Black (BBB). Make sure all the pins from the cape fit into the socket header of the BBB and that no pin gets bent in the process.
 
 ![Sideview](https://github.com/BelaPlatform/bela/wiki/Images/sideview.jpg)
+
+------------------------------
 
 # Software Setup
 
