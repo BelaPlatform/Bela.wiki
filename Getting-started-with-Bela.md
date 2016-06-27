@@ -104,9 +104,15 @@ NOTE: if you're using Windows you will need a toolkit that allows you to use ssh
 
 Before building your first project it's a good idea to acquaint yourself with Bela's hardware. An explanation of everything that you have at your disposal and how it works can be found in the [[ Hardware explained]] section.
 
-Building projects with the browser-based IDE couldn't be easier. Just plug in the your BBB to the computer and once it is up and running, open a browser and go to http://192.168.7.2/
+Building projects with the browser-based IDE couldn't be easier. Make sure your flashed SD card is inserted into the BeagleBone Black and connect the USB to the mini-USB port on the same side as the ether-net port. Then plug in your BBB to the computer and once it is up and running (under a minute the first time you run) open a browser and go to http://192.168.7.2/
 
-You can edit the code in the browser window, click the button to compile and run it on the board. The IDE also allows you to manage projects in the *Project Explorer* tab, to edit project settings in the *Project Settings* tab, to explore many examples in the *Code Examples* tab and to browse the built-in documentation in the *Documentation* tab. Messages from the compiler will be displayed in the browser window.
+You can edit the code in the browser window, click the button to compile and run it on the board. The IDE also allows you to manage projects in the *Project Explorer* tab, to edit project settings in the *Project Settings* tab, to explore many examples in the *Code Examples* tab and to browse the built-in documentation in the *Documentation* tab. Messages from the compiler will be displayed in the browser window. A full explanation of the IDE can be found at [[Bela IDE]].
+
+To find out more about building projects with Bela visit:
+
+-
+
+-
  
 
 ## Troubleshooting
