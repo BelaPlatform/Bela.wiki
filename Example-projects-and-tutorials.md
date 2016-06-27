@@ -4,180 +4,356 @@ You can access the example projects through the **Example Projects** tab of the 
 
 Below is a list of the sample sketches, and what they do.
 
-Basics:
-- minimal
-- passthrough
-- scope
-- sinetone
-- print
+#### Basics:
+- [minimal](#minimal)
+- [passthrough](#passthrough)
+- [sinetone](#sinetone)
+- [scope](#scope)
+- [print](#print)
 
-Digital:
-- digital-input
-- digital-output
-- level-meter
+#### Digital:
+- [digital-output](#digital-output)
+- [digital-input](#digital-input)
+- [level-meter](#level-meter)
 
-Analog:
-- analog-input
-- analog-output
-- scope-analog
+#### Analog:
+- [analog-input](#analog-input)
+- [analog-output](#analog-output)
+- [scope-analog](#scope-analog)
 
 
-### The structure of a Bela project
+# minimal
+
+## The structure of a Bela project
 
 A collection of Bela files are called a "project".
 
-If you open a project folder in the above repository, you'll see that each of these Bela project contains two files: main.cpp and render.cpp (some projects have additional files, but every project has at least these two). The main.cpp file you don't really have to worry about; it contains helper functions and things that run command line arguments. Most work is done in the render.cpp file.
+If you open a project folder in the above repository, you'll see that each of these Bela project contains at least one file, render.cpp (some projects have additional files, but every project has at least this). The main.cpp is the second most common file to see in a project but you don't really have to worry about; it contains helper functions and things that run command line arguments. Most work is done in the render.cpp file.
 
-### The structure of a render.cpp file
+The structure of a render.cpp file
+----------------------------------
+A render.cpp file has three functions: `setup()`, `render()` and `cleanup()`.
 
-A render.cpp file has three core functions: 
-````
-setup()
-render()
-cleanup()
-````
+`setup()` is an initialisation function which runs before audio rendering begins. 
+It is called once when the project starts. Use it to prepare any memory or 
+resources that will be needed in `render()`.
 
-`setup()` is an initialisation function which runs before audio rendering begins. It is called once when the project starts. Use it to prepare any memory or resources that will be needed in `render()`.
+`render()` is a function that is regularly called, over and over continuously, at 
+the highest priority by the audio engine. It is used to process audio and 
+sensor data. This function is called regularly by the system every time there 
+is a new block of audio and/or sensor data to process.
 
-`render()` is a function that is regularly called, over and over continuously, at the highest priority by the audio engine.  It is used to process audio and sensor data. This function is called regularly by the system every time there is a new block of audio and/or sensor data to process.
+`cleanup()` is a function that is called when the program stops, to finish up any 
+processes that might still be running.
 
-`cleanup()` is a function that is called when the program stops, to finish up any processes that might still be running.
+Here we will briefly explain each function and the structure of the render.cpp 
 
-Here we will briefly explain each function and the structure of the render.cpp document
-
-### Before any functions
-
+Before any of the functions
+---------------------------
 At the top of the file, include any libraries you might need.
 
-Additionally, declare any global variables. In these tutorial sketches, all global variables are preceded by a `g` so we always know which variables are global - `gSampleData`, for instance. It's not mandatory but is a really good way of keeping track of what's global and what isn't.
+Additionally, declare any global variables. In these tutorial sketches, all 
+global variables are preceded by a `g` so we always know which variables are 
+global - `gSampleData`, for example. It's not mandatory but is a really good way 
+of keeping track of what's global and what's not.
 
-Sometimes it's necessary to access a variable from another file, such as main.cpp. In this case, precede this variable with the keyword `extern`.
+Sometimes it's necessary to access a variable from another file, such as 
+main.cpp. In this case, precede this variable with the keyword `extern`.
 
-### Function arguments
-
+Function arguments
+------------------
 `setup()`, `render()` and `cleanup()` each take the same arguments. These are:
 
-`0ext *context
-void *userData
-`
-These arguments are pointers to data structures. The main one that's used is `context`, which is a pointer to a data structure containing lots of information you need. 
+`BelaContext *context`
+`void *userData`
 
-Take a look at what's in the data structure here: https://code.soundsoftware.ac.uk/projects/beaglert/embedded/structBeagleRTContext.html
+These arguments are pointers to data structures. The main one that's used is 
+`context`, which is a pointer to a data structure containing lots of information 
+you need.
 
-You can access any of these bits of information about current audio and sensor settings and pointers to data buffers that are contained in the data structure like this: `context->name_of_item`
+Take a look at what's in the data structure in the API reference tab.
 
-For example, `context->audioChannels` returns the number of audio channels. `context->audioSampleRate` returns the audio sample rate. `context->audioIn[n]` would give you the current input sample (assuming that your input is mono - if it's not you will have to account for multiple channels). 
+You can access any of these bits of information about current audio and sensor 
+settings and pointers to data buffers that are contained in the data structure 
+like this: `context->name_of_item`.
 
-Note that `audioIn`, `audioOut`, `analogIn`, `analogOut` are arrays (buffers).
+For example, `context->audioInChannels` returns the number of audio input channels. 
+`context->audioSampleRate` returns the audio sample rate. 
+`context->audioIn[n]` would give you the current input sample (assuming that 
+your input is mono - if it's not you will have to account for multiple channels).
 
-## analogDigitalDemo
+Note that `audioIn`, `audioOut`, `analogIn`, `analogOut` are all arrays (buffers).
 
-This sketch showcases many different ways to write and read digital pins, including generating clocks and creating binary counters.
-The code as it is will not work properly, as the direction of the pins is not set. As an exercise, you will need to set the pin mode before writing or reading the digital pins. This is for advanced users only.
 
-## audio_in_FFT
 
-This sketch performs an FFT (Fast Fourier Transform) on incoming audio. It uses the NE10 library, included at the top of the file (line 11).
+# passthrough
 
-Read the documentation on the NE10 library here: http://projectne10.github.io/Ne10/doc/annotated.html
+Audio and analog passthrough: input to output
+-----------------------------------------
 
-The variables `timeDomainIn`, `timeDomainOut` and `frequencyDomain` are variables of the struct `ne10_fft_cpx_float32_t` (http://projectne10.github.io/Ne10/doc/structne10__fft__cpx__float32__t.html). These are declared at the top of the file (line 21), and memory is allocated for them in `setup()` (line 41).
+This sketch demonstrates how to read from and write to the audio and analog input and output buffers.
 
-In `render()` a `for` loop performs the FFT is performed on each sample, and the resulting output is placed on each channel.
+In `render()` you'll see a nested for loop structure. You'll see this in all Bela projects. 
+The first for loop cycles through `audioFrames`, the second through 
+`audioInChannels` (in this case left 0 and right 1).
 
-## basic
+You can access any information about current audio and sensor settings like this: 
+`context->name_of_item`. For example `context->audioInChannels` returns current number of input channels,
+`context->audioFrames` returns the current number of audio frames, 
+`context->audioSampleRate` returns the audio sample rate.
 
-This sketch, better known as bleep, produces a sine tone.
+You can look at all the information you can access in ::BelaContext.
 
-The frequency of the sine tone is determined in a global variable, `gFrequency` (line 12). This is produced by incrementing the phase of a sin function on every audio frame.
+Reading and writing from the audio buffers
+------------------------------------------
 
-The important thing to notice is the nested for loop structure. You will see this in all Bela projects and in most digital audio applications. The first for loop cycles through the audio frames, the second through each of the audio channels (in this case left 0 and right 1). It is good to familiarise yourself with this structure as it is fundamental to producing sound with the system.
+The simplest way to read samples from the audio input buffer is with
+`audioRead()` which we pass three arguments: context, current audio 
+frame and current channel. In this example we have 
+`audioRead(context, n, ch)` where both `n` and `ch` are provided by 
+the nested for loop structure.
 
-## basic_analog_input
+We can write samples to the audio output buffer in a similar way using 
+`audioWrite()`. This has a fourth argument which is the value of to output.
+For example `audioWrite(context, n, ch, value_to_output)`.
 
-This sketch produces a sine tone, the frequency and amplitude of which are affected by data received on the analog pins. Before looping through each audio frame, we declare a value for the frequency and amplitude of our sine tone (line 55); we adjust these values by taking in data from analog sensors (for example, a potentiometer).
+Reading and writing from the analog buffers
+-------------------------------------------
 
-The important thing to notice is that audio is sampled twice as often as analog data. The audio sampling rate is 44.1kHz (44100 frames per second) and the analog sampling rate is 22.05kHz (22050 frames per second). On line 62 you might notice that we are processing the analog data and updating frequency and amplitude only on every *second* audio sample, since the analog sampling rate is half that of the audio.
+The same is true for `analogRead()` and `analogWrite()`.
 
-Note that the pin numbers are stored in the variables `gAnalogInputFrequency` and `gAnalogInputAmplitude`. These are declared in the main.cpp file; if you look in that file you will see that they have the values of 0 and 1. Bear in mind that these are analog input pins which is a specific header!
+Note that for the analog channels we write to and read from the buffers in a separate set 
+of nested for loops. This is because the they are sampled at half audio rate by default. 
+The first of these for loops cycles through `analogFrames`, the second through
+`analogInChannels`.
 
-## basic_analog_output
+By setting `audioWriteFrame(context, n, ch, audioReadFrame(context, n, ch))` and
+`analogWrite(context, n, ch, analogReadFrame(context, n, ch))` we have a simple 
+passthrough of audio input to output and analog input to output.
 
-This sketch uses a sine wave to drive the brightness of a series of LEDs connected to the eight analog out pins. Again you can see the nested for loop structure but this time for the analog output channels rather than the audio.
 
-Within the first for loop in render we cycle through each frame in the analog output matrix. At each frame we then cycle through the analog output channels with another for loop and set the output voltage according to the phase of a sine tone that acts as an LFO. The analog output pins can provide a voltage of ~4.092V.
+It is also possible to address the buffers directly, for example: 
+`context->audioOut[n * context->audioOutChannels + ch]`.
 
-The output on each pin is set with `analogWriteFrame` within the for loop that cycles through the analog output channels. This needs to be provided with arguments as follows `analogWriteFrame(context, n, channel, out)`. Channel is where the you give the address of the analog output pin (in this case we cycle through each pin address in the for loop), out is the variable that holds the desired output (in this case set by the sine wave).
 
-Notice that the phase of the brightness cycle for each led is different. This is achieved by updating a variable that stores a relative phase value -- this is advanced by pi/4 (1/8 of a full rotation) for each channel giving each of the eight LEDs a different phase.
+# sinetone
 
-## basic_blink
+Producing your first bleep!
+---------------------------
 
-This sketch shows the simplest case of digital out. Connect an LED in series with a 470ohm resistor between P8_07 and ground. The led is blinked on and off by setting the digital pin `HIGH` and `LOW` every `interval` seconds (set it in the `render()` function). 
+This sketch is the hello world of embedded interactive audio. Better known as bleep, it 
+produces a sine tone.
 
-Firstly the pin mode must be set to output mode: `pinModeFrame(context, 0, P8_07, OUTPUT);` in the `setup()` function. The output of the digital pins is set by the following code: `digitalWriteFrame(context, n, P8_07, status);` where `status` can be equal to either `HIGH` or `LOW`. When set `HIGH` the pin will give 3.3V, when set to `LOW` 0V.
+The frequency of the sine tone is determined by a global variable, `gFrequency`. 
+The sine tone is produced by incrementing the phase of a sin function 
+on every audio frame.
 
-To keep track of elapsed time we have a sample counter `count`. When `count` reaches a certain limit it switches state to either `HIGH` or `LOW` depending on its current state. In this case the limit is `context->digitalSampleRate*interval` which allows us to write the desired interval in seconds, the value of which is stored in `interval`.
+In render() you'll see a nested for loop structure. You'll see this in all Bela projects. 
+The first for loop cycles through 'audioFrames', the second through 'audioChannels' (in this case left 0 and right 1). 
+It is good to familiarise yourself with this structure as it's fundamental to producing sound with the system.
 
-## basic_button
 
-This sketch brings together digital out with digital in. The program will read a button and turn the LED on and off according to the state of the button.
+
+# scope
+
+Oscilloscope in-browser
+-----------------------
+
+This example demonstrates the scope feature of the IDE.
+
+The scope is instantiated at the top of the file via `Scope scope;`
+
+In `setup()` we define how many channels the scope should have and the sample 
+rate that it should run at via `scope.setup(3, context->audioSampleRate)`.
+
+In `render()` we choose what the scope log via `scope.log(out, out2, out3)`. 
+In this example the scope is logging three sine waves with different phases. To see
+the output click on the <b>Open Scope</b> button.
+
+An additional option is to set the trigger of the oscilloscope from within `render()`.
+In this example we are triggering the scope when oscillator 1 becomes less than 
+oscillator 2 via `scope.trigger()`. Note that this functionality only takes effect
+when the triggering mode is set to custom in the scope UI.
+
+# print
+
+Printing to the console
+-----------------------
+
+This example demonstrates how to print to the console. When working within the audio thread
+use the function rt_printf(). This has the same functionality as printf() but is safe to call
+from the audio thread. However, make sure to not make too many calls to this function within a
+render loop as this may overload the CPU and/or stall communication with the board.
+In the render() function above a counter is implemented in order to only print to the console
+after a specified interval has passed. A counter variable is used to keep track of the amount
+of samples elapsed after starting the program.
+The usage of rt_printf() is identical to printf(): http://en.cppreference.com/w/cpp/io/c/fprintf
+
+# digital-input
+
+Blinking an LED
+---------------
+
+This sketch shows the simplest case of digital out. 
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/02-Digital_digital-output_bb.png)
+
+- Connect an LED in series with a 470ohm resistor between P8_07 and ground. 
+
+The led is blinked on and off by setting the digital pin `HIGH` and `LOW` every interval seconds which is set in 
+`render()`.
+
+In `setup()` the pin mode must be set to output mode via `pinMode()`. For example: 
+`pinMode(context, 0, P8_07, OUTPUT)`. 
+In `render()` the output of the digital pins is set by `digitalWrite()`. For example: 
+`digitalWrite(context, n, P8_07, status)` where `status` can be equal to 
+either `HIGH` or `LOW`. When set `HIGH` the pin will give 3.3V, when set to 
+`LOW` 0V.
+
+Note that there are two ways of specifying the digital pin: using the GPIO label (e.g. `P8_07`), or using the digital IO index (e.g. 0)
+
+To keep track of elapsed time we have a sample counter count. When the count reaches 
+a certain limit it switches state to either `HIGH` or `LOW` depending on its current 
+value. In this case the limit is `context->digitalSampleRate*interval` which 
+allows us to write the desired interval in seconds, stored in `interval`.
+# digital-input
+
+Switching an LED on and off
+---------------------------
+
+This example brings together digital input and digital output. The program will read 
+a button and turn the LED on and off according to the state of the button.
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/02-Digital_digital-input_bb.png)
 
 - connect an LED in series with a 470ohm resistor between P8_07 and ground.
 - connect a 1k resistor to P9_03 (+3.3V),
 - connect the other end of the resistor to both a button and P8_08
 - connect the other end of the button to ground.
 
-You will notice that the LED will normally stay on and will turn off as long as the button is pressed. This is due to the fact that the LED is set to the same value read at input P8_08. When the button is not pressed, P8_08 is `HIGH` and so P8_07 is set to `HIGH` as well, so that the LED conducts and emits light. When the button is pressed, P8_08 goes `LOW` and P8_07 is set to `LOW`, turning off the LED.
+Before using the digital pins we need to set whether they are input or output.
+This is done via `pinMode(context, 0, P8_08, INPUT);`.
 
-As an exercise try and change the code so that the LED only turns on when the button is pressed?
+You will notice that the LED will normally stay off and will turn on as long as 
+the button is pressed. This is due to the fact that the LED is set to the same 
+value read at input P8_08. When the button is not pressed, P8_08 is `LOW` and so 
+P8_07 is set to `LOW` as well, so that the LED conducts and emits light. When 
+the button is pressed, P8_08 goes `HIGH` and P8_07 is set to `HIGH`, turning off the LED.
 
-## basic_network
+Note that there are two ways of specifying the digital pin: using the GPIO label (e.g. `P8_07`), 
+or using the digital IO index (e.g. 0)
 
-This sketch allows you to send audio and sensor data over UDP to a DAW on the host. The host needs to run Udpioplugin which you can find here https://code.soundsoftware.ac.uk/projects/udpioplugin. Note that this sketch and the accompanying plugin are still in testing.
+As an exercise try and change the code so that the LED only turns off when 
+the button is pressed.
 
-## basic_passthru
+# level-meter
 
-This sketch demonstrates the simplest possible case of using audio: it passes audio input straight to audio output.
+Visualise music with leds
+-------------------------
 
-Note the nested for loop structure. You will see this in all Bela projects. The first for loop cycles through the audio frames, the second through each of the audio channels (in this case left 0 and right 1). 
+This sketch shows the simplest case of digital out. 
 
-We write samples to the audio output buffer like this: `context->audioOut[n * context->audioChannels + ch]` where n is the current audio frame and ch is the current channel, both provided by the nested for loop structure.
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/02-Digital_level-meter_bb.png)
 
-We can access samples in the audio input buffer in a similar way, like this: `context->audioIn[n * context->audioChannels + ch]`.
 
-So a simple audio pass through is achieved by setting output buffer equal to input buffer: `context->audioOut[n * context->audioChannels + ch] = context->audioIn[n * context->audioChannels + ch]`.
+- Connect an LED in series with a 470ohm resistor between every Digital pin 0 - 9 and ground.
 
-## cape_test
+# analog-input
 
-This sketch is for testing purposes only. Each analog input should be connected to each analog output 0-0, 1-1, etc. The board will then produce either a 880Hz pulse if the every channel is functioning or a 220Hz continuous tone if one of the channels is not working. A message will be printed to the terminal window that details the particular channel that is not working.
+Connecting potentiometers
+-------------------------
 
-## d-box
+This sketch produces a sine tone, the frequency and amplitude of which are 
+modulated by data received on the analog input pins. Before looping through each audio 
+frame, we declare a value for the `frequency` and `amplitude` of our sine tone; 
+we adjust these values by taking in data from analog sensors (for example potentiometers)
+with `analogRead()`.
 
-These files are from the d-box hackable musical instrument. See https://code.soundsoftware.ac.uk/publications/128?project_id=beaglert for more information.
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/03-Analog_analog-input_bb.png)
 
-## filter_FIR
+- connect a 10K pot to 3.3V and GND on its 1st and 3rd pins.
+- connect the 2nd middle pin of the pot to analogIn 0.
+- connect another 10K pot in the same way but with the middle pin connected to analogIn 1.
 
-This sketch implements a finite impulse response filter.
+The important thing to notice is that audio is sampled twice as often as analog 
+data. The audio sampling rate is 44.1kHz (44100 frames per second) and the 
+analog sampling rate is 22.05kHz (22050 frames per second). Notice that we are 
+processing the analog data and updating frequency and amplitude only on every 
+second audio sample, since the analog sampling rate is half that of the audio.
 
-## filter_IIR
+````
+if(!(n % gAudioFramesPerAnalogFrame)) {
+    // Even audio samples: update frequency and amplitude from the matrix
+    frequency = map(analogRead(context, n/gAudioFramesPerAnalogFrame, gSensorInputFrequency), 0, 1, 100, 1000);
+    amplitude = analogRead(context, n/gAudioFramesPerAnalogFrame, gSensorInputAmplitude);
+}
+````
 
-This sketch implements a infinite impulse response filter.
+# analog-output
 
-## oscillator_bank
+Fading LEDs
+-----------
 
-These files demonstrate an oscillator bank implemented in assembly code that is used as part of the d-box project.
+This sketch uses a sine wave to drive the brightness of a series of LEDs 
+connected to the eight analog out pins. Again you can see the nested `for` loop 
+structure but this time for the analog output channels rather than the audio.
 
-## samples
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/03-Analog_analog-output_bb.png)
 
-This sketch shows how to playback audio samples from a buffer.
+- connect an LED in series with a 470ohm resistor between each of the analogOut pins and ground.
 
-An audio file is loaded into a buffer `SampleData` as `gSampleData`. This is accessed with a read pointer that is incremented at audio rate within the render function: `out += gSampleData.samples[gReadPtr++]`.
+Within the first for loop in render we cycle through each frame in the analog 
+output matrix. At each frame we then cycle through the analog output channels 
+with another for loop and set the output voltage according to the phase of a 
+sine tone that acts as an LFO. The analog output pins can provide a voltage of 
+~4.092V.
 
-Note that the read pointer is stopped from incrementing past the length of the `gSampleData`. This is achieved by comparing the read pointer value against the sample length which we can access as follows: `if(gReadPtr >= gSampleData.sampleLen)`
+The output on each pin is set with `analogWrite()` within the for loop that 
+cycles through the analog output channels. This needs to be provided with 
+arguments as follows `analogWrite(context, n, channel, out)`. Channel is 
+where the you give the address of the analog output pin (in this case we cycle 
+through each pin address in the for loop), out is the variable that holds the 
+desired output (in this case set by the sine wave) and `n` is the frame number 
+(given by the other for loop).
 
-The sample is triggered by keyboard input: (a) starts sample playback, (s) stops sample playback. The triggering is treated as a lower priority task to the audio. You can see this at the bottom of the render function: `Bela_scheduleAuxiliaryTask(gTriggerSamplesTask)`;
+Notice that the phase of the brightness cycle for each led is different. This 
+is achieved by updating a variable that stores a relative phase value. This 
+variable is advanced by pi/4 (1/8 of a full rotation) for each channel giving 
+each of the eight LEDs a different phase.
 
-## tank_wars
+# scope-analog
 
-This sketch uses the analog outputs to draw a tank wars game using vector graphics. Best viewed on an analog oscilloscope.
+Scoping sensor input
+-------------------------
+
+This example reads from analogue inputs 0 and 1 via `analogRead()` and 
+generates a sine wave with amplitude and frequency determined by their values. 
+It's best to connect a 10K potentiometer to each of these analog inputs. Far 
+left and far right pins of the pot go to 3.3V and GND, the middle should be 
+connected to the analog in pins.
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/03-Analog_analog-input_bb.png)
+
+The sine wave is then plotted on the oscilloscope. Click the Open Scope button to 
+view the results. As you turn the potentiometers you will see the amplitude and 
+frequency of the sine wave change. You can also see the two sensor readings plotted
+on the oscilloscope.
+
+The scope is initialised in `setup()` where the number of channels and sampling rate
+are set.
+
+`````
+scope.setup(3, context->audioSampleRate);
+`````
+
+We can then pass signals to the scope in `render()` using:
+
+``````
+scope.log(out, gIn1, gIn2);
+``````
+
+This project also shows as example of `map()` which allows you to re-scale a number 
+from one range to another. Note that `map()` does not constrain your variable 
+within the upper and lower limits. If you want to do this use the `constrain()`
+function.
+

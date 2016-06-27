@@ -82,5 +82,8 @@ Bela has gone through a successful Kickstarter campaign in March 2016: see [here
 
 Bela has been developed within the [Augmented Instruments Laboratory](http://www.eecs.qmul.ac.uk/~andrewm/) in the [Centre for Digital Music](http://c4dm.eecs.qmul.ac.uk/) at Queen Mary University of London.
 
-![Bela](https://github.com/BelaPlatform/bela/wiki/Images/WHY/INTRO_logos.png)
+(c) 2016 Augmented Instruments Laboratory: Andrew McPherson, Astrid Bin, Liam Donovan, Christian Heinrichs, Robert Jack, Giulio Moro, Laurel Pardue, Victor Zappi. All rights reserved.
 
+The Bela software is distributed under the GNU Lesser General Public License (LGPL 3.0), available here: https://www.gnu.org/licenses/lgpl-3.0.txt
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/WHY/INTRO_logos.png)

@@ -108,9 +108,3 @@ The oscilloscope has all the features you would expect from a regular scope incl
 The IDE also features a documentation tab where information on the Bela Context and a reference for the API can be found. This is a good place to find out information about the functions available to you and the variables you need to pass them.
 
 <a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_documentation.png" width="500px">
-
-## Debugger
-
-The IDE has a Debugging function which when active will step through your code one line at a time printing the value of all variables to the console window. This can be very helpfully if you have a mysterious bug that is causing a segmentation fault or other error that doesn't give information as to the cause.
-
-<a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_debug.png" width="500px">

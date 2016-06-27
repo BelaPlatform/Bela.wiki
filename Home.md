@@ -1,3 +1,5 @@
+**NOTE:** we are actively updating this wiki through to the end of June.
+
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/belaLogo_june2016_black.png)
 
 # Introducing Bela
@@ -9,7 +11,7 @@ On this Wiki you'll find all the information you'll need to get started making p
 - To find out more about Bela and how and why it was built visit [[ What is Bela?]]
 - To learn about the browser-based IDE visit [[Bela IDE]]
 - To get an overview of coding in Bela visit [[Introduction to Bela Code]]
-- To see what is possible to make with Bela visit [Made with Bela](http://bela.io)
+- To see what is possible to make with Bela visit [Made with Bela](http://bela.io/#portfolio)
 - To understand the hardware available on Bela visit [[Hardware Explained]]
 
 Otherwise just start working your way through the below pages.
@@ -18,7 +20,7 @@ Otherwise just start working your way through the below pages.
 
 Here you'll find a step-by-step guide to setting up the hardware and installing the necessary drivers to get Bela up and running.
 
-### [[Building projects with Bela]] 
+### Building projects with Bela
 
 There are two main ways of building projects with Bela:
 
@@ -46,7 +48,7 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Running Bela projects automatically on boot ]]
 
-* [[ Connecting Bela to the wifi ]]
+* [[ Connecting Bela to wifi ]]
 
 * [[ Timing and IO in Bela ]]
 
