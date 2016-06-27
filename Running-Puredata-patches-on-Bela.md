@@ -59,7 +59,7 @@ Libpd on Bela is a port of the original libpd with a few minor modifications to 
 * To start a new libpd project in the browser IDE navigate to the `Project Explorer` tab and click `New Project`. You will then be presented with a dialogue allowing you to choose between a C++ or a Puredata project. Select Puredata.
 
 ![pd-project-tab](https://github.com/BelaPlatform/bela/wiki/Images/PD/pd-project-tab.png)
-![new-pd](https://github.com/BelaPlatform/bela/wiki/Images/PD/new-pd.png)
+![pd-new](https://github.com/BelaPlatform/bela/wiki/Images/PD/pd-new.png)
 
 * You can now simply drag-and-drop your PD patch into the browser IDE. Note that the top-level patch needs to be named `_main.pd`. This will replace the default patch displayed in the browser window. All patches can be visualised in the browser, however you will need to edit any patches locally within Puredata. Get the latest version of Pd from here: [http://puredata.info/downloads/pure-data](http://puredata.info/downloads/pure-data)
 
