@@ -220,3 +220,13 @@ Filesystem at /dev/mmcblk0p2 is mounted on /; on-line resizing required
 old_desc_blocks = 1, new_desc_blocks = 1
 The filesystem on /dev/mmcblk0p2 is now 926054 blocks long.
 ```
+
+* Done! You can test the size of your filesystem with
+```bash
+$df -h /
+```
+which will return something like:
+```
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/mmcblk0p2  3.5G  1.9G  1.5G  57% /
+```
