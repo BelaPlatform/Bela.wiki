@@ -80,7 +80,7 @@ In case the IDE is not showing up try the following:
 sudo kextunload /Library/Extensions/HoRNDIS.kext
 sudo kextload /Library/Extensions/HoRNDIS.kext
 ```
-note that you may be prompted to enter your computer's password. If that happens, type it in and press enter. Note that there will be no characters or **\*** displayed in the terminal window as you type the password in.
+note that you may be prompted to enter your computer's password. If that happens, type it in and press enter. Note that there will be no characters or * will be displayed in the terminal window as you type the password in.
 * if none of the above works, go to the [Test ssh connection](#test-ssh-connection) section below to troubleshoot even further.
 
 ### Linux users
@@ -90,7 +90,7 @@ If you're using Linux, everything you need should already be on your machine!
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
 * depending on your system's configuration, everything could already be working. Open a browser and go to [http://192.168.7.2] , if the IDE show ups then **you are all set** and you can go to [Build your first project](#build-your-first-project). 
 
-#### Troubleshooting - Linux
+##### Troubleshooting - Linux
 If you are having trouble, you may have to manually turn the interface on: bring up a terminal and type 
 ```bash
 $ ifconfig
@@ -145,7 +145,7 @@ To find out more about building projects with Bela visit:
 ------------------------------
  
 
-## Troubleshooting
+##### Troubleshooting
 
 ### Test ssh connection
 ### (for terminal users)
