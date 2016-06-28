@@ -106,12 +106,9 @@ where you will have to replace interfaceName with the name of the machine connec
 If you're using Windows you'll need to install the following network drivers:
 * http://beagleboard.org/static/Drivers/Windows/BONE_D64.exe (Windows 64 bit) or 
 * http://beagleboard.org/static/Drivers/Windows/BONE_DRV.exe (Windows 32bit)
-   * Note #1: Windows Driver Certification warning may pop up two or three times. Click "Ignore", "Install" or "Run"
-   * Note #2: To check if you're running 32 or 64-bit Windows see this: https://support.microsoft.com/kb/827218.
-   * Note #3: On systems without the latest service release, you may get an error (0xc000007b). In that case, please install the following and retry: https://www.microsoft.com/en-us/download/confirmation.aspx?id=13523.
-   * Note #4: You may need to reboot Windows.
-   * Note #5: These drivers have been tested to work up to Windows 10
-   * Note #6: for more info visit [http://beagleboard.org/getting-started](the manufacturer's website)
+   * **Note**: Windows Driver Certification warning may pop up two or three times. Click "Ignore", "Install" or "Run"
+   * **Note**: You may need to reboot Windows.
+   * **Note**: for more info visit [http://beagleboard.org/getting-started](the manufacturer's website)
 
 Plug in the board using the USB cable and wait about 40 seconds.
 Depending on your system configuration, everything could already be working. Open a browser and go to [http://192.168.7.2], if the IDE show ups then **you are all set** and you can jump to [Build your first project](#build-your-first-project). 
