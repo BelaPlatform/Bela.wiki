@@ -44,6 +44,14 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 ### [[FAQs and extra info]]
 
+* [[ Manage your SD card ]]
+
+ * [[ Flashing a disk image to an SD card ]]
+
+ * [[ Backing up an SD card ]]
+
+ * [[ Resizing a file system on an SD card ]]
+
 * [[ Flashing or backing up your SD card ]]
 
 * [[ Running Bela projects automatically on boot ]]
