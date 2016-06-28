@@ -62,12 +62,12 @@ NOTE: this requires a reboot.
 
 Now you should be ready to go:
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* open a browser and go to http://192.168.7.2, the IDE should show up. Now go to [Build your first project](#build-your-first-project).
+* open a browser and go to http://192.168.7.2 . If the IDE shows up, then *you are all set* and you can jump to [Build your first project](#build-your-first-project).
 
 ##### Troubleshooting
 
 In case the IDE is not showing up try the following:
-* go to System Preferences->Network, click the + symbol at the bottom left. From the popup window, select "Beaglebone Black"
+* go to _System Preferences->Network_, click the + symbol at the bottom left. From the popup window, select "Beaglebone Black"
 
 ![MacNetwork](https://github.com/BelaPlatform/bela/wiki/Images/ss_dhcp.png)
 
@@ -81,7 +81,7 @@ Alternatively if you're comfortable with the terminal jump to the [Test ssh conn
 If you're using Linux everything you need should already be on your machine!
 
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* depending on your system's configuration, everything could already be working. Open a browser and go to http://192.168.7.2, if the IDE show ups then you are all set and you can go to [Build your first project](#build-your-first-project). 
+* depending on your system's configuration, everything could already be working. Open a browser and go to http://192.168.7.2, if the IDE show ups then *you are all set* and you can go to [Build your first project](#build-your-first-project). 
 
 If you are having trouble, you may have to manually turn the interface on: bring up a terminal and type 
 ```bash
@@ -106,7 +106,9 @@ If you're using Windows you'll need to install the following network drivers:
    * Note #6: for more info visit [http://beagleboard.org/getting-started](the manufacturer's website)
 
 Plug in the board using the USB cable and wait about 40 seconds.
-Depending on your system configuration, everything could already be working. Open a browser and go to http://192.168.7.2, if the IDE show ups then you are all set and you can jump to [Build your first project](#build-your-first-project). 
+Depending on your system configuration, everything could already be working. Open a browser and go to http://192.168.7.2, if the IDE show ups then *you are all set* and you can jump to [Build your first project](#build-your-first-project). 
+
+##### Troubleshooting
 
 If the IDE does NOT show up, then try the following:
 * go to the network connections panel of Windows Control Panel, select the BeagleBone among the available interfaces (probably named _"Linux Ethernet Rndis Gadget"_ or similar), right click on it and choose _"Properties"_. Then click on _"Internet Protocol Version 4 (TCP/IPv4)"_ and press the _"Properties"_ button. Fill-in the details as per the image below.
