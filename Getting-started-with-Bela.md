@@ -62,27 +62,35 @@ NOTE: this requires a reboot.
 
 Now you should be ready to go:
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* open a browser and go to http://192.168.7.2 . If the IDE shows up, then **you are all set** and you can jump to [Build your first project](#build-your-first-project).
+* open a browser and go to [http://192.168.7.2] . If the IDE shows up, then **you are all set** and you can jump to [Build your first project](#build-your-first-project).
 
-##### Troubleshooting
+##### Troubleshooting - Mac OS 
 
 In case the IDE is not showing up try the following:
 * go to _System Preferences->Network_, click the + symbol at the bottom left. From the popup window, select "Beaglebone Black"
+* now set the "Configure IP v4" field to "Using DHCP with manual address" and set the IP address to 192.168.7.1 as in the image below
 
 ![MacNetwork](https://github.com/BelaPlatform/bela/wiki/Images/ss_dhcp.png)
 
-* now set the "Configure IP v4" field to "Using DHCP with manual address" and set the IP address to 192.168.7.1
-* click apply and wait a few seconds, the indicator close to the icon should turn green
-* open a browser and go to http://192.168.7.2, the IDE should show up, so you can jump to [Build your first project](#build-your-first-project).
-Alternatively if you're comfortable with the terminal jump to the [Test ssh connection](#test-ssh-connection) section below to check that everything is working properly.
+* click apply and wait a few seconds, the indicator next to the icon should turn green
+
+* open a browser and go to [http://192.168.7.2] , the IDE should show up, so you can jump to [Build your first project](#build-your-first-project).
+* if that is still not the case, you may want to try to reload the kernel extensions (or you could try to reboot you computer, but this is quicker). Open up a terminal and run
+```bash
+sudo kextunload /Library/Extensions/HoRNDIS.kext
+sudo kextload /Library/Extensions/HoRNDIS.kext
+```
+note that you may be prompted to enter your computer's password. If that happens, type it in and press enter. Note that there will be no characters or **\*** displayed in the terminal window as you type the password in.
+* if none of the above works, go to the [Test ssh connection](#test-ssh-connection) section below to troubleshoot even further.
 
 ### Linux users
 
-If you're using Linux everything you need should already be on your machine!
+If you're using Linux, everything you need should already be on your machine!
 
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* depending on your system's configuration, everything could already be working. Open a browser and go to http://192.168.7.2, if the IDE show ups then **you are all set** and you can go to [Build your first project](#build-your-first-project). 
+* depending on your system's configuration, everything could already be working. Open a browser and go to [http://192.168.7.2] , if the IDE show ups then **you are all set** and you can go to [Build your first project](#build-your-first-project). 
 
+#### Troubleshooting - Linux
 If you are having trouble, you may have to manually turn the interface on: bring up a terminal and type 
 ```bash
 $ ifconfig
@@ -106,9 +114,9 @@ If you're using Windows you'll need to install the following network drivers:
    * Note #6: for more info visit [http://beagleboard.org/getting-started](the manufacturer's website)
 
 Plug in the board using the USB cable and wait about 40 seconds.
-Depending on your system configuration, everything could already be working. Open a browser and go to http://192.168.7.2, if the IDE show ups then **you are all set** and you can jump to [Build your first project](#build-your-first-project). 
+Depending on your system configuration, everything could already be working. Open a browser and go to [http://192.168.7.2], if the IDE show ups then **you are all set** and you can jump to [Build your first project](#build-your-first-project). 
 
-##### Troubleshooting
+##### Troubleshooting - Windows
 
 If the IDE does NOT show up, then try the following:
 * go to the network connections panel of Windows Control Panel, select the BeagleBone among the available interfaces (probably named _"Linux Ethernet Rndis Gadget"_ or similar), right click on it and choose _"Properties"_. Then click on _"Internet Protocol Version 4 (TCP/IPv4)"_ and press the _"Properties"_ button. Fill-in the details as per the image below.
@@ -125,7 +133,7 @@ NOTE: if you're using Windows you will need a toolkit that allows you to use ssh
 
 Before building your first project it's a good idea to acquaint yourself with Bela's hardware. An explanation of everything that you have at your disposal and how it works can be found in the [[ Hardware explained]] section.
 
-Building projects with the browser-based IDE couldn't be easier. Make sure your flashed SD card is inserted into the BeagleBone Black and connect the USB to the mini-USB port on the same side as the ether-net port. Then plug in your BBB to the computer and once it is up and running (under a minute the first time you run) open a browser and go to http://192.168.7.2/
+Building projects with the browser-based IDE couldn't be easier. Make sure your flashed SD card is inserted into the BeagleBone Black and connect the USB to the mini-USB port on the same side as the ethernet port. Then plug in your BBB to the computer and once it is up and running (under a minute the first time you run) open a browser and go to [http://192.168.7.2/]
 
 You can edit the code in the browser window, click the button to compile and run it on the board. The IDE also allows you to manage projects in the *Project Explorer* tab, to edit project settings in the *Project Settings* tab, to explore many examples in the *Code Examples* tab and to browse the built-in documentation in the *Documentation* tab. Messages from the compiler will be displayed in the browser window. A full explanation of the IDE can be found at [[Bela IDE]].
 
