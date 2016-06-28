@@ -142,7 +142,6 @@ To find out more about building projects with Bela visit:
 ------------------------------
  
 ### Test the ssh connection
-### (for terminal users)
 
 When using the USB network connection, the BBB has a self-assigned IP of 192.168.7.2, we will log in with username *root* and an empty password.
 
