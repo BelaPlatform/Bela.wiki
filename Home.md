@@ -58,6 +58,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Connecting Bela to wifi ]]
 
+* [[ Powering Bela with an external power source]]
+
 * [[ Timing and IO in Bela ]]
 
 * [[ Hardware explained]]
