@@ -81,7 +81,7 @@ sudo kextunload /Library/Extensions/HoRNDIS.kext
 sudo kextload /Library/Extensions/HoRNDIS.kext
 ```
 note that you may be prompted to enter your computer's password. If that happens, type it in and press enter. Note that there will be no characters or * will be displayed in the terminal window as you type the password in.
-* if none of the above works, go to the [Test ssh connection](#test-ssh-connection) section below to troubleshoot even further.
+* if none of the above works, go to the [Test the ssh connection](#test-the-ssh-connection) section below to troubleshoot even further.
 
 ### Linux users
 
@@ -120,7 +120,7 @@ If the IDE does NOT show up, then try the following:
 
 ![MacNetwork](https://github.com/BelaPlatform/bela/wiki/Images/win.png)
 
-Now try again to open a browser and go to http://192.168.7.2, hopefully the IDE will show up now, so you can jump to [Build your first project](#build-your-first-project). In case it does not or if you plan to use ssh as well, jump to the *Test the ssh connection* section below to check that everything is working properly.
+Now try again to open a browser and go to http://192.168.7.2, hopefully the IDE will show up now, so you can jump to [Build your first project](#build-your-first-project). In case it does not or if you plan to use ssh as well, jump to the [Test the ssh connection](#test-the-ssh-connection) section below to check that everything is working properly.
 
 NOTE: if you're using Windows you will need a toolkit that allows you to use ssh and some other basic shell tools. The shell scripts in this project have been tested with *mingw* http://sourceforge.net/projects/mingw/. Make sure you install the optional package `rsync` with it. You will want to note that in order to paste code into the mingw terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
 
@@ -141,17 +141,15 @@ To find out more about building projects with Bela visit:
 
 ------------------------------
  
-
-##### Troubleshooting
-
-### Test ssh connection
+### Test the ssh connection
 ### (for terminal users)
 
-When using the USB network connection, the BBB has a self-assigned IP of 192.168.7.2, we will log in with username *root* and an empty password (older images have a password 'a').
+When using the USB network connection, the BBB has a self-assigned IP of 192.168.7.2, we will log in with username *root* and an empty password.
 
-If you have gone through operating system-specific steps above, you should be able to connect to the beaglebone with 
-
-`$ ssh root@192.168.7.2`
+If you have gone through operating system-specific steps above, you should be able to connect to the BeagleBone Black by opening a terminal and entering the following:
+```bash
+$ ssh root@192.168.7.2
+```
 
 According to the settings of your ssh client, you might, or might not, be prompted with something along the lines of 
 
@@ -163,4 +161,20 @@ type `yes` and press the return key.
 
 If everything is ok, you will now be displayed the BBB prompt:
 
-`root@arm ~$`
+`root@bela ~$`
+
+If it does not work, make sure you installed the drivers for your operating system and you rebooted after installing them.
+At that point, try to get a list of the network interfaces from the terminal with `ifconfig` on Mac or Linux and `ipconfig` on Windows and check that your computer is assigned the address 192.168.7.1 in the ethernet-over-usb interface to the BeagleBone, as outlined above.
+
+### Last resort
+
+In case none of the above works and you have the possibility to connect the BeagleBone through an ethernet cable to a home router, try the following:
+* once connected, the BeagleBone will expect a DHCP server on the port to assign an IP address to it. This should work on most home router configurations.
+* you can then retrieve that IP address from your router's configuration panel, typically in the "attached devices" panel. Consult your router's manual to help you through these two steps.
+* try then to connect to the IDE by opening in your web browser the page http://1.2.3.4 (where 1.2.3.4 is the IP address you retrieved at the previous step), or, from the terminal:
+```bash
+$ ssh 1.2.3.4
+```
+
+If not even this works, then you may have a faulty unit or a faulty SD card. Try first to re-flash the SD card or use a different SD card. If that fails, please get in touch with us at info [at] bela.io.
+
