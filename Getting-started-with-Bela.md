@@ -16,8 +16,8 @@ Before starting, make sure you have:
 * Beaglebone Black
 * Bela cape
 * standard-A to mini-B USB cable
-* 2GB or larger micro-SD card
-* Optional, but recommended: up to two 3-ways female connectors for audio in/out from the cape. You will probably want some sort of stereo female jack connector at the other end.
+* 4GB or larger micro-SD card
+* two audio adapter cables for audio in/out
 
 ![Cape and BBB](https://github.com/BelaPlatform/bela/wiki/Images/cape_n_bela.jpg)
 
@@ -31,6 +31,8 @@ Stack the audio cape on top of the Beaglebone Black (BBB). Make sure all the pin
 
 ## Bela SD card image
 
+You will need an SD card with the Bela image on it before continuing.
+If you do not have one, you can find 
 In case you did not get a Bela SD card with your kit, you will need to follow the instructions detailed here to flash your own SD card:
 [[ Flashing or backing up your SD card]]
 Once you have your SD card, Insert it into the BBB and plug it into your computer with the USB cable. The BBB will boot up after around 40 seconds and advertise itself to your computer as a network interface.
