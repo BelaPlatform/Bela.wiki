@@ -111,7 +111,7 @@ If you're using Windows you'll need to install the following network drivers:
    * **Note**: for more info visit [http://beagleboard.org/getting-started](the manufacturer's website)
 
 Plug in the board using the USB cable and wait about 40 seconds.
-Depending on your system configuration, everything could already be working. Open a browser and go to [http://192.168.7.2], if the IDE show ups then **you are all set** and you can jump to [Build your first project](#build-your-first-project). 
+Depending on your system configuration, everything could already be working. Open a browser and go to [192.168.7.2](http://192.168.7.2), if the IDE show ups then **you are all set** and you can jump to [Build your first project](#build-your-first-project). 
 
 ##### Troubleshooting - Windows
 
