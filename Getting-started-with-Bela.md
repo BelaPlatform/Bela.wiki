@@ -73,39 +73,49 @@ In case the IDE is not showing up try the following:
 
 * now set the "Configure IP v4" field to "Using DHCP with manual address" and set the IP address to 192.168.7.1
 * click apply and wait a few seconds, the indicator close to the icon should turn green
-* open a browser and go to http://192.168.7.2, the IDE should show up or go to [Build your first project](#build-your-first-project). Alternatively if you're comfortable with the terminal jump to the [Test ssh connection](#test-ssh-connection) section below to check that everything is working properly.
+* open a browser and go to http://192.168.7.2, the IDE should show up, so you can jump to [Build your first project](#build-your-first-project).
+Alternatively if you're comfortable with the terminal jump to the [Test ssh connection](#test-ssh-connection) section below to check that everything is working properly.
 
 ### Linux users
 
-In you're using Linux everything you need should already be on your machine!
+If you're using Linux everything you need should already be on your machine!
 
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* open a browser and go to http://192.168.7.2, the IDE should show up or go to [Build your first project](#build-your-first-project). 
+* depending on your system's configuration, everything could already be working. Open a browser and go to http://192.168.7.2, if the IDE show ups then you are all set and you can go to [Build your first project](#build-your-first-project). 
 
-In case it does not (or if it does but you plan to use ssh via the terminal as well) jump to the [Test ssh connection](#test-ssh-connection) section below to check that everything is working properly.
-
-If you are having trouble, you may have to manually turn the interface on: the 
-
-`ifconfig`
-
-command will show you the list of available interfaces on your computer, one of them will be the BeagleBone Black. Once you identify the name of the interface, you have to assign your computer an IP address on that interface:
-
-`ifconfig interfaceName up 192.168.7.1`
-
+If you are having trouble, you may have to manually turn the interface on: bring up a terminal and type 
+```bash
+$ ifconfig
+```
+The command will return a list of the network interfaces available on your computer, one of them will be the BeagleBone Black. Once you identify the name of the interface, you have to self-assign an IP address on that interface. To do so, run:
+```bash
+$ ifconfig interfaceName up 192.168.7.1
+```
 where you will have to replace interfaceName with the name of the machine connected to the BeagleBone Black.
 
 ### Windows users
 
-If you're using Windows you'll need to install the following network drivers and follow these steps: 
+If you're using Windows you'll need to install the following network drivers:
 * http://beagleboard.org/static/Drivers/Windows/BONE_D64.exe (Windows 64 bit) or 
 * http://beagleboard.org/static/Drivers/Windows/BONE_DRV.exe (Windows 32bit)
-* in the network connections manually set the IP address for the BBB to 192.168.7.1
+   * Note #1: Windows Driver Certification warning may pop up two or three times. Click "Ignore", "Install" or "Run"
+   * Note #2: To check if you're running 32 or 64-bit Windows see this: https://support.microsoft.com/kb/827218.
+   * Note #3: On systems without the latest service release, you may get an error (0xc000007b). In that case, please install the following and retry: https://www.microsoft.com/en-us/download/confirmation.aspx?id=13523.
+   * Note #4: You may need to reboot Windows.
+   * Note #5: These drivers have been tested to work up to Windows 10
+   * Note #6: for more info visit [http://beagleboard.org/getting-started](the manufacturer's website)
+
+Plug in the board using the USB cable and wait about 40 seconds.
+Depending on your system configuration, everything could already be working. Open a browser and go to http://192.168.7.2, if the IDE show ups then you are all set and you can jump to [Build your first project](#build-your-first-project). 
+
+If the IDE does NOT show up, then try the following:
+* go to the network connections panel of Windows Control Panel, select the BeagleBone among the available interfaces (probably named _"Linux Ethernet Rndis Gadget"_ or similar), right click on it and choose _"Properties"_. Then click on _"Internet Protocol Version 4 (TCP/IPv4)"_ and press the _"Properties"_ button. Fill-in the details as per the image below.
 
 ![MacNetwork](https://github.com/BelaPlatform/bela/wiki/Images/win.png)
 
-* Open a browser and go to http://192.168.7.2, the IDE should show up or go to [Build your first project](#build-your-first-project). In case it does not (or if it does but you plan to use ssh as well) jump to the *Test the ssh connection* section below to check that everything is working properly.
+Now try again to open a browser and go to http://192.168.7.2, hopefully the IDE will show up now, so you can jump to [Build your first project](#build-your-first-project). In case it does not or if you plan to use ssh as well, jump to the *Test the ssh connection* section below to check that everything is working properly.
 
-NOTE: if you're using Windows you will need a toolkit that allows you to use ssh and some other basic shell tools. The shell scripts in this project have been tested with *mingw* http://sourceforge.net/projects/mingw/. Make sure you install also a copy of rsync with it. You will want to note that in order to paste code into the mingw terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
+NOTE: if you're using Windows you will need a toolkit that allows you to use ssh and some other basic shell tools. The shell scripts in this project have been tested with *mingw* http://sourceforge.net/projects/mingw/. Make sure you install the optional package `rsync` with it. You will want to note that in order to paste code into the mingw terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
 
 ------------------------------
 
