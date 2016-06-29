@@ -6,19 +6,15 @@
 
 [Bela](http://www.bela.io) is an open-source embedded system for real-time audio processing with ultra-low latency. Based on the [BeagleBone Black](http://beagleboard.org/bone) single-board computer and featuring a custom hardware and software environment, Bela integrates audio processing and sensor connectivity in a single high-performance package. Bela has been designed to be a flexible platform for musicians, instrument designers, audio enthusiasts and interactive artists.
 
-On this Wiki you'll find all the information you'll need to get started making projects with Bela. Before getting set up and going through the example projects it's a good idea to read the following:
-
-- To find out more about Bela and how and why it was built visit [[ What is Bela?]]
-- To learn about the browser-based IDE visit [[Bela IDE]]
-- To get an overview of coding in Bela visit [[Introduction to Bela Code]]
-- To see what is possible to make with Bela visit [Made with Bela](http://bela.io/#portfolio)
-- To understand the hardware available on Bela visit [[Hardware Explained]]
-
-Otherwise just start working your way through the below pages.
+On this Wiki you'll find all the information you'll need to get started making projects with Bela. To find out more about Bela and how and why it was built visit [[ What is Bela?]]. So let's get started.
 
 ### [[Getting started with Bela]]
 
-Here you'll find a step-by-step guide to setting up the hardware and installing the necessary drivers to get Bela up and running.
+Here you'll find a step-by-step guide to setting up the hardware and installing the necessary drivers to get Bela up and running. Before running the example projects it's a good idea to familiarise yourself with how Bela works.
+
+- To learn about the browser-based IDE visit [[Bela IDE]]
+- To get an overview of coding in Bela visit [[Introduction to Bela Code]]
+- To understand the hardware available on Bela visit [[Hardware Explained]]
 
 ### Building projects with Bela
 
