@@ -116,7 +116,7 @@ Depending on your system configuration, everything could already be working. Ope
 ##### Troubleshooting - Windows
 
 If the IDE does NOT show up, then try the following:
-* go to the network connections panel of Windows Control Panel, select the BeagleBone among the available interfaces (probably named _"Linux Ethernet Rndis Gadget"_ or similar), right click on it and choose _"Properties"_. Then click on _"Internet Protocol Version 4 (TCP/IPv4)"_ and press the _"Properties"_ button. Fill-in the details as per the image below.
+* open the Control Panel, select "Network and Internet" > "Network connections". The BeagleBone should show up with a name of the type "Local Area Connection Linux Ethernet Rndis Gadget". Right click on it and choose _Properties_. In the dialog (image below, left), click on _"Internet Protocol Version 4 (TCP/IPv4)"_ and press the _"Properties"_ button. Fill-in the details of as per the image below  (right ) and click exit on the two dialogs to exit.
 
 ![MacNetwork](https://github.com/BelaPlatform/bela/wiki/Images/win.png)
 
