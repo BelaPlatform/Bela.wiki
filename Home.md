@@ -36,7 +36,7 @@ Plus a handful of more experimental ways for the adventurous:
 
 Here you'll find documentation for the built-in examples that will guide you through all the basic commands of Bela.
 
-### [[FAQs and extra info]]
+### FAQs and extra info
 
 * [[ Manage your SD card ]]
 
