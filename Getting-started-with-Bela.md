@@ -36,7 +36,7 @@ Stack the audio cape on top of the Beaglebone Black (BBB). Make sure all the pin
 ## Bela SD card image
 
 You will need an SD card with the Bela image on it before continuing.
-You can download a copy of the image from [here](https://github.com/BelaPlatform/bela-image/releases/tag/v0.1)
+You can download a copy of the image from [here](https://github.com/BelaPlatform/bela-image/releases/tag/v0.1.0)
 
 In case you did not get a Bela SD card with your kit, you will need to follow the instructions to [flash the Bela image](Manage-your-sd-card#flashing-the-bela-image).
 
