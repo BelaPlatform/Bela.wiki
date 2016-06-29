@@ -1,6 +1,6 @@
 **NOTE:** we are actively updating this wiki through to the end of June.
 
-![Bela](https://github.com/BelaPlatform/bela/wiki/Images/belaLogo_june2016_black.png)
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/LOGOS/belaLogo_june2016_black.png)
 
 # Introducing Bela
 
