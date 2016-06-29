@@ -28,6 +28,8 @@ Stack the audio cape on top of the Beaglebone Black (BBB). Make sure all the pin
 ![Sideview](https://github.com/BelaPlatform/bela/wiki/Images/sideview.jpg)
 
 ------------------------------
+------------------------------
+
 
 # Software Setup
 
@@ -70,6 +72,8 @@ Now you should be ready to go:
 
 If you cannot see the IDE in the browser visit [Troubleshooting - Mac OS](#troubleshooting---mac-os).
 
+------------------------------
+
 ### Linux users
 
 If you're using Linux, everything you need should already be on your machine!
@@ -78,6 +82,8 @@ If you're using Linux, everything you need should already be on your machine!
 * depending on your system's configuration, everything could already be working. Open a browser and go to [192.168.7.2](http://192.168.7.2) , if the IDE show ups then **you are all set** and you can go to [Build your first project](#build-your-first-project). 
 
 If you cannot see the IDE in the browser visit [Troubleshooting - Linux](#troubleshooting---linux).
+
+------------------------------
 
 ### Windows users
 
@@ -95,6 +101,7 @@ If you cannot see the IDE in the browser visit [Troubleshooting - Windows](#trou
 
 
 
+------------------------------
 ------------------------------
 
 # Build your first project
