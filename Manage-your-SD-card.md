@@ -29,7 +29,7 @@ On **Windows**, we recommend the use of the GUI tool [Win 32 disk imager](https:
 
 If, instead, you prefer to use the **command line** on Windows, the dd program is [available](http://www.chrysocome.net/dd) and can be used in a similar way to what described below for Mac and Linux, though some commands may vary slightly.
 
-_NOTE: instructions below are for **Mac** and **Linux** users only and require the use of the terminal
+**NOTE**: instructions below are for **Mac** and **Linux** users only and require the use of the terminal
 
 ### Find the name of your SD card
 Put your SD card in the SD card reader and open a terminal.
