@@ -66,6 +66,8 @@ Now you should be ready to go:
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
 * open a browser and go to [192.168.7.2](http://192.168.7.2) . If the IDE shows up, then **you are all set** and you can jump to [Build your first project](#build-your-first-project).
 
+If you cannot see the IDE in the browser visit [Troubleshooting - Mac](#troubleshooting-mac).
+
 ### Linux users
 
 If you're using Linux, everything you need should already be on your machine!
