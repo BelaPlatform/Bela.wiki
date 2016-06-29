@@ -14,6 +14,8 @@ Here you'll find a step-by-step guide to setting up the hardware and installing 
 - To get an overview of coding in Bela visit [[Introduction to Bela Code]]
 - To understand the hardware available on Bela visit [[Hardware Explained]]
 
+But, first of all, make sure you setup your hardware and software appropriately and you can build a basic project, by  [[getting started with Bela]].
+
 ### Building projects with Bela
 
 There are two main ways of building projects with Bela:
