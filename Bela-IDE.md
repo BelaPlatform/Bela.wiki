@@ -79,6 +79,10 @@ This is also where it is possible to configure the behaviour of the IDE. You can
 
 ## Updating
 
+To update to the latest Bela project go to...
+
+<a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update.png" width="500px">
+
 ## Loading examples
 
 In the examples tab you will find many examples that cover most aspects of what's possible with Bela. Examples are arranged into topics to make them easy to navigate and can be loaded by clicking on the project name. These examples are good foundations to start building your own projects and we recommend saving a copy with a different name and experimenting with parameters and growing projects from there. 
