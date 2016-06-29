@@ -1,10 +1,6 @@
 #  Running Puredata patches on Bela
 
 
-**TO BE SPLIT INTO LIBPD FIRST, FOLLOWED BY HEAVY**
-
-
-Here's a quick guide to compiling Pd patches on Bela.
 
 There are two ways you can run Pd patches on Bela: using Enzien Audio's Heavy Audio Tools or using libpd.
 Libpd is a GUI-less version of Pd which allows to embed Pd patches into other programs, whereas Heavy is an online service that generates highly-optimized C code from a Pd patch.
