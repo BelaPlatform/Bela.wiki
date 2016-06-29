@@ -7,6 +7,8 @@
 3. [Build your first project](#build-your-first-project)
 
 ------------------------------
+------------------------------
+
 
 # Hardware Setup
 
@@ -109,6 +111,8 @@ To find out more about building projects with Bela visit:
 - [[Running Puredata patches on Bela]]
 
 ------------------------------
+------------------------------
+
 
 ## Troubleshooting
 
