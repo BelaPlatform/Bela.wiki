@@ -22,6 +22,7 @@ Below is a list of the sample sketches, and what they do.
 - [scope-analog](#scope-analog)
 
 -------------------------
+-------------------------
 
 # minimal
 
@@ -86,6 +87,7 @@ your input is mono - if it's not you will have to account for multiple channels)
 Note that `audioIn`, `audioOut`, `analogIn`, `analogOut` are all arrays (buffers).
 
 -------------------------
+-------------------------
 
 # passthrough
 
@@ -137,6 +139,7 @@ It is also possible to address the buffers directly, for example:
 `context->audioOut[n * context->audioOutChannels + ch]`.
 
 -------------------------
+-------------------------
 
 # sinetone
 
@@ -154,6 +157,7 @@ In render() you'll see a nested for loop structure. You'll see this in all Bela 
 The first for loop cycles through 'audioFrames', the second through 'audioChannels' (in this case left 0 and right 1). 
 It is good to familiarise yourself with this structure as it's fundamental to producing sound with the system.
 
+-------------------------
 -------------------------
 
 # scope
@@ -178,6 +182,7 @@ oscillator 2 via `scope.trigger()`. Note that this functionality only takes effe
 when the triggering mode is set to custom in the scope UI.
 
 -------------------------
+-------------------------
 
 # print
 
@@ -193,6 +198,7 @@ after a specified interval has passed. A counter variable is used to keep track 
 of samples elapsed after starting the program.
 The usage of rt_printf() is identical to printf(): http://en.cppreference.com/w/cpp/io/c/fprintf
 
+-------------------------
 -------------------------
 
 # digital-output
@@ -257,6 +263,7 @@ As an exercise try and change the code so that the LED only turns off when
 the button is pressed.
 
 -------------------------
+-------------------------
 
 # level-meter
 
@@ -270,6 +277,7 @@ This sketch shows the simplest case of digital out.
 
 - Connect an LED in series with a 470ohm resistor between every Digital pin 0 - 9 and ground.
 
+-------------------------
 -------------------------
 
 # analog-input
@@ -304,6 +312,7 @@ if(!(n % gAudioFramesPerAnalogFrame)) {
 ````
 
 -------------------------
+-------------------------
 
 # analog-output
 
@@ -337,6 +346,7 @@ is achieved by updating a variable that stores a relative phase value. This
 variable is advanced by pi/4 (1/8 of a full rotation) for each channel giving 
 each of the eight LEDs a different phase.
 
+-------------------------
 -------------------------
 
 # scope-analog
