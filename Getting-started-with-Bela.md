@@ -48,6 +48,8 @@ Communication between the BBB and the host pc takes place through the Ethernet o
 
 [Windows users](#windows-users)
 
+------------------------------
+
 
 ### MacOS users
 
@@ -63,6 +65,46 @@ NOTE: this requires a reboot.
 Now you should be ready to go:
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
 * open a browser and go to [192.168.7.2](http://192.168.7.2) . If the IDE shows up, then **you are all set** and you can jump to [Build your first project](#build-your-first-project).
+
+### Linux users
+
+If you're using Linux, everything you need should already be on your machine!
+
+* make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
+* depending on your system's configuration, everything could already be working. Open a browser and go to [192.168.7.2](http://192.168.7.2) , if the IDE show ups then **you are all set** and you can go to [Build your first project](#build-your-first-project). 
+
+### Windows users
+
+If you're using Windows you'll need to install the following network drivers:
+* http://beagleboard.org/static/Drivers/Windows/BONE_D64.exe (Windows 64 bit) or 
+* http://beagleboard.org/static/Drivers/Windows/BONE_DRV.exe (Windows 32bit)
+   * **Note**: Windows Driver Certification warning may pop up two or three times. Click "Ignore", "Install" or "Run"
+   * **Note**: You may need to reboot Windows.
+   * **Note**: for more info visit [http://beagleboard.org/getting-started](the manufacturer's website)
+
+Plug in the board using the USB cable and wait about 40 seconds.
+Depending on your system configuration, everything could already be working. Open a browser and go to [192.168.7.2](http://192.168.7.2), if the IDE show ups then **you are all set** and you can jump to [Build your first project](#build-your-first-project). 
+
+
+
+------------------------------
+
+# Build your first project
+
+Before building your first project it's a good idea to acquaint yourself with Bela's hardware. An explanation of everything that you have at your disposal and how it works can be found in the [[ Hardware explained]] section.
+
+Building projects with the browser-based IDE couldn't be easier. Make sure your flashed SD card is inserted into the BeagleBone Black and connect the USB to the mini-USB port on the same side as the ethernet port. Then plug in your BBB to the computer and once it is up and running (under a minute the first time you run) open a browser and go to [192.168.7.2](http://192.168.7.2)
+
+You can edit the code in the browser window, click the button to compile and run it on the board. The IDE also allows you to manage projects in the *Project Explorer* tab, to edit project settings in the *Project Settings* tab, to explore many examples in the *Code Examples* tab and to browse the built-in documentation in the *Documentation* tab. Messages from the compiler will be displayed in the browser window. A full explanation of the IDE can be found at [[Bela IDE]].
+
+To find out more about building projects with Bela visit:
+
+- [[Building Bela projects with the IDE]]
+- [[Running Puredata patches on Bela]]
+
+------------------------------
+
+## Troubleshooting
 
 ##### Troubleshooting - Mac OS 
 
@@ -83,13 +125,6 @@ sudo kextload /Library/Extensions/HoRNDIS.kext
 note that you may be prompted to enter your computer's password. If that happens, type it in and press enter. Note that there will be no characters or * will be displayed in the terminal window as you type the password in.
 * if none of the above works, go to the [Test the ssh connection](#test-the-ssh-connection) section below to troubleshoot even further.
 
-### Linux users
-
-If you're using Linux, everything you need should already be on your machine!
-
-* make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* depending on your system's configuration, everything could already be working. Open a browser and go to [192.168.7.2](http://192.168.7.2) , if the IDE show ups then **you are all set** and you can go to [Build your first project](#build-your-first-project). 
-
 ##### Troubleshooting - Linux
 If you are having trouble, you may have to manually turn the interface on: bring up a terminal and type 
 ```bash
@@ -101,18 +136,6 @@ $ ifconfig interfaceName up 192.168.7.1
 ```
 where you will have to replace interfaceName with the name of the machine connected to the BeagleBone Black.
 
-### Windows users
-
-If you're using Windows you'll need to install the following network drivers:
-* http://beagleboard.org/static/Drivers/Windows/BONE_D64.exe (Windows 64 bit) or 
-* http://beagleboard.org/static/Drivers/Windows/BONE_DRV.exe (Windows 32bit)
-   * **Note**: Windows Driver Certification warning may pop up two or three times. Click "Ignore", "Install" or "Run"
-   * **Note**: You may need to reboot Windows.
-   * **Note**: for more info visit [http://beagleboard.org/getting-started](the manufacturer's website)
-
-Plug in the board using the USB cable and wait about 40 seconds.
-Depending on your system configuration, everything could already be working. Open a browser and go to [192.168.7.2](http://192.168.7.2), if the IDE show ups then **you are all set** and you can jump to [Build your first project](#build-your-first-project). 
-
 ##### Troubleshooting - Windows
 
 If the IDE does NOT show up, then try the following:
@@ -123,23 +146,6 @@ If the IDE does NOT show up, then try the following:
 Now try again to open a browser and go to [192.168.7.2](http://192.168.7.2), hopefully the IDE will show up now, so you can jump to [Build your first project](#build-your-first-project). In case it does not or if you plan to use ssh as well, jump to the [Test the ssh connection](#test-the-ssh-connection) section below to check that everything is working properly.
 
 NOTE: if you're using Windows you will need a toolkit that allows you to use ssh and some other basic shell tools. The shell scripts in this project have been tested with *mingw* http://sourceforge.net/projects/mingw/. Make sure you install the optional package `rsync` with it. You will want to note that in order to paste code into the mingw terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
-
-------------------------------
-
-# Build your first project
-
-Before building your first project it's a good idea to acquaint yourself with Bela's hardware. An explanation of everything that you have at your disposal and how it works can be found in the [[ Hardware explained]] section.
-
-Building projects with the browser-based IDE couldn't be easier. Make sure your flashed SD card is inserted into the BeagleBone Black and connect the USB to the mini-USB port on the same side as the ethernet port. Then plug in your BBB to the computer and once it is up and running (under a minute the first time you run) open a browser and go to [192.168.7.2](http://192.168.7.2)
-
-You can edit the code in the browser window, click the button to compile and run it on the board. The IDE also allows you to manage projects in the *Project Explorer* tab, to edit project settings in the *Project Settings* tab, to explore many examples in the *Code Examples* tab and to browse the built-in documentation in the *Documentation* tab. Messages from the compiler will be displayed in the browser window. A full explanation of the IDE can be found at [[Bela IDE]].
-
-To find out more about building projects with Bela visit:
-
-- [[Building Bela projects with the IDE]]
-- [[Running Puredata patches on Bela]]
-
-------------------------------
  
 ### Test the ssh connection
 
