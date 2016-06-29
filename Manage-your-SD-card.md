@@ -3,61 +3,60 @@ Both the BeagleBone Black and the BeagleBone Green have 4GB of internal storage,
 The eMMC normally ships with a distribution of Linux which is not suitable for running Bela, so you would normally start by flashing the Bela image on an SD card.
 If your image is smaller than the size of the eMMC, you can later copy your SD to the eMMC.
 
-The instructions below are valid for most Linux systems, including Bela.
-
 #  Flashing or backing up your SD card 
 
 For both these tasks you will need the *dd* software. It comes with many Linux distributions and is available for MacOS and Windows.
 
-## Find out the name of your SD card
-Put your SD card in the SD card reader and open a terminal. On Linux:
+## Preparing a disk image for flashing
+
+Once you have downloaded the desired image file from the [official releases page](https://github.com/BelaPlatform/bela-image/releases), you will need to uncompress it. The size of the _xz_-compressed file is about 550MB. Once uncompressed it will be just below 4GB. Various GUI tools for uncompressing _xz_-compressed files are readily available for [Linux](http://xarchiver.sourceforge.net/), [Mac](http://www.kekaosx.com/en/) and [Windows](http://www.7-zip.org/download.html).
+
+If, instead, you are using xz from the command line, you would run:
+```bash
+$ unxz -k bela_version_date.img.xz
 ```
+Once you have your .img file, you are now ready to flash the image on to the SD card. You may have an SD card reader embedded into your computer, otherwise you may need to source a USB SD card reader.
+
+## Flashing an SD card
+
+**IMPORTANT NOTES:
+1. these instructions are to be run on your computer and NOT on the BeagleBone Black itself.
+1. by executing the instructions below all the data on the SD card will be lost. If you mistakenly write to the wrong device (e.g.: an internal hard drive instead of the SD card), you may also permanently lose data from your computer, so make sure you choose your destination device with great care.
+1. The user performing the operation needs to be the administrator of the computer in use and may be required to enter its password during the operations below.
+
+On **Windows**, we recommend the use of the GUI tool [Win 32 disk imager](https://sourceforge.net/projects/win32diskimager/) (instructions for use can be found on the developer's website). If, instead, you prefer to use the command line, the dd program is available [also on Windows](http://www.chrysocome.net/dd) and can be used in a similar way to what described below for Mac and Linux.
+
+_NOTE: instructions below are for **Mac** and **Linux** users only and require the use of the terminal
+
+### Find the name of your SD card
+Put your SD card in the SD card reader and open a terminal.
+```
+# On Linux:
 $ sudo fdisk -l
-```
-And on MacOS:
-```
+# On MacOS:
 $ diskutil list
 ```
 
 Your volumes will be listed - at least one will be your hard drive, and one will be your SD card. If you're not sure which is your SD card, eject it and list your volumes again - the missing volume will be your SD card.
 
-NOTE: on MacOS, if your SD card is, e.g.: in /dev/disk3, you will be able to write to the corresponding "raw" disk /dev/rdisk3 (note the additional 'r'). This will make the copy faster.
+NOTE: on MacOS, if your SD card is, e.g.: in /dev/disk3, you will be able to write to and read from the corresponding "raw" disk /dev/rdisk3 (note the additional 'r'). This will make the copy faster.
 
 We assume for the rest of this document that your SD card is /dev/mydisk. Other valid values could be, e.g.: /dev/rdisk3 or /dev/mmcblk0 . In any case, make sure you:
 * select a disk (e.g.: sdc, disk3, mmcblk0) and _not_ a partition (e.g.: sdc1, disk3s1, mmcblk0p0)
 * select the correct disk (you could delete the entire content of your computer if you were to write to the wrong disk).
 
-
 ## Unmount the SD card partitions
-Always start by unmounting the SD card. Do this on Linux by:
+Always start by unmounting the SD card. 
 ```
+# on Linux:
 $ sudo umount /dev/mydisk
-```
-And for MacOS:
-```
+# on MacOS:
 $ sudo diskutil unmountDisk /dev/mydisk
 ```
 
-## Preparing a disk image for flashing
+## Writing the image to the SD card
 
-Once you have downloaded the desired image file from the [releases page](https://github.com/BelaPlatform/bela-image/releases), you will need to uncompress it. The size of the _xz_-compressed file is about 550MB. Once uncompressed it will be just below 4GB. Various GUI tools for uncompressing _xz_-compressed files are readily available for [Linux](http://xarchiver.sourceforge.net/), [Mac](http://www.kekaosx.com/en/) and [Windows](http://www.7-zip.org/download.html).
-
-If, instead, you are using xz from the command line, for instance, you would run:
-```bash
-$ unxz -k bela_version_date.img.xz
-```
-
-## Flashing an SD card
-
-Once you have your .img file, you are now ready to flash the image on to the SD card. You may have an SD card reader embedded into your computer, otherwise you may need to source a USB SD card reader.
-On Mac OS X, Linux and Windows, the user performing the operation needs to be the administrator of the computer in use and may be required to enter its password during the operations below.
-
-**NOTE: by executing the instructions below all the data on the SD card will be lost. If you mistakenly write to the wrong device (e.g.: an internal hard drive instead of the SD card), you may also permanently lose data from your computer, so make sure you choose your destination device with great care.**
-
-The instructions below explain how to flash the SD card on Linux or Mac OS X and require the use of the terminal window.
-On Windows, we recommend the use of the GUI tool [Win 32 disk imager](https://sourceforge.net/projects/win32diskimager/). If, instead, you prefer to use the command line, the dd program is available [also on Windows](http://www.chrysocome.net/dd) and can be used in a similar way to what described below for Mac and Linux.
-
-Then, make sure that the SD card is inserted and it is unmounted (as explained in the previous step) and:
+Make sure that the SD card is inserted and it is unmounted (as explained in the previous step) and:
 ```bash
 $ sudo dd if=~/bbb_images/inputFile.img of=/dev/mydisk bs=1024k
 ```
@@ -66,9 +65,9 @@ $ sudo dd if=~/bbb_images/inputFile.img of=/dev/mydisk bs=1024k
 ## Backing up your SD card
 
 The simplest, most straightforward way is to make sure that the SD card is inserted and unmount all of its partitions as explained above and then run the following command:
-<pre>
+```bash
 $ sudo dd conv=sparse if=/dev/mydisk of=outputFile.img
-</pre>
+```
 
 The following are optional steps which would reduce the size of the .img file:
 
