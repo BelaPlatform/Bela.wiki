@@ -90,6 +90,16 @@ In the Bela IDE click go to the **Settings** tab and click on **Upload an update
 
 Choose the .zip file on your computer and click **Upload**. This will automatically update you to the version you downloaded. Once the download is complete you will need to refresh the browser - this can sometimes take ten seconds or so.
 
+## Running projects on Boot
+
+Once you have finished coding your project you can set it to launch automatically when the board powers up. This means that there is no need to have the laptop connected - you can power the board with a battery or with an external power supply.
+
+<a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_runonboot.png" width="500px">
+
+In the settings tab of the IDE go to **Run project on boot** and select your project. Note that you must have saved your project for this to work. If you want to run an example on boot you will need to save it under another name and then select it from this list in the settings tab.
+
+Once the project is set to run on boot, every time the board is powered up the project will start running automatically. Perfect for making self contained instruments without the need for a computer.
+
 ## Loading examples
 
 In the examples tab you will find many examples that cover most aspects of what's possible with Bela. Examples are arranged into topics to make them easy to navigate and can be loaded by clicking on the project name. These examples are good foundations to start building your own projects and we recommend saving a copy with a different name and experimenting with parameters and growing projects from there. 
