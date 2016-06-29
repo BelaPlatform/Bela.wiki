@@ -6,9 +6,9 @@ If your image is smaller than the size of the eMMC, you can later copy your SD t
 
 ***
 
-# Flashing the Bela image
+## Flashing the Bela image
 
-## Preparing a disk image for flashing
+### Preparing a disk image for flashing
 
 Once you have downloaded the desired image file from the [official releases page](https://github.com/BelaPlatform/bela-image/releases), you will need to uncompress it. The size of the _xz_-compressed file is about 550MB. Once uncompressed it will be just below 4GB. Various GUI tools for uncompressing _xz_-compressed files are readily available for [Linux](http://xarchiver.sourceforge.net/), [Mac](http://www.kekaosx.com/en/) and [Windows](http://www.7-zip.org/download.html).
 
@@ -18,7 +18,7 @@ $ unxz -k bela_version_date.img.xz
 ```
 Once you have your .img file, you are now ready to flash the image on to the SD card. You may have an SD card reader embedded into your computer, otherwise you may need to source a USB SD card reader.
 
-## Flashing an SD card
+### Flashing an SD card
 
 **IMPORTANT NOTES:**
 
@@ -58,13 +58,15 @@ $ sudo umount /dev/mydisk
 $ sudo diskutil unmountDisk /dev/mydisk
 ```
 
-## Writing the image to the SD card
+### Writing the image to the SD card
 
 Make sure that the SD card is inserted and it is unmounted (as explained in the previous step) and:
 ```bash
 $ sudo dd if=~/bbb_images/inputFile.img of=/dev/mydisk bs=1024k
 ```
 (again, on Mac it would be faster if it was `of=/dev/rmydisk)
+
+***
 
 ## Backing up your SD card
 
@@ -103,7 +105,9 @@ You are interested in the higher value in the "End" column. Pass that value to d
 $ sudo dd conv=sparse count=3743144 if=/dev/mydisk of=outputFile.img
 ```
 
-#Resizing filesystems on an existing SD card
+***
+
+##Resizing filesystems on an existing SD card
 
 The images that we provide use smaller filesystem sizes, so that they can be flashed on a small SD cards and also on the BeagleBone's internal eMMC which is just under 4GB. On the other hand, this means you will not be able to use all of the space available on your SD card if it is larger than the size of the image. In order to use all of the space available on your SD card you will need to resize your partition or create a new one.
 
