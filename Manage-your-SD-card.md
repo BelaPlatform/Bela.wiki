@@ -38,12 +38,24 @@ And for MacOS:
 $ sudo diskutil unmountDisk /dev/mydisk
 ```
 
-## Flashing an SD card
+## Preparing a disk image for flashing
 
-Once you have downloaded the desired image file from the [releases page](https://github.com/BelaPlatform/bela-image/releases), you will need to uncompress it. Various tools for uncompressing _xz_-compressed files are readily available for Linux, Mac and Windows. If you are using xz from the command line, for instance, you would run:
+Once you have downloaded the desired image file from the [releases page](https://github.com/BelaPlatform/bela-image/releases), you will need to uncompress it. The size of the _xz_-compressed file is about 550MB. Once uncompressed it will be just below 4GB. Various GUI tools for uncompressing _xz_-compressed files are readily available for [Linux](http://xarchiver.sourceforge.net/), [Mac](http://www.kekaosx.com/en/) and [Windows](http://www.7-zip.org/download.html).
+
+If, instead, you are using xz from the command line, for instance, you would run:
 ```bash
 $ unxz -k bela_version_date.img.xz
 ```
+
+## Flashing an SD card
+
+Once you have your .img file, you are now ready to flash the image on to the SD card. You may have an SD card reader embedded into your computer, otherwise you may need to source a USB SD card reader.
+On Mac OS X, Linux and Windows, the user performing the operation needs to be the administrator of the computer in use and may be required to enter its password during the operations below.
+
+**NOTE: by executing the instructions below all the data on the SD card will be lost. If you mistakenly write to the wrong device (e.g.: an internal hard drive instead of the SD card), you may also permanently lose data from your computer, so make sure you choose carefully your destination device.**
+
+The instructions below explain how to flash the SD card on Linux or Mac OS X and require the use of the terminal window.
+On Windows, we recommend the use of the GUI tool [Win 32 disk imager](https://sourceforge.net/projects/win32diskimager/). If, instead, you prefer to use the command line, the dd program is available [also on Windows](http://www.chrysocome.net/dd) and can be used in a similar way to what described below for Mac and Linux.
 
 Then, make sure that the SD card is inserted and it is unmounted (as explained in the previous step) and:
 ```bash
