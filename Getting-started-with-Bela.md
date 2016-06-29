@@ -34,7 +34,7 @@ Stack the audio cape on top of the Beaglebone Black (BBB). Make sure all the pin
 You will need an SD card with the Bela image on it before continuing.
 You can download a copy of the image from [here](https://github.com/BelaPlatform/bela-image/releases/tag/v0.1)
 
-In case you did not get a Bela SD card with your kit, you will need to follow the instructions to [manage your SD card ](Manage-your-sd-card#flashing-or-backing-up-your-sd-card).
+In case you did not get a Bela SD card with your kit, you will need to follow the instructions to [flash the Bela image](Manage-your-sd-card#flashing-the-bela-image).
 
 Once you have your SD card, Insert it into the BBB and plug it into your computer with the USB cable. The BBB will boot up after around 40 seconds and advertise itself to your computer as a network interface.
 
