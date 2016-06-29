@@ -19,12 +19,15 @@ Once you have your .img file, you are now ready to flash the image on to the SD 
 
 ## Flashing an SD card
 
-**IMPORTANT NOTES:
-1. these instructions are to be run on your computer and NOT on the BeagleBone Black itself.
-1. by executing the instructions below all the data on the SD card will be lost. If you mistakenly write to the wrong device (e.g.: an internal hard drive instead of the SD card), you may also permanently lose data from your computer, so make sure you choose your destination device with great care.
+**IMPORTANT NOTES:**
+
+1. These instructions are to be run on your computer and NOT on the BeagleBone Black itself.
+1. By executing the instructions below all the data on the SD card will be lost. If you mistakenly write to the wrong device (e.g.: an internal hard drive instead of the SD card), you may also permanently lose data from your computer, so make sure you choose your destination device with great care.
 1. The user performing the operation needs to be the administrator of the computer in use and may be required to enter its password during the operations below.
 
-On **Windows**, we recommend the use of the GUI tool [Win 32 disk imager](https://sourceforge.net/projects/win32diskimager/) (instructions for use can be found on the developer's website). If, instead, you prefer to use the command line, the dd program is available [also on Windows](http://www.chrysocome.net/dd) and can be used in a similar way to what described below for Mac and Linux.
+On **Windows**, we recommend the use of the GUI tool [Win 32 disk imager](https://sourceforge.net/projects/win32diskimager/) (instructions for use can be found on the developer's website). 
+
+If, instead, you prefer to use the **command line** on Windows, the dd program is [available](http://www.chrysocome.net/dd) and can be used in a similar way to what described below for Mac and Linux, though some commands may vary slightly.
 
 _NOTE: instructions below are for **Mac** and **Linux** users only and require the use of the terminal
 
