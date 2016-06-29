@@ -195,7 +195,7 @@ The usage of rt_printf() is identical to printf(): http://en.cppreference.com/w/
 
 -------------------------
 
-# digital-input
+# digital-output
 
 Blinking an LED
 ---------------
@@ -222,6 +222,10 @@ To keep track of elapsed time we have a sample counter count. When the count rea
 a certain limit it switches state to either `HIGH` or `LOW` depending on its current 
 value. In this case the limit is `context->digitalSampleRate*interval` which 
 allows us to write the desired interval in seconds, stored in `interval`.
+
+-------------------------
+-------------------------
+
 # digital-input
 
 Switching an LED on and off
