@@ -2,10 +2,8 @@ Both the BeagleBone Black and the BeagleBone Green have 4GB of internal storage,
 
 The eMMC normally ships with a distribution of Linux which is not suitable for running Bela, so you would normally start by flashing the Bela image on an SD card.
 If your image is smaller than the size of the eMMC, you can later copy your SD to the eMMC.
-
-#  Flashing or backing up your SD card 
-
-For both these tasks you will need the *dd* software. It comes with many Linux distributions and is available for MacOS and Windows.
+----------------
+# Flashing the Bela image
 
 ## Preparing a disk image for flashing
 
