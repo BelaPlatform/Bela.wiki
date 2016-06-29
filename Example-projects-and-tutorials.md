@@ -24,6 +24,7 @@ Below is a list of the sample sketches, and what they do.
 #### Sensors:
 - [LDR](#ldr)
 - [capacitive-touch](#capacitive-touch)
+
 -------------------------
 -------------------------
 
