@@ -81,7 +81,7 @@ This is also where it is possible to configure the behaviour of the IDE. You can
 
 To update to the latest version of Bela go to [https://github.com/BelaPlatform/Bela](https://github.com/BelaPlatform/Bela) and download the latest version of the Bela core code. Click **Clone or download** and then **Download ZIP**.
 
-<a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_git.png" width="500px">
+<a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_git.png">
 
 
 In the Bela IDE click go to the **Settings** tab and click on **Upload an update patch** at the bottom of the page. This window will pop up: 
