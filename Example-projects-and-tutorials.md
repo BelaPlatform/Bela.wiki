@@ -24,6 +24,7 @@ Below is a list of the sample sketches, and what they do.
 #### Sensors:
 - [LDR](#ldr)
 - [capacitive-touch](#capacitive-touch)
+- [accelerometer](#accelerometer)
 
 #### Audio:
 - [sample-piezo](#sample-piezo)
@@ -477,6 +478,20 @@ terminal on the Bela board. See the Pin guide for details of which pin is which.
 
 The sensor data will then be available for you to use in the array 
 `sensorValue[NUM_TOUCH_PINS]`.
+
+-------------------------
+-------------------------
+
+# accelerometer
+
+Accelerometer
+---------------------------
+
+How to connect an accelerometer:
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/06-Sensors_accelerometer_bb.png)
+
+This is required for some of the PureData examples.
 
 -------------------------
 -------------------------
