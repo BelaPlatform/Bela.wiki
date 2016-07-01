@@ -1,0 +1,1 @@
+The BeagleBone Black and the BeagleBone Green have no on-board battery so that the system date gets lost at every reboot.
