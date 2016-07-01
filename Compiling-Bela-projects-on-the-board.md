@@ -1,6 +1,27 @@
 #  Compiling Bela projects on the board
 
-A number of shell scripts are available in the scripts/ folder that allow you to edit your C++ files on the host machine, copy them over to the BBB and have your project built on the BBB without the need to install any tools on your host. This way you can, e.g.: keep using your favourite text editor and feel a bit geek on the CLI.
+While the [[browser-based IDE|Building Bela projects with the IDE]] is the recommended method to run your code on Bela, users can use the available shell scripts in order to interact with the board.
+These scripts allow to access all the functions provided by the IDE and also a few more.
+
+**Why would I want to use the shell scripts and why should I keep reading this lengthy page?** (any of the below)
+* you want to use the Heavy compiler for PureData patches
+* you want to improve your confidence with the terminal
+* you want to be more efficient
+* you want to automatize the building process (e.g.: re-compile when a file changes).
+* you are a plain nerd
+
+If you are still here, **what do you need?**
+* a tiny bit of patience
+* to be willing to go up a rewarding learning curve
+* a terminal emulator
+
+**What is a _terminal emulator_?**
+The answer is [[too long|http://www.linusakesson.net/programming/tty/]].
+Suffices to say: if you are on Mac or Linux you are ok, just "open a terminal". On Mac it will be spotlight, type terminal, hit enter. If you are on Linux, then you are not reading this paragraph anyhow.
+If you are on **Windows** then you are in trouble, despite Satya is actively [[trying to help you|https://www.linux.com/news/bash-windows-what-does-it-mean]]. So, unless you are not (yet) on Windows 10’s Anniversary Update, you will need to install a terminal emulator and a toolkit that allows you to use ssh and some other basic shell tools. The shell scripts in this project have been tested with mingw http://sourceforge.net/projects/mingw/. Make sure you install also a copy of `rsync` with it. In case you need to paste code into the `mingw` terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste .
+
+**So what do we do?**
+A number of shell scripts are available in the `scripts/` folder that allow you to edit your C++ or Pd files on the host machine, copy them over to the BBB and have your project built on the BBB without the need to install any tools on your host. This way you can, e.g.: keep using your favourite text editor and feel a bit geek on the CLI.
 You have to cd into the `scripts/` folder before running the scripts below.
 
 ## `update_board.sh`
