@@ -228,8 +228,6 @@ This program does not take any command line option.
 
 ## `ide.sh`
 
- ./ide.sh
-Usage: ide.sh [start] [stop] [startup] [nostartup]
 This program controls the Bela IDE.
 
 ### Examples
