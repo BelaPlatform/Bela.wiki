@@ -2,7 +2,7 @@
 
 Every Bela program supports a standard set of command-line arguments, listed below. Either the long form or the short (single-character) form can be used 
 
-Other arguments can be added in each project. With the exception of `-p` and `-v`, the standard arguments all use capital letters, leaving the lowercase letters free for user-defined arguments. The `BeagleRT_usage()` function explains the standard arguments as follows:
+Other arguments can be added in each project. With the exception of `-p` and `-v`, the standard arguments all use capital letters, leaving the lowercase letters free for user-defined arguments. The `Bela_usage()` function explains the standard arguments as follows:
 
 ````
 	--period [-p] period:            Set the hardware period (buffer) size in analog samples
