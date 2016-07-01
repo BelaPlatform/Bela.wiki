@@ -48,7 +48,7 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
  * [ Resizing a file system on an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#resizing-filesystems-on-an-existing-sd-card)
 
-* [[ The Makefile ]]
+* [[ The Bela Makefile ]]
 
 * [[ Date on the BeagleBone ]]
 
