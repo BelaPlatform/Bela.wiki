@@ -8,8 +8,8 @@ Other arguments can be added in each project. With the exception of `-p` and `-v
 	--period [-p] period:            Set the hardware period (buffer) size in analog samples
 	--dac-level [-D] dBs:            Set the DAC output level (0dB max; -63.5dB min)
 	--adc-level [-A] dBs:            Set the ADC input level (0dB max; -12dB min)
-	--pga-gain-left dBs:             Set the Programmable Gain Amplifier for the left audio channel (0dBmin; 59.5dB max; default: 16dB)\n";
-	--pga-gain-right dBs:            Set the Programmable Gain Amplifier for the right audio channel (0dBmin; 59.5dB max; default: 16dB)\n";  
+	--pga-gain-left dBs:             Set the Programmable Gain Amplifier for the left audio channel (0dBmin; 59.5dB max; default: 16dB)
+	--pga-gain-right dBs:            Set the Programmable Gain Amplifier for the right audio channel (0dBmin; 59.5dB max; default: 16dB)
 	--hp-level [-H] dBs:             Set the headphone output level (0dB max; -63.5dB min)
 	--mute-speaker [-M] val:         Set whether to mute the speaker initially (default: no)
 	--use-analog [-N] val:           Set whether to use ADC/DAC analog (default: yes)
