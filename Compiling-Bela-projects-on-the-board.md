@@ -256,3 +256,5 @@ Please do not use spaces in your project names or paths.
 You will need to know the name with which your project is stored on the board when you want to act on it using the `run_project.sh` and `set_startup.sh` scripts.
 
 ## Passing options to the compiler
+
+## Passing command line options
