@@ -257,4 +257,24 @@ You will need to know the name with which your project is stored on the board wh
 
 ## Passing options to `make`
 
+You can pass options to `make` from the `build_project.sh` and `build_pd_heavy.sh` scripts.
+These options are passed to `make` before the run target.
+
+### Examples:
+```
+$ ./build_pd_heavy.sh  ../examples/08-PureData/basicAnalogIn -m "projectclean"
+```
+will clean the basicAnalogIn project on the board before building it. See [[here|Date on the BeagleBone
+]] why you may want to do this.
+
+
+```
+$ ./build_project.sh  ../examples/03-Analog/analog-input/ -m "COMPILER=gcc"
+```
+This tells `make` to use `gcc` as the compiler for C and C++ files. This may be useful if you want to benchmark your program with different compilers (default compiler is `clang`).
+
+To learn more about the options you can pass to `make`, read more about [[ the Bela makefile ]].
+
+
+
 ## Passing command line options
