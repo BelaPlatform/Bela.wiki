@@ -13,8 +13,6 @@ These scripts allow to access all the functions provided by the IDE and also a f
 
 If you are still here, **what do you need?**
 
-* a tiny bit of patience
-* to be willing to go up a rewarding learning curve
 * a terminal emulator
 
 **What is a _terminal emulator_?**
@@ -23,7 +21,7 @@ The answer is [[too long|http://www.linusakesson.net/programming/tty/]].
 Suffices to say: if you are on Mac or Linux you are ok, just "open a terminal". On Mac it will be spotlight, type terminal, hit enter. If you are on Linux, then you are not reading this paragraph anyhow.
 
 If you are on **Windows** then you are in trouble, despite Satya is actively [[trying to help you|https://www.linux.com/news/bash-windows-what-does-it-mean]]. So, unless you are on Windows 10 Anniversary Update, you will need to install a terminal emulator and a toolkit that allows you to use ssh and some other basic shell tools. 
-The shell scripts in this project have been tested with [[mingw|http://sourceforge.net/projects/mingw/]]. Other options are `cygwin` or Windows 10 Anniversary Update's bash. If you decide to install mingw, make sure you select the optional component `rsync` with it. Useful note, in case you need to paste code into the `mingw` terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
+The shell scripts in this project have been tested with `[[mingw|http://sourceforge.net/projects/mingw/]]`. Other options are `cygwin` or Windows 10 Anniversary Update's `bash`. If you decide to install mingw, make sure you select the optional component `rsync` with it. Useful note, in case you need to paste code into the `mingw` terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
 
 **What else do I need?**
 
