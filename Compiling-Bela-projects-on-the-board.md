@@ -273,8 +273,10 @@ $ ./build_project.sh  ../examples/03-Analog/analog-input/ -m "COMPILER=gcc"
 ```
 This tells `make` to use `gcc` as the compiler for C and C++ files. This may be useful if you want to benchmark your program with different compilers (default compiler is `clang`).
 
-To learn more about the options you can pass to `make`, read more about [[ the Bela makefile ]].
+If you want to pass multiple options, make sure you enclose them in quotes, e.g."
 
+$ ./build_project.sh  ../examples/03-Analog/analog-input/ -m 'COMPILER=gcc CPPFLAGS="-g0 -O0" AT='
 
+To learn more about the options you can pass to `make`, read [[ the Bela makefile ]].
 
 ## Passing command line options
