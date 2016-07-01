@@ -58,7 +58,7 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Hardware explained]]
 
-* [[ Command-line arguments ]]
+* [[ Bela command line arguments ]]
 
 * [[ Troubleshooting ]]
 
