@@ -1,7 +1,7 @@
 #  Compiling Bela projects on the board
 
-While the [[browser-based IDE|Building Bela projects with the IDE]] is the recommended method to run your code on Bela, users can use the available shell scripts in order to interact with the board.
-These scripts allow to access all the functions provided by the IDE and also a few more.
+While the [[browser-based IDE|Building Bela projects with the IDE]] is the recommended method to run your code on Bela, you can alternatively use the available shell scripts in order to interact with the board.
+These scripts allow to access all the functions provided by the IDE and also a few extra ones.
 
 **Why would I want to use the shell scripts and why should I keep reading this lengthy page?** (any of the below)
 * you want to use the Heavy compiler for PureData patches
