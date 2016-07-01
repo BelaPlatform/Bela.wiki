@@ -31,7 +31,7 @@ A copy of the Bela source code. You can get the latest version downloading this 
 
 ***
 
-If you got to this point, downloaded the Bela source code, and (if on Windows) installed a terminal emulator, but still you don't know how to use one, read a brief introduction [[here|A minimal introduction to the use of the terminal]].
+If you got to this point, downloaded the Bela source code, and (if on Windows) installed a terminal emulator, but still you don't know how to use one, read the [[minimal introduction to the terminal|A minimal introduction to the use of the terminal]] before continuing.
 
 A number of shell scripts are available in the `scripts/` folder that allow you to edit your C++ or Pd files on the host machine, copy them over to the BBB and have your project built on the BBB without the need to install any tools on your host. This way you can, e.g.: keep using your favourite text editor and feel a bit geek on the CLI.
 You have to cd into the `scripts/` folder before running the scripts below.
