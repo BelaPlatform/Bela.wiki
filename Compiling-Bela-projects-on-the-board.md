@@ -44,7 +44,6 @@ These are the scripts contained in the `scripts/` folder:
 build_project.sh
 connect_to_project.sh
 halt_board.sh
-hvresources
 ide.sh
 run_project.sh
 set_startup.sh
@@ -67,7 +66,7 @@ As a last note, these scripts **should** be position-independent (as in: they ca
 ```
 bash: ./.bela_common: No such file or directory
 ```
-then try running the scripts from within the scripts/ folder itself._
+then try running the scripts from within the scripts/ folder itself and please [[raise an issue|https://github.com/BelaPlatform/Bela/issues/new]].
 
 ## `update_board`
 
@@ -126,64 +125,133 @@ so that the script:
 
 ## `build_project.sh`
 
-This script copies a directory of source files to the BeagleBone, compiles and runs it. The Bela core files should have first been copied over using the `update_board.sh` script supplied with Bela.
-The source directory should contain at least one .c, .cpp or .S file.
+This script copies a directory of source files to the boar, compiles and runs it.
+The source directory should contain at least one .c, .cpp, .S or .pd file.
+The first time you run this after running `update_board` the build will take over a minute. Successive builds will be much faster.
 
-### Arguments:
+### Examples:
+Compile and run the basics/print example:
+```
+$ ./build_project.sh ../examples/01-Basics/print/
+```
 
-* *-n* : the executable will not be run after compiling.
-* *-b path* : will change the local path on the BeagleBone where the Bela files are found (must match the one used during  `update_board`.
-* *-c* : passes command-line arguments to the Bela program; enclose the argument string in quotes.
-* *-f* : runs the project in the foreground of the current terminal, within a screen session that can be detached later (ctrl-a ctrl-d to detach from the screen session).
-* *-F*: runs the project in the foreground of the current terminal, without using screen
+Compile and run your project stored in `~/Desktop/myBelaProjects/testProject` in the background (`-b`) and refresh it every time a file in the source folder changes (`--watch`):
+```
+$ ./build_project.sh ~/Desktop/myBelaProjects/testProject -b --watch
+```
 
-### Usage:
+For more info see [Run modes|#run-modes], [Project naming|#project-naming], [[ Bela command line arguments ]].
+For a full list of the available options, run: 
+```
+$ ./build_project.sh --help
+```
+## `build_pd_heavy.pd`
 
-````
-build_project.sh [-ncfF][-b path/to/Bela/on/BBB] path/to/project/files
-````
-````
-$ ./build_project.sh projects/your_project_folder
-````
-you can list a mix of files and folders. These will be all copied to the ~/BeagleRT/source folder before compiling the project, e.g.:
-````
-$ build_project.sh projects/your_project_folder/render.cpp projects/your_project_folder/extras/
-* will include the render.cpp file and all the files and folders in extras/
-````
+Usage: connect_to_project.sh
+	This script brings to the foreground a Bela program that is running in
+	the background, so that you can see its output.
+giulio@gmbp ~/workspace/Bela/scripts$ ./build_pd_heavy.sh --help
+Usage: build_pd_heavy.sh path/to/project [-o] [--noupload] [-r|--release release] [-n] [--watch] [--clean] [--force] [-p project-name] [-m "args"][-f|-b] [-c "args"]
 
+example: build_pd.sh -o ../projects/heavy/hello-world ../projects/heavy/pd/hello-world
+
+	-r : builds against a specific Heavy release. Default is: 1 (stable)
+            ( see revision list here https://enzienaudio.com/a/releases )
+	--noupload : does not use the online compiler, only compiles the current source files.
+	-o arg : sets the path where files returned from the online compiler are stored.
+
+Build options:
+	--clean : cleans the pre-compiled object files on the board (same as `-m projectclean').
+	          If the linker issues warnings during a build, or you see that your latest changes are not
+	          being applied to the running program, try to add the --clean flag for the next build and see
+	          if that fixes it.
+
+	--watch: the script will wait for changes in the source folder and when it detects them it
+	         triggers a new build. If you do not run the program with -b, then you will have to
+			 either kill the process or detach from the screen in order for the watchdog to be active.
+	--force: does not prompt to overwrite an existing project. Also activates `expert mode' which disables some checks and makes the program run faster
+	-n : the output will not be run after compiling.
+	-p arg : sets the name of the project in the remote folder
+	         (defaults to the name of the project folder on the host)
+	         do not use spaces in your project names, please
+	-m "args" allows to pass arguments to the Makefile before the run target. For instance,
+	           pass `-m projectclean' or `-m distclean' to clean project-specific
+	           pre-built objects, or all the pre-built objects, respectively.
+	           Or `-m help' to see all the options available.
+
+Run options:
+	-c "args" : passes command-line arguments to the Bela program.
+	            please enclose the args string in quotes.
+
+	-f arg : runs in the foreground (default).
+	-b arg : runs in the background (no output is shown)
+
+	When running in the foreground you can stop the currently running program
+	with ctrl-C.
+	When running in the background, you can use `./stop_running.sh' to stop
+	the current process and `./connect_to_project.sh' to see the program's output.
 
 ## `run_project.sh`
 
-This script runs the most recently compiled Bela project on the BBB at the given path.
+This script runs a Bela project that is already on the board. To know what projects are already on the board, run it without any argument.
 
-### Arguments:
-
-* *-b path* : changes the default path, which is otherwise ~/BeagleRT. 
-* *-c commands* : passes command-line arguments to the Bela program; enclose the argument string in quotes.
-* *-f* : runs the project in the foreground of the current terminal, within a screen session that can be detached later (ctrl-a ctrl-d to detach from the screen session).
-* *-F*: runs the project in the foreground of the current terminal, without using screen
-
-### Usage:
-
-````
-run_project.sh [-b path] [-c "commands"] [-fF]
-````
-
+For more info see [Run modes|#run-modes], [Project naming|#project-naming], [[Bela command line arguments]].
+For a full list of the available options, run:
+```
+$ ./run_project.sh --help
+```
 
 ## `connect_to_project.sh`
 
-This script brings an already running Bela program to the foreground in the terminal, so it can be run interactively (e.g.: you can display the standard output).
+This script brings to the foreground a Bela program that is already running in the background, so that it can be run interactively (e.g.: you can display the standard output).
+
+For more info see [Run modes|#run-modes].
+This program does not take any command line option.
 
 ## `set_startup.sh`
 
-This script enables or disables running Bela when the board starts up. Run it to make your script start automatically every time you power up the board. If the *-n* argument is passed, auto-running at startup is disabled. Otherwise, it is enabled. Like `run_project.sh`, the *-c* argument allows command line arguments to be passed to the program. The *-l* argument will run the Bela program in a loop, automatically restarting it if it quits or crashes.
+This script enables or disables running a Bela project when the board starts up. Run it to make your project start automatically every time you power up the board.
 
+For more info see [Project naming|#project-naming], [[Bela command line arguments]].
+For a full list of the available options, run:
+```
+$ ./set_project.sh --help
+```
 
 ## `stop_running.sh`
 
-This script stops the Bela program running on the BeagleBone.
+This script stops the Bela program that is currently running on the board.
 
+This program does not take any command line option.
+
+## `ide.sh`
+
+ ./ide.sh
+Usage: ide.sh [start] [stop] [startup] [nostartup]
+This program controls the Bela IDE.
+
+### Examples
+To start or restart the IDE run:
+```
+$ ./ide.sh start
+```
+To stop the IDE run:
+```
+$ ./ide.sh stop
+```
+
+For more info see [[Bela IDE]].
+For a full list of the available options, run:
+```
+$ ./ide.sh --help
+```
 
 ## `halt_board.sh`
 
-This script halts the BeagleBone Black. Run it and wait for the on-board LEDs to stop blinking before disconnecting the board.
+This script gracefully halts the BeagleBone Black. Run it and wait for the on-board LEDs to stop blinking before disconnecting the board.
+
+This program does not take any command line option.
+
+## Run modes
+
+## Project naming
