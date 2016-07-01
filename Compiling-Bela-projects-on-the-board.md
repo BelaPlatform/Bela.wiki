@@ -36,12 +36,38 @@ A copy of the Bela source code. You can get the latest version downloading this 
 If you got to this point, downloaded the Bela source code, and (if on Windows) installed a terminal emulator, but still you don't know how to use one, read the [[minimal introduction to the terminal|A minimal introduction to the use of the terminal]] before continuing.
 
 A number of shell scripts are available in the `scripts/` folder that allow you to edit your project files on the host machine, copy them over to the BBB and have your project built on the BBB without the need to install any tools on your host. 
-_NOTE: the scripts below should be position-independent (as in: they can be run from any working directory), but if you get any error of the type
+
+## General considerations
+
+These are the scripts contained in the `scripts/` folder:
+`build_pd_heavy.sh
+build_project.sh
+connect_to_project.sh
+halt_board.sh
+hvresources
+ide.sh
+run_project.sh
+set_startup.sh
+setup_ssh.sh
+stop_running.sh
+update_board`
+
+The scripts have been tailored for use with the `bash` shell (though they are mostly compatible with `sh` as well).
+There is a configuration file, `.bela_common` that contains the default values for username and IP address of the board, Bela path and to board and many other parameters and utility functions. Read about [[how to change the default values|how-to-change-default-values]] if your system is not using the most common configuration.
+
+Extended documentation for the scripts can be accessed from the command line by invoking the script with the `--help` option, for instance 
 ```
-bash: ./bela_common: No such file or directory
+$ ./stop_running.sh --help
+Usage: stop_running.sh
+	This script stops the Bela program which is running on the
+	board regardless of how it was started.
+```
+
+As a last note, these scripts **should** be position-independent (as in: they can be run from any working directory), but if you get any error complaining about `.bela_common`, such as:
+```
+bash: ./.bela_common: No such file or directory
 ```
 then try running the scripts from within the scripts/ folder itself._
-
 
 ## `update_board`
 
@@ -73,7 +99,13 @@ The default behaviour can be overridden with command line options as described b
     -y : does not prompt the user before deleting the remote files.
 
 ### Examples:
-So for instance if your Bela board is not on the default IP address, but it is on, e.g.: 10.0.0.10, then you would run
+If your Bela board is configured with the default settings, e.g.: it is on IP address 192.168.7.2, you would simply run
+```
+$ ./update-board
+```
+or even just double click the file from the file browser window, if your system supports it.
+
+If your Bela board is not on the default IP address, but it is on, e.g.: 10.0.0.10, then you would run
 ```bash
 $ ./update_board -i root@10.0.0.10
 ```
@@ -100,7 +132,7 @@ The source directory should contain at least one .c, .cpp or .S file.
 ### Arguments:
 
 * *-n* : the executable will not be run after compiling.
-* *-b path* : will change the local path on the BeagleBone where the Bela files are found (must match the one used for `update_board.ssh`.
+* *-b path* : will change the local path on the BeagleBone where the Bela files are found (must match the one used during  `update_board`.
 * *-c* : passes command-line arguments to the Bela program; enclose the argument string in quotes.
 * *-f* : runs the project in the foreground of the current terminal, within a screen session that can be detached later (ctrl-a ctrl-d to detach from the screen session).
 * *-F*: runs the project in the foreground of the current terminal, without using screen
