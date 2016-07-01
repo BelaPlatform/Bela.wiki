@@ -4,7 +4,7 @@ At the moment, not much more than just a note of what we need to provide trouble
 
 Solution: Clean the project
 
-## No rule to make target
+##No rule to make target
 
 (in case old .o file is in the build/ folder)
 Solution: Clean the project
