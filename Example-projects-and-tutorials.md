@@ -528,6 +528,9 @@ debounce on the stikes to avoid multiple strikes being detected for a single str
 
 # delay
 
+Delay, delay, delay, delay...
+-----------------------------
+
 This example demonstrates how to apply a feedback delay with an incorporated low-pass filter to an audio signal.
 
 In order to create a delay effect we need to allocate a buffer (i.e. an array of samples) that holds previous samples.
