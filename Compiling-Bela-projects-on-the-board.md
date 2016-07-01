@@ -140,7 +140,7 @@ Compile and run your project stored in `~/Desktop/myBelaProjects/testProject` in
 $ ./build_project.sh ~/Desktop/myBelaProjects/testProject -b --watch
 ```
 
-For more info see [Run modes](#run-modes), [[Project naming|#project-naming]], [[ Bela command line arguments ]], [[Passing options to the compiler|#passing-options-to-the-compiler]].
+For more info see [Run modes](#run-modes), [Project naming](#project-naming), [[ Bela command line arguments ]], [[Passing options to the compiler|#passing-options-to-the-compiler]].
 
 For a full list of the available options, run: 
 ```
@@ -163,13 +163,13 @@ Build a Pd project against the latest revision of heavy (`-r dev')  and run it w
 ```
 $ ./build_pd_heavy.sh ../examples/terminal-only/vangelisiser/ -r dev -c "-p 64"
 ```
-For more info see [Run modes](#run-modes), [[Project naming|#project-naming]], [[Bela command line arguments]], [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
+For more info see [Run modes](#run-modes), [Project naming](#project-naming), [[Bela command line arguments]], [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
 
 ## `run_project.sh`
 
 This script runs a Bela project that is already on the board. To know what projects are already on the board, run it without any argument.
 
-For more info see [Run modes](#run-modes), [[Project naming|#project-naming]], [[Bela command line arguments]].
+For more info see [Run modes](#run-modes), [Project naming](#project-naming), [[Bela command line arguments]].
 For a full list of the available options, run:
 ```
 $ ./run_project.sh --help
