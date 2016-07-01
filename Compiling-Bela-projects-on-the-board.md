@@ -35,27 +35,59 @@ A copy of the Bela source code. You can get the latest version downloading this 
 
 If you got to this point, downloaded the Bela source code, and (if on Windows) installed a terminal emulator, but still you don't know how to use one, read the [[minimal introduction to the terminal|A minimal introduction to the use of the terminal]] before continuing.
 
-A number of shell scripts are available in the `scripts/` folder that allow you to edit your C++ or Pd files on the host machine, copy them over to the BBB and have your project built on the BBB without the need to install any tools on your host. This way you can, e.g.: keep using your favourite text editor and feel a bit geek on the CLI.
-You have to cd into the `scripts/` folder before running the scripts below.
+A number of shell scripts are available in the `scripts/` folder that allow you to edit your project files on the host machine, copy them over to the BBB and have your project built on the BBB without the need to install any tools on your host. 
+_NOTE: the scripts below should be position-independent (as in: they can be run from any working directory), but if you get any error of the type
+```
+bash: ./bela_common: No such file or directory
+```
+then try running the scripts from within the scripts/ folder itself._
+
 
 ## `update_board`
 
-This script copies the core Bela files to the BeagleBone, REMOVING any previous files found at that location. This should be done before running any of the other build scripts in this directory.
+This script updates the core and IDE Bela files on the board, discarding all changes made on the board to the following folders and files : 
+~/Bela/core/, ~/Bela/include/, ~/Bela/Makefile, ~/Bela/libNE10.a, ~/Bela/libprussdrv.a, ~/Bela/examples/, ~/Bela/Doxyfile, ~/Bela/samples/, ~/Bela/Documentation/, ~/Bela/IDE/, /usr/lib/libpd.so
 
+This is the only script that does not have a `.sh` extension, because this way it can be double clicked from a GUI folder explorer on some systems (e.g.: from a finder window on Mac OSX), thus allowing terminal-impaired users to restore their board if they soft-bricked it.
+
+When run with no parameters, it tries to install or update Bela using username `root` on IP address `192.168.7.2`.
+It also asks for confirmation before running and requires to press a key before exiting.
+
+```
+All the changes to the CORE files in the remote folder ~/Bela will be LOST. The content of these files/folders will be lost:
+  core include Makefile libNE10.a libprussdrv.a examples Doxyfile samples
+Your projects stored in ~/Bela/projects should be safe (and surely you have already backed them up somewhere safe, haven't you?).
+Are you sure you want to continue? (y/N)
+```
+press `y` followed by enter if you want to continue.
+
+The default behaviour can be overridden with command line options as described below.
 
 ### Arguments:
+    -i arg : allows to set the username and IP address of the remote end (default: root@192.168.7.2)
+    -b arg : allows to set the path to the Bela folder on the remote end. Use quotes if you use the \"~\" symbol (default: ~/Bela)
+    --clean : removes all the files in the remote ~/Bela folder, INCLUDING any files you may have in the ~/Bela/projects/ subdirectory.
+    -d : skips re-generating Doxygen documentation on the board.
+    -n : do not update the IDE.
+    --no-frills : skips some optional commands (e.g.: the IDE is not stopped/restarted).
+    -y : does not prompt the user before deleting the remote files.
 
-* *-b path* : changes the default path, which is otherwise ~/BeagleRT
+### Examples:
+So for instance if your Bela board is not on the default IP address, but it is on, e.g.: 10.0.0.10, then you would run
+```bash
+$ ./update_board -i root@10.0.0.10
+```
 
-### Usage:
+If you do not want to be prompted before deleting files on the board, you would run
+```bash
+$ ./update_board -y
+```
 
-````
-update_board.sh [-b path]
-````
-Run it with
-````
-$ ./update_board.sh
-````
+If you are really trying to make a quick update of the core code only (e.g.: to copy over your local changes), you would probably do
+```bash
+$ ./update_board -y -d -n
+```
+
 You will be prompted with 
 ````
 Warning: this script will DELETE any existing Bela files from your BeagleBone! Continue?
