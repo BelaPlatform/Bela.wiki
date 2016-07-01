@@ -140,64 +140,36 @@ Compile and run your project stored in `~/Desktop/myBelaProjects/testProject` in
 $ ./build_project.sh ~/Desktop/myBelaProjects/testProject -b --watch
 ```
 
-For more info see [Run modes|#run-modes], [Project naming|#project-naming], [[ Bela command line arguments ]].
+For more info see [[Run modes|#run-modes]], [[Project naming|#project-naming]], [[ Bela command line arguments ]], [[Passing options to the compiler|#passing-options-to-the-compiler]].
+
 For a full list of the available options, run: 
 ```
 $ ./build_project.sh --help
 ```
 ## `build_pd_heavy.pd`
 
-This program compiles a PureData patch using the online Heavy Compiler. Before using this
-script you need to have set up your Enzien Audio account and familiarized yourself with the
-information on [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]]
+This program compiles a PureData patch using the online Heavy Audio Tools compiler. Before using this script for the first time you need to go through the preparation steps detailed in [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
 
+Also, using this script requires a working internet connection.
 
-giulio@gmbp ~/workspace/Bela/scripts$ ./build_pd_heavy.sh --help
-Usage: build_pd_heavy.sh path/to/project [-o] [--noupload] [-r|--release release] [-n] [--watch] [--clean] [--force] [-p project-name] [-m "args"][-f|-b] [-c "args"]
+### Examples:
+Build a Pd project from the examples folders:
+```
+$ ./build_pd_heavy.sh ../examples/08-PureData/basicAnalogIn
+```
+this will generate a long log and may take up to a minute to run (especially the first time you create a new project.
 
-example: build_pd.sh -o ../projects/heavy/hello-world ../projects/heavy/pd/hello-world
-
-	-r : builds against a specific Heavy release. Default is: 1 (stable)
-            ( see revision list here https://enzienaudio.com/a/releases )
-	--noupload : does not use the online compiler, only compiles the current source files.
-	-o arg : sets the path where files returned from the online compiler are stored.
-
-Build options:
-	--clean : cleans the pre-compiled object files on the board (same as `-m projectclean').
-	          If the linker issues warnings during a build, or you see that your latest changes are not
-	          being applied to the running program, try to add the --clean flag for the next build and see
-	          if that fixes it.
-
-	--watch: the script will wait for changes in the source folder and when it detects them it
-	         triggers a new build. If you do not run the program with -b, then you will have to
-			 either kill the process or detach from the screen in order for the watchdog to be active.
-	--force: does not prompt to overwrite an existing project. Also activates `expert mode' which disables some checks and makes the program run faster
-	-n : the output will not be run after compiling.
-	-p arg : sets the name of the project in the remote folder
-	         (defaults to the name of the project folder on the host)
-	         do not use spaces in your project names, please
-	-m "args" allows to pass arguments to the Makefile before the run target. For instance,
-	           pass `-m projectclean' or `-m distclean' to clean project-specific
-	           pre-built objects, or all the pre-built objects, respectively.
-	           Or `-m help' to see all the options available.
-
-Run options:
-	-c "args" : passes command-line arguments to the Bela program.
-	            please enclose the args string in quotes.
-
-	-f arg : runs in the foreground (default).
-	-b arg : runs in the background (no output is shown)
-
-	When running in the foreground you can stop the currently running program
-	with ctrl-C.
-	When running in the background, you can use `./stop_running.sh' to stop
-	the current process and `./connect_to_project.sh' to see the program's output.
+Build a Pd project against the latest revision of heavy (`-r dev')  and run it with a block size of 64 (`-c "-p 64"`):
+```
+$ ./build_pd_heavy.sh ../examples/terminal-only/vangelisiser/ -r dev -c "-p 64"
+```
+For more info see [[Run modes|#run-modes]], [[Project naming|#project-naming]], [[Bela command line arguments]], [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
 
 ## `run_project.sh`
 
 This script runs a Bela project that is already on the board. To know what projects are already on the board, run it without any argument.
 
-For more info see [Run modes|#run-modes], [Project naming|#project-naming], [[Bela command line arguments]].
+For more info see [[Run modes|#run-modes]], [[Project naming|#project-naming]], [[Bela command line arguments]].
 For a full list of the available options, run:
 ```
 $ ./run_project.sh --help
@@ -207,7 +179,7 @@ $ ./run_project.sh --help
 
 This script brings to the foreground a Bela program that is already running in the background, so that it can be run interactively (e.g.: you can display the standard output).
 
-For more info see [Run modes|#run-modes].
+For more info see [[Run modes|#run-modes]].
 This program does not take any command line option.
 
 ## `set_startup.sh`
@@ -255,3 +227,5 @@ This program does not take any command line option.
 ## Run modes
 
 ## Project naming
+
+## Passing options to the compiler
