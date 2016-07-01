@@ -11,16 +11,110 @@ These scripts allow to access all the functions provided by the IDE and also a f
 * you are a plain nerd
 
 If you are still here, **what do you need?**
+
 * a tiny bit of patience
 * to be willing to go up a rewarding learning curve
 * a terminal emulator
 
 **What is a _terminal emulator_?**
+
 The answer is [[too long|http://www.linusakesson.net/programming/tty/]].
 Suffices to say: if you are on Mac or Linux you are ok, just "open a terminal". On Mac it will be spotlight, type terminal, hit enter. If you are on Linux, then you are not reading this paragraph anyhow.
-If you are on **Windows** then you are in trouble, despite Satya is actively [[trying to help you|https://www.linux.com/news/bash-windows-what-does-it-mean]]. So, unless you are not (yet) on Windows 10’s Anniversary Update, you will need to install a terminal emulator and a toolkit that allows you to use ssh and some other basic shell tools. The shell scripts in this project have been tested with mingw http://sourceforge.net/projects/mingw/. Make sure you install also a copy of `rsync` with it. In case you need to paste code into the `mingw` terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste .
 
-**So what do we do?**
+If you are on **Windows** then you are in trouble, despite Satya is actively [[trying to help you|https://www.linux.com/news/bash-windows-what-does-it-mean]]. So, unless you are on Windows 10 Anniversary Update, you will need to install a terminal emulator and a toolkit that allows you to use ssh and some other basic shell tools. 
+The shell scripts in this project have been tested with [[mingw|http://sourceforge.net/projects/mingw/]]. Other options are `cygwin` or Windows 10 Anniversary Update's bash. If you decide to install mingw, make sure you select the optional component `rsync` with it. Useful note, in case you need to paste code into the `mingw` terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
+
+**What else do I need?**
+
+A copy of the Bela source code. You can get the latest version downloading this [[archive|https://github.com/BelaPlatform/Bela/archive/master.zip]]. Before proceeding, download it and unzip it in a folder on your desktop.
+
+***
+
+## Getting started with the terminal
+
+For the purpose of using these scripts, you do not need to be a terminal wizard. Here is a summary of the few instructions you will need. Open a terminal and go through the instructions below.
+Note that in this wiki we use the convention here that commands to be typed by the user are here displayed prepended by a **$**, while the output of a program is displayed without the leading **$**.
+
+#### Execute a program
+
+Executing a program is as simple as typing its name and hit enter. Once your terminal is open, try typing the following
+```bash
+$ ls
+
+file1
+file2
+file3
+```
+again, according to the convention mentioned above, in this snippet you will only have to type `ls` followed by enter, and the program will output a list of the files contained in the current folder. So we learned the command `ls`, which lists the files in the current directory. Again, executing a program is as simple as typing its name followed by enter
+
+##### Get help
+
+Often times commands accept options that allow to modify their default behaviour. Most of the time, it is possible to obtain help on a command and info on the supported options by typing `--help` after the program name. Make sure you leave a space between the program name and the  `--help` option.
+
+```bash
+$ ls --help
+usage: ls [-ABCFGHLOPRSTUWabcdefghiklmnopqrstuwx1] [file ...]
+```
+Now, the sample response above was not very informative. The response above was from a Mac OSX machine, it may be different (e.g.: more informative) on your machine.
+A way of obtaining more exhaustive help on a program is to prepend the command name with `man`.
+
+```bash
+$ man ls
+```
+
+On systems that support `man`, this will bring up a detailed help file which you can browse with the up and down arrow keys and you can quit by pressing `q`.
+
+##### Pass options to a program
+
+As mentioned, a program may allow (or require) additional options beside the command name. We have already seen two examples above of how to pass options to a program:
+```bash
+$ ls --help
+```
+passed the option `--help` to the program `ls` and
+```bash
+$ man ls
+```
+passed the option `ls` to the program `man`.
+
+As a general rule, the program name is going to be the first word of the line (apart for some special cases) and anything else that is separated from it by spaces is considered to be an option passed to the program. If you want to pass multiple options, you will again have to leave a space between them.
+For instance the following command
+```bash
+$ ls -l -h
+```
+will list the files in the folder with the `-l` option (which means long format) and the `-h` option (which means human-readable sizes).
+
+#### Browsing the filesystem
+
+You will often find that you have to move to a different folder than the one you are in before you are able to execute a particular program.
+To know the folder you are currently in, use `pwd` (print working directory):
+```bash
+$ pwd
+/Users/yourname
+```
+
+To move to a different directory, use `cd` (change directory):
+```bash
+cd Desktop/Bela-master
+```
+
+
+Have a look at the content of the `scripts/` folder. 
+```
+build_pd_heavy.sh
+build_project.sh
+connect_to_project.sh
+halt_board.sh
+hvresources
+ide.sh
+run_project.sh
+set_startup.sh
+setup_ssh.sh
+stop_running.sh
+update_board
+```
+`hvresources` is a folder, about which we should not care right now. All the other files in this folder are shell scripts that can be used from the terminal.
+
+
 A number of shell scripts are available in the `scripts/` folder that allow you to edit your C++ or Pd files on the host machine, copy them over to the BBB and have your project built on the BBB without the need to install any tools on your host. This way you can, e.g.: keep using your favourite text editor and feel a bit geek on the CLI.
 You have to cd into the `scripts/` folder before running the scripts below.
 
