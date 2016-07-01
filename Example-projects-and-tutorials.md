@@ -479,7 +479,7 @@ The sensor data will then be available for you to use in the array
 -------------------------
 -------------------------
 
-# piezo-sample
+# sample-piezo
 
 Piezo strike to WAV file playback
 --------------------------------
