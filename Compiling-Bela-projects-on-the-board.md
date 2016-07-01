@@ -140,7 +140,7 @@ Compile and run your project stored in `~/Desktop/myBelaProjects/testProject` in
 $ ./build_project.sh ~/Desktop/myBelaProjects/testProject -b --watch
 ```
 
-For more info see [Run modes](#run-modes), [Project naming](#project-naming), [[ Bela command line arguments ]], [Passing options to the compiler](#passing-options-to-the-compiler).
+For more info see [Run modes](#run-modes), [Project naming](#project-naming), [[ Bela command line arguments ]], [Passing options to `make`](#passing-options-to-make).
 
 For a full list of the available options, run: 
 ```
@@ -255,6 +255,6 @@ Please do not use spaces in your project names or paths.
 
 You will need to know the name with which your project is stored on the board when you want to act on it using the `run_project.sh` and `set_startup.sh` scripts.
 
-## Passing options to the compiler
+## Passing options to `make`
 
 ## Passing command line options
