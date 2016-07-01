@@ -75,7 +75,7 @@ bash: cd: Bela-master: No such file or directory
 ```
 then it means that you probably did not download this [[archive|https://github.com/BelaPlatform/Bela/archive/master.zip]] and unzipped it on your desktop. Do that before proceeding and make sure the `cd Bela-master` command succeeds before continuing.
 
-## Using the Bela scripts
+## Prepare to use the Bela scripts
 
 Now that you know everything (you need) about the terminal and you are in the `Bela-master` folder, have a look at the content of the `scripts/` folder. To do so run
 ```bash
@@ -106,3 +106,5 @@ Every time you use a Bela script, you need to prepend "`./`" to its name, otherw
 $ update_board
 bash: update_board: command not found
 ```
+
+You are now ready to learn [how to use the Bela scripts|https://github.com/BelaPlatform/Bela/wiki/Compiling-Bela-projects-on-the-board#the-bela-scripts]
