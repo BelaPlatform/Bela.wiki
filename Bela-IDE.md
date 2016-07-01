@@ -1,6 +1,6 @@
 # Bela IDE
 
-The Bela IDE (Integrated Development Environment) is browser-based. This means that you don't need to install any additional software to get it working - just open up your favourite browser (Chrome is recommended) and go to [http://192.178.7.2](http://192.178.6.2). There is no need for an internet connection.
+The Bela IDE (Integrated Development Environment) is browser-based. This means that you don't need to install any additional software to get it working - just open up your a browser and go to [http://192.178.7.2](http://192.178.6.2). There is no need for an internet connection. (**Please note:** This IDE is optimised for Chrome, and at this time we don't guarantee flawless functionality other browsers. Cross-browser compatibility is something we're working on for future releases, but for now we recommend using the latest version of Chrome.)
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_open.png)
 
