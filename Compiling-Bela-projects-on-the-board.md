@@ -164,6 +164,10 @@ Build a Pd project against the latest revision of heavy (`-r dev')  and run it w
 $ ./build_pd_heavy.sh ../examples/terminal-only/vangelisiser/ -r dev -c "-p 64"
 ```
 For more info see [Run modes](#run-modes), [Project naming](#project-naming), [[Bela command line arguments]], [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
+For a full list of the available options, run:
+```
+$ ./build_pd_project.sh --help
+```
 
 ## `run_project.sh`
 
@@ -226,6 +230,29 @@ This program does not take any command line option.
 
 ## Run modes
 
+When running a script using the scripts, you can either run it in the foreground or in the background.
+
+When running in the foreground you see the output of your program there in your terminal. This is very useful when debugging it, as you can see the values you print on screen. When running in the foreground, you can stop the currently running program with ctrl-C.
+
+When running in the background, you _do not_ see the values printed by your program. If you are using the in-browser scope, you will still be able to use the scope as normal. When a Bela program is running in the background you can use `./connect_to_project.sh' to see the program's output and `./stop_running.sh' to stop the current process. The two main advantages of running a project in the background are:
+1. You can detach the board from the computer and it will keep running (of course, the board needs to be powered from a battery or power supply to _actually_ keep running)
+1. You can update your running project automatically when one of the files in the source folder is modified (using the `--watch` option). 
+
 ## Project naming
+
+When you build a project using `build_project.sh` or `build_pd_heavy.pd` the folder content will be copied to the board in `~/Bela/projects/projectname`, where `projectname` is, by default, the name of the folder that is passed to the build script.
+For instance, if you run:
+```
+$ ./build_project.sh ~/Desktop/myBelaProjects/testProject -b --watch
+```
+this will store the project's files and binary on Bela in `~/Bela/projects/testProject`. If a folder already exists at the destination, you will be prompted for confirmation.
+
+You can override this default behaviour passing a `-p projectname` to the build script. For instance:
+```
+$ ./build_pd_heavy.sh ../examples/08-PureData/basicAnalogIn -p theremin
+```
+Please do not use spaces in your project names or paths.
+
+You will need to know the name with which your project is stored on the board when you want to act on it using the `run_project.sh` and `set_startup.sh` scripts.
 
 ## Passing options to the compiler
