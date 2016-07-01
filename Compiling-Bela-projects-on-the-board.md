@@ -140,7 +140,7 @@ Compile and run your project stored in `~/Desktop/myBelaProjects/testProject` in
 $ ./build_project.sh ~/Desktop/myBelaProjects/testProject -b --watch
 ```
 
-For more info see [Run modes](#run-modes), [Project naming](#project-naming), [[ Bela command line arguments ]], [[Passing options to the compiler|#passing-options-to-the-compiler]].
+For more info see [Run modes](#run-modes), [Project naming](#project-naming), [[ Bela command line arguments ]], [Passing options to the compiler](#passing-options-to-the-compiler).
 
 For a full list of the available options, run: 
 ```
