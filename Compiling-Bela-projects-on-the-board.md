@@ -5,6 +5,7 @@ These scripts allow to access all the functions provided by the IDE and also a f
 
 **Why would I want to use the shell scripts and why should I keep reading this lengthy page?** (any of the below)
 * you want to use the Heavy compiler for PureData patches
+* you want to use your favourite text editor instead of the one built into the IDE
 * you want to improve your confidence with the terminal
 * you want to be more efficient
 * you want to automatize the building process (e.g.: re-compile when a file changes).
@@ -33,7 +34,7 @@ A copy of the Bela source code. You can get the latest version downloading this 
 ## Getting started with the terminal
 
 For the purpose of using these scripts, you do not need to be a terminal wizard. Here is a summary of the few instructions you will need. Open a terminal and go through the instructions below.
-Note that in this wiki we use the convention here that commands to be typed by the user are here displayed prepended by a **$**, while the output of a program is displayed without the leading **$**.
+Note that in this wiki we use the convention here that commands to be typed by the user are here displayed prepended by a `$`, while the output of a program is displayed without the leading `$`.
 
 #### Execute a program
 
@@ -109,8 +110,10 @@ then it means that you probably did not download this [[archive|https://github.c
 
 ## Using the Bela scripts
 
-Have a look at the content of the `scripts/` folder. 
-```
+Now that you know everything (you need) about the terminal and you are in the `Bela-master` folder, have a look at the content of the `scripts/` folder. To do so run
+```bash
+$ cd scripts 
+$ ls
 build_pd_heavy.sh
 build_project.sh
 connect_to_project.sh
@@ -123,7 +126,19 @@ setup_ssh.sh
 stop_running.sh
 update_board
 ```
-`hvresources` is a folder, about which we should not care right now. All the other files in this folder are shell scripts that can be used from the terminal.
+
+Of the listed files, `hvresources` is a folder (and depending on your shell's settings, it may be displayed in a different color), while all the others are the Bela scripts.
+The help for each of those can be reached adding the `--help` option, as you learned above, e.g.:
+```bash
+$ ./update_board --help
+```
+note that there is only one small (but crucial) difference with the examples above: the program name is now preceded by a "`./`". This tells the shell to "look for the file in the current folder", which is not needed for programs like `ls` or `pwd` which reside somewhere else on your disk drive.
+
+Every time you use a Bela script, you need to prepend "`./`" to its name, otherwise you would get something like
+```bash
+$ update_board
+bash: update_board: command not found
+```
 
 
 A number of shell scripts are available in the `scripts/` folder that allow you to edit your C++ or Pd files on the host machine, copy them over to the BBB and have your project built on the BBB without the need to install any tools on your host. This way you can, e.g.: keep using your favourite text editor and feel a bit geek on the CLI.
