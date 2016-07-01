@@ -140,7 +140,7 @@ Compile and run your project stored in `~/Desktop/myBelaProjects/testProject` in
 $ ./build_project.sh ~/Desktop/myBelaProjects/testProject -b --watch
 ```
 
-For more info see [Run modes](#run-modes), [Project naming](#project-naming), [[ Bela command line arguments ]], [Passing options to `make`](#passing-options-to-make).
+For more info see [Run modes](#run-modes), [Project naming](#project-naming), [Passing command line options](passing-command-line-options), [Passing options to `make`](#passing-options-to-make).
 
 For a full list of the available options, run: 
 ```
@@ -251,7 +251,7 @@ You can override this default behaviour passing a `-p projectname` to the build 
 ```
 $ ./build_pd_heavy.sh ../examples/08-PureData/basicAnalogIn -p theremin
 ```
-Please do not use spaces in your project names or paths.
+Please do not use spaces in your project names or paths (we are not ready for it yet).
 
 You will need to know the name with which your project is stored on the board when you want to act on it using the `run_project.sh` and `set_startup.sh` scripts.
 
@@ -259,24 +259,27 @@ You will need to know the name with which your project is stored on the board wh
 
 You can pass options to `make` from the `build_project.sh` and `build_pd_heavy.sh` scripts.
 These options are passed to `make` before the run target.
+Use the `-m` flag for this, followed by the actual 
 
 ### Examples:
 ```
-$ ./build_pd_heavy.sh  ../examples/08-PureData/basicAnalogIn -m "projectclean"
+$ ./build_pd_heavy.sh  ../examples/08-PureData/basicAnalogIn -m projectclean
 ```
 will clean the basicAnalogIn project on the board before building it. See [[here|Date on the BeagleBone
 ]] why you may want to do this.
 
-
 ```
-$ ./build_project.sh  ../examples/03-Analog/analog-input/ -m "COMPILER=gcc"
+$ ./build_project.sh  ../examples/03-Analog/analog-input/ -m COMPILER=gcc
 ```
 This tells `make` to use `gcc` as the compiler for C and C++ files. This may be useful if you want to benchmark your program with different compilers (default compiler is `clang`).
 
-If you want to pass multiple options, make sure you enclose them in quotes, e.g."
+If you want to pass multiple options, make sure you enclose them in quotes, e.g.:
 
 $ ./build_project.sh  ../examples/03-Analog/analog-input/ -m 'COMPILER=gcc CPPFLAGS="-g0 -O0" AT='
 
 To learn more about the options you can pass to `make`, read [[ the Bela makefile ]].
 
 ## Passing command line options
+
+You can pass command line options to the program that is to be run when using the `build_project.sh`, `build_pd_heavy.sh`, `run_project.sh`, `set_startup.sh` scripts. T
+
