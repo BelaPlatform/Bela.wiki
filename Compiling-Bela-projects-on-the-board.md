@@ -60,11 +60,12 @@ Usage: stop_running.sh
 	board regardless of how it was started.
 ```
 
-As a last note, these scripts **should** be position-independent (as in: they can be run from any working directory), but if you get any error complaining about `.bela_common`, such as:
+As a last note, these scripts **should** be position-independent (as in: they can be run from any working directory, provided you give the appropriate path to the script), but if you get any error complaining about `.bela_common`, such as:
 ```
 bash: ./.bela_common: No such file or directory
 ```
-then try running the scripts from within the scripts/ folder itself and please [[raise an issue|https://github.com/BelaPlatform/Bela/issues/new]].
+then try running the scripts from within the scripts/ folder itself and please [[raise an issue|https://github.com/BelaPlatform/Bela/issues/new]].  
+Examples below assume you run the scripts from within the `scripts/` folder.
 
 ## `update_board`
 
