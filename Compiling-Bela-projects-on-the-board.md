@@ -26,7 +26,7 @@ The shell scripts in this project have been tested with [[mingw|http://sourcefor
 
 **What else do I need?**
 
-A copy of the Bela source code. You can get the latest version downloading this [[archive|https://github.com/BelaPlatform/Bela/archive/master.zip]]. Before proceeding, download it and unzip it in a folder on your desktop.
+A copy of the Bela source code. You can get the latest version downloading this [[archive|https://github.com/BelaPlatform/Bela/archive/master.zip]]. Before proceeding, download it and unzip it on your desktop.
 
 ***
 
@@ -94,9 +94,20 @@ $ pwd
 
 To move to a different directory, use `cd` (change directory):
 ```bash
-cd Desktop/Bela-master
+$ cd Desktop
 ```
+you will have noticed that this command did not produce any output. Nothing to be worried about. When `cd` succeeds, it produces no output.
+Now try
+```
+$ cd Bela-master
+```
+if you get something like
+```
+bash: cd: Bela-master: No such file or directory
+```
+then it means that you probably did not download this [[archive|https://github.com/BelaPlatform/Bela/archive/master.zip]] and unzipped it on your desktop. Do that before proceeding and make sure the `cd Bela-master` command succeeds before continuing.
 
+## Using the Bela scripts
 
 Have a look at the content of the `scripts/` folder. 
 ```
