@@ -147,9 +147,11 @@ $ ./build_project.sh --help
 ```
 ## `build_pd_heavy.pd`
 
-Usage: connect_to_project.sh
-	This script brings to the foreground a Bela program that is running in
-	the background, so that you can see its output.
+This program compiles a PureData patch using the online Heavy Compiler. Before using this
+script you need to have set up your Enzien Audio account and familiarized yourself with the
+information on [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]]
+
+
 giulio@gmbp ~/workspace/Bela/scripts$ ./build_pd_heavy.sh --help
 Usage: build_pd_heavy.sh path/to/project [-o] [--noupload] [-r|--release release] [-n] [--watch] [--clean] [--force] [-p project-name] [-m "args"][-f|-b] [-c "args"]
 
