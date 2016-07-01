@@ -497,6 +497,8 @@ sample length which we can access as follows: `gSampleData.sampleLen`.
 
 The piezo is connected to Bela through a simple voltage divider circuit.
 
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/04-Audio_samples-piezo_bb.png)
+
 - Connect a 1.8 MOhm resistor between the positive (red) and negative (black) leads of the piezo
 - Also connect the negative side to ground
 - Connect analog input 0 to the positive side
