@@ -46,7 +46,7 @@ then try running the scripts from within the scripts/ folder itself._
 ## `update_board`
 
 This script updates the core and IDE Bela files on the board, discarding all changes made on the board to the following folders and files : 
-~/Bela/core/, ~/Bela/include/, ~/Bela/Makefile, ~/Bela/libNE10.a, ~/Bela/libprussdrv.a, ~/Bela/examples/, ~/Bela/Doxyfile, ~/Bela/samples/, ~/Bela/Documentation/, ~/Bela/IDE/, /usr/lib/libpd.so
+`~/Bela/core/, ~/Bela/include/, ~/Bela/Makefile, ~/Bela/libNE10.a, ~/Bela/libprussdrv.a, ~/Bela/examples/, ~/Bela/Doxyfile, ~/Bela/samples/, ~/Bela/Documentation/, ~/Bela/IDE/, /usr/lib/libpd.so`
 
 This is the only script that does not have a `.sh` extension, because this way it can be double clicked from a GUI folder explorer on some systems (e.g.: from a finder window on Mac OSX), thus allowing terminal-impaired users to restore their board if they soft-bricked it.
 
@@ -61,7 +61,7 @@ Are you sure you want to continue? (y/N)
 ```
 press `y` followed by enter if you want to continue.
 
-The default behaviour can be overridden with command line options as described below.
+The default behaviour can be overridden with command line options as described below (this requires you to use a terminal).
 
 ### Arguments:
     -i arg : allows to set the username and IP address of the remote end (default: root@192.168.7.2)
@@ -87,13 +87,10 @@ If you are really trying to make a quick update of the core code only (e.g.: to 
 ```bash
 $ ./update_board -y -d -n
 ```
-
-You will be prompted with 
-````
-Warning: this script will DELETE any existing Bela files from your BeagleBone! Continue?
-````
-Press *y* to accept.
-
+so that the script:
+* does not prompt for confirmation `-y`
+* does not generate the documentation `-d`
+* does not update the IDE `-n`
 
 ## `build_project.sh`
 
