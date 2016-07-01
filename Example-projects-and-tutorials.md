@@ -611,3 +611,6 @@ Hardware
 -----------------------
 - connect a 10K pot to 3.3V and GND on its 1st and 3rd pins.
 - connect the 2nd middle pin of the pot to analogIn 0.
+
+-------------------------
+-------------------------
