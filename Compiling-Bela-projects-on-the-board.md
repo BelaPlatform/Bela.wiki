@@ -186,7 +186,7 @@ This program does not take any command line option.
 
 This script enables or disables running a Bela project when the board starts up. Run it to make your project start automatically every time you power up the board.
 
-For more info see [Project naming|#project-naming], [[Bela command line arguments]].
+For more info see [Project naming](#project-naming), [[Bela command line arguments]].
 For a full list of the available options, run:
 ```
 $ ./set_project.sh --help
