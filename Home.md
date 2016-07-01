@@ -50,6 +50,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ The Makefile ]]
 
+* [[ Date on the BeagleBone ]]
+
 * [[ Bela command line arguments ]]
 
 * [[ Running Bela projects automatically on boot ]]
