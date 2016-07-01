@@ -48,6 +48,10 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
  * [ Resizing a file system on an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#resizing-filesystems-on-an-existing-sd-card)
 
+* [[ The Makefile ]]
+
+* [[ Bela command line arguments ]]
+
 * [[ Running Bela projects automatically on boot ]]
 
 * [[ Connecting Bela to wifi ]]
@@ -57,8 +61,6 @@ Here you'll find documentation for the built-in examples that will guide you thr
 * [[ Timing and IO in Bela ]]
 
 * [[ Hardware explained]]
-
-* [[ Bela command line arguments ]]
 
 * [[ Troubleshooting ]]
 
