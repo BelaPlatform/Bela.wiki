@@ -163,13 +163,13 @@ Build a Pd project against the latest revision of heavy (`-r dev')  and run it w
 ```
 $ ./build_pd_heavy.sh ../examples/terminal-only/vangelisiser/ -r dev -c "-p 64"
 ```
-For more info see [[Run modes|#run-modes]], [[Project naming|#project-naming]], [[Bela command line arguments]], [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
+For more info see [#run-modes](Run modes), [[Project naming|#project-naming]], [[Bela command line arguments]], [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
 
 ## `run_project.sh`
 
 This script runs a Bela project that is already on the board. To know what projects are already on the board, run it without any argument.
 
-For more info see [[Run modes|#run-modes]], [[Project naming|#project-naming]], [[Bela command line arguments]].
+For more info see [#run-modes](Run modes), [[Project naming|#project-naming]], [[Bela command line arguments]].
 For a full list of the available options, run:
 ```
 $ ./run_project.sh --help
@@ -179,7 +179,7 @@ $ ./run_project.sh --help
 
 This script brings to the foreground a Bela program that is already running in the background, so that it can be run interactively (e.g.: you can display the standard output).
 
-For more info see [[Run modes|#run-modes]].
+For more info see [#run-modes](Run modes).
 This program does not take any command line option.
 
 ## `set_startup.sh`
