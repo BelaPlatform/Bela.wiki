@@ -66,6 +66,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Troubleshooting ]]
 
+* [[ Porting your code from the old BeagleRT API ]]
+
 * [[ Nerdy notes ]]
 
 * [[ Style guide ]]
