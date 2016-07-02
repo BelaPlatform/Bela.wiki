@@ -1,5 +1,3 @@
-#  Using the Bela scripts to interact with Bela
-
 While the [[browser-based IDE|Building Bela projects with the IDE]] is the recommended method to run your code on Bela, you can alternatively use the available shell scripts in order to interact with the board.
 These scripts allow to access all the functions provided by the IDE and also a few extra ones.
 
