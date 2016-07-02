@@ -317,7 +317,7 @@ if (`[`) the variable `$BBB_HOSTNAME` is empty (`-z`), then (`&&`) assign to the
 Sometimes a Bela board is configured differently from the default values. For instance, you may be connecting to it over wifi or an ethernet connection, in which case the IP address of the board may be different from `192.168.7.2`.
 
 ####Permanent override
-The easiest and most tempting way to change the default values is to simply edit the `scripts/.bela_common` file. This way is effective but discouraged, because when you updated your copy of the source code, your changes to that file would be discarded.
+The easiest and most tempting way to change the default values is to simply edit the `scripts/.bela_common` file. This way is effective but discouraged, because when you update your copy of the source code, your changes to that file would be discarded.
 The correct way of changing the default behaviour permanently is to create a file `.belarc` in your home folder. This file will be read at the beginning of `.bela_common` and the values it contains are going to become the new default values.
 
 For instance, if your board's IP address is `10.0.0.10`, the content of your `~/.belarc` file will be:
