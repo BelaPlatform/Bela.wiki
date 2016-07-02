@@ -306,15 +306,38 @@ These and other values are set in the `scripts/.bela_common` file. Note the '.' 
 ```
 less .bela_common
 ```
-to open the file in read-only mode. The first lines in the file set the default values. For instance the default IP address is defined with
+to open the file in read-only mode. The first lines in the file set the default values. For instance the default IP address is defined with the line
 ```
 [ -z "$BBB_HOSTNAME" ] && BBB_HOSTNAME="192.168.7.2"
 ```
-which in shell syntax means:
+which, in shell syntax, means:
 if (`[`) the variable `$BBB_HOSTNAME` is empty (`-z`), then (`&&`) assign to the variable `BBB_HOSTNAME` the value of `192.168.7.2`.
 
-In case you have 
+### Changing defaults
 
-The easiest way to change the default 
-In order to change the default behaviour permanently you will need to create a file `.belarc` in your home folder
+Sometimes a Bela board is configured differently from the default values. For instance, you may be connecting to it over wifi or an ethernet connection, in which case the IP address of the board may be different from `192.168.7.2`.
 
+####Permanent override
+The easiest and most tempting way to change the default values is to simply edit the `scripts/.bela_common` file. This way is effective but discouraged, because when you updated your copy of the source code, your changes to that file would be discarded.
+The correct way of changing the default behaviour permanently is to create a file `.belarc` in your home folder. This file will be read at the beginning of `.bela_common` and the values it contains are going to become the new default values.
+
+For instance, if your board's IP address is `10.0.0.10`, the content of your `~/.belarc` file will be:
+```
+[ -z "$BBB_HOSTNAME" ] && BBB_HOSTNAME="10.0.0.10"
+```
+
+####Temporary override
+
+Sometimes you will want to override some of the default values only for a single command or for a session, but do not save the change permanently. A use case for this is when you have multiple boards on different IP addresses.
+
+In order to override a default value for the duration of a single command you need to prepend an assignment to the corresponding variable to the command. For instance, to run an existing project called `basic` on the board at `10.0.0.10` you would do
+```
+BBB_HOSTNAME=10.0.0.10 ./run_project.sh basic
+```
+note that there has to be a space but no semicolon between the variable assignment and the command.
+
+If you want an override to last for the entire duration of the current session (e.g.: until you close a given terminal window), then you can `export` the variable once.
+```
+export BBB_HOSTNAME=10.0.0.10
+```
+Every command issued on the given terminal after the line above will consider `10.0.0.10` as the value of `$BBB_HOSTNAME`.
