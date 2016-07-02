@@ -50,7 +50,7 @@ stop_running.sh
 update_board`
 
 The scripts have been tailored for use with the `bash` shell (though they are mostly compatible with `sh` as well).
-There is a configuration file, `.bela_common` that contains the default values for username and IP address of the board, Bela path and to board and many other parameters and utility functions. Read about [[How to change default values in scripts|#how-to-change-default-values]] if your system is not using the most common configuration.
+There is a configuration file, `.bela_common` that contains the default values for username and IP address of the board, Bela path and to board and many other parameters and utility functions. Read about [How to change default values in scripts](#how-to-change-default-values) if your system is not using the most common configuration.
 
 Extended documentation for each script can be accessed from the command line by invoking the script with the `--help` option, for instance 
 ```
