@@ -22,13 +22,13 @@ There are two main ways of building projects with Bela:
 
 * [[ Building Bela projects with the IDE]] (recommended)
 
-* [[ Running Puredata patches on Bela]] (for everyone)
+* [[ Running Puredata patches on Bela]]
 
 Plus a handful of more experimental ways for the adventurous:
 
-* [[ Compiling Bela projects on the board]] (for terminal enthusiasts)
+* [[ Interact with Bela using the Bela scripts ]]
 
-* [[ Compiling Bela projects in Eclipse]] (for core developers)
+* [[ Compiling Bela projects in Eclipse]]
 
 * [[ Compiling Faust code for Bela]]
 
