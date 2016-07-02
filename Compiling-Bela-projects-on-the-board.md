@@ -50,9 +50,9 @@ stop_running.sh
 update_board`
 
 The scripts have been tailored for use with the `bash` shell (though they are mostly compatible with `sh` as well).
-There is a configuration file, `.bela_common` that contains the default values for username and IP address of the board, Bela path and to board and many other parameters and utility functions. Read about [[how to change the default values|how-to-change-default-values]] if your system is not using the most common configuration.
+There is a configuration file, `.bela_common` that contains the default values for username and IP address of the board, Bela path and to board and many other parameters and utility functions. Read about [How to change default values in scripts|#how-to-change-default-values]] if your system is not using the most common configuration.
 
-Extended documentation for the scripts can be accessed from the command line by invoking the script with the `--help` option, for instance 
+Extended documentation for each script can be accessed from the command line by invoking the script with the `--help` option, for instance 
 ```
 $ ./stop_running.sh --help
 Usage: stop_running.sh
@@ -85,9 +85,9 @@ Are you sure you want to continue? (y/N)
 ```
 press `y` followed by enter if you want to continue.
 
-The default behaviour can be overridden with command line options as described below (this requires you to use a terminal).
-
 ### Arguments:
+
+The default behaviour can be overridden with command line options as described below (this requires you to use a terminal).
     -i arg : allows to set the username and IP address of the remote end (default: root@192.168.7.2)
     -b arg : allows to set the path to the Bela folder on the remote end. Use quotes if you use the \"~\" symbol (default: ~/Bela)
     --clean : removes all the files in the remote ~/Bela folder, INCLUDING any files you may have in the ~/Bela/projects/ subdirectory.
@@ -280,5 +280,41 @@ To learn more about the options you can pass to `make`, read [[ the Bela makefil
 
 ## Passing command line options
 
-You can pass command line options to the program that is to be run when using the `build_project.sh`, `build_pd_heavy.sh`, `run_project.sh`, `set_startup.sh` scripts. T
+You can pass command line options to the program that is executed when using the `build_project.sh`, `build_pd_heavy.sh`, `run_project.sh`, `set_startup.sh` scripts using the `-c` option . Any program will respond to the arguments listed [here](Bela command line arguments) but specific programs can respond to additional arguments.
+
+###Examples:
+
+To build the project `../projects/myproject` and run it with a blocksize of 64 samples per block, run:
+```
+./build_project.sh ../projects/myproject -c "-p 64"
+```
+Note that the command line options which follow `-c` need to be, themselves, wrapped in quotes.
+
+To run the project `basic` which has already been built and already exists on the board with 2 analog channels, a blocksize of 32 samples and a headphone level of -20dB, run:
+```
+./run_project.sh -c "-p 32 -C 2 -H -20"
+```
+
+## How to change default values in scripts
+
+The build scripts assume the following default values for your Bela board:
+```
+username: root
+IP address: 192.168.7.2
+```
+These and other values are set in the `scripts/.bela_common` file. Note the '.' at the beginning of the file name. This means that the file is hidden and will not be shown by default by many file browsers. You can easily access it from the terminal. You can, for instance, use the command:
+```
+less .bela_common
+```
+to open the file in read-only mode. The first lines in the file set the default values. For instance the default IP address is defined with
+```
+[ -z "$BBB_HOSTNAME" ] && BBB_HOSTNAME="192.168.7.2"
+```
+which in shell syntax means:
+if (`[`) the variable `$BBB_HOSTNAME` is empty (`-z`), then (`&&`) assign to the variable `BBB_HOSTNAME` the value of `192.168.7.2`.
+
+In case you have 
+
+The easiest way to change the default 
+In order to change the default behaviour permanently you will need to create a file `.belarc` in your home folder
 
