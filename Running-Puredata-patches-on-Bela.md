@@ -83,11 +83,11 @@ The use of the compiler is subject to Enzien Audio's terms and conditions and th
 
 Follow the following steps to get everything up and running on your Beaglebone Black. Commands below must be run in a terminal on your computer which must be connected to the internet:
 
-*1. Download the project archive from https://code.soundsoftware.ac.uk/hg/beaglert/archive/default.zip*
+1. Download the project archive from https://github.com/BelaPlatform/Bela/archive/master.zip
 
 * Extract the archive (and remember where you extracted it to)
 
-*2. Make sure python is installed:*
+1. Make sure python is installed:*
 
 * Type `which python` in a terminal window. If not installed, follow instructions here: https://wiki.python.org/moin/BeginnersGuide/Download
 
@@ -119,10 +119,7 @@ pip install request`
 * If running for the first time `sh setup_board.sh`
 
 *5. Compile your first project!*
-* If you are on a Mac, you can browse to the BeagleRT/resources/MacOS folder and you will find an app called BelaPdBuild. You just have to drag and drop the folder containing your files on this icon and in a matter of seconds your Pd patch will be running on the Beaglebone.
-The first time you do this, you will be prompted for your enzienaudio credentials, which you just created in the steps above.
 
-Alternatively:
 * `./build_pd_heavy.sh -i ../projects/heavy/pd/hello-world/`
 This script compiles your project, uploads it to the Beaglebone and starts it.
 If you run this script with the --watch --screen flags, it will check automatically for edits in your Pd files and refresh your build automatically: no need to touch the terminal again, as long as you keep working in the same folder. For example:

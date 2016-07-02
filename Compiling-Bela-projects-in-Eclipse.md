@@ -64,7 +64,7 @@ You have several options:
 
 * Make sure you own a copy of the Bela files, if you do not already:
 ````
-hg clone https://code.soundsoftware.ac.uk/hg/beaglert
+git clone git@github.com:BelaPlatform/Bela.git
 ````
 * Launch Eclipse and select a workspace (creating one if necessary).
 * In the Eclipse menu bar, choose _File -> Import..._. Within the dialog box that appears, choose _General -> Existing Projects into Workspace_. Click _Next_.
@@ -79,13 +79,13 @@ hg clone https://code.soundsoftware.ac.uk/hg/beaglert
 
 ##Copying Bela projects to the BeagleBone Black
 
-Once the project has compiled, Eclipse should automatically copy it over to the Beaglebone in the ~/BeagleRT folder, prompting you twice for the password in case you did not set up the ssh keys.
+Once the project has compiled, Eclipse should automatically copy it over to the Beaglebone in the `~/` folder.
 If the project is not copied automatically:
-* open a terminal window and `cd` to the directory where the binary was compiled. For example, if you installed Bela in your home directory: `cd ~/BeagleRT/Release`
-* Copy the Bela executable to the BeagleBone Black using `scp` (entering your BeagleBone Black password when prompted; you may need to create the `Bela` directory first):
-````
-scp BeagleRT root`192.168.7.2:~/BeagleRT/
-````
+* open a terminal window and `cd` to the directory where the binary was compiled. For example, if you installed Bela in your home directory: `cd ~/Bela/Release`
+* Copy the Bela executable to the BeagleBone Black using `scp` (you may need to create the `Bela` directory first):
+```
+scp Bela root`192.168.7.2:~/EclipseBela
+```
 
 ##Selecting different Bela examples within the Eclipse project
 

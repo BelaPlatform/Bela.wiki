@@ -6,11 +6,11 @@ All I/O in Bela -- audio, analog and digital -- is synchronised to the same mast
 
 Every Bela project must declare three functions: `setup()`, `render()` and `cleanup()`.
 
-`setup(BeagleRTContext *context, void *userData)` runs once at the *beginning* of the program, before any audio or sensor processing has taken place. It is analogous to the `setup()` function in the Arduino environment. Your code here should allocate any needed memory and initialise program state.
+`setup(BelaContext *context, void *userData)` runs once at the *beginning* of the program, before any audio or sensor processing has taken place. It is analogous to the `setup()` function in the Arduino environment. Your code here should allocate any needed memory and initialise program state.
 
-`render(BeagleRTContext *context, void *userData)` runs *regularly, in a loop* as long as the program is running. It is called by the Bela system. Your code within `render()` should process one buffer worth of audio, analog and digital data, using the information stored in the `context` data structure. For further information, see [[ Tutorial Sketches - Explanations ]].
+`render(BelaContext *context, void *userData)` runs *regularly, in a loop* as long as the program is running. It is called by the Bela system. Your code within `render()` should process one buffer worth of audio, analog and digital data, using the information stored in the `context` data structure. For further information, see [[ Tutorial Sketches - Explanations ]].
 
-`cleanup(BeagleRTContext *context, void *userData)` runs once at the *end* of the program, after audio and sensor processing has finished. Use it to clean up resources allocated in `setup()`.
+`cleanup(BelaContext *context, void *userData)` runs once at the *end* of the program, after audio and sensor processing has finished. Use it to clean up resources allocated in `setup()`.
 
 ##Working with I/O
 
@@ -36,7 +36,7 @@ Remember when calling `analogWriteFrame()` or `digitalWriteFrame()` that the val
 
 ###I/O Functions
 
-Bela provides a number of I/O functions. Your files should contain `#include <Utilities.h>` in order to use these functions. See the code docs for detailed usage: https://code.soundsoftware.ac.uk/projects/beaglert/embedded/Utilities_8h.html
+Bela provides a number of I/O functions. Your files should contain `#include <Utilities.h>` in order to use these functions. See the [code docs](https://docs.bela.io) for detailed usage.
 
 * `digitalReadFrame` -- read a digital pin
 * `digitalWriteFrame` -- write a digital pin, and hold the value going forward
@@ -47,7 +47,7 @@ Bela provides a number of I/O functions. Your files should contain `#include <Ut
 * `analogWriteFrame` -- write an analog pin, and (depending on system setting) hold the value going forward
 * `analogWriteFrameOnce` -- write an analog pin for one frame only
 
-###Example: `int digitalReadFrame(BeagleRTContext *context, int frame, int channel)`
+###Example: `int digitalReadFrame(BelaContext *context, int frame, int channel)`
 
 This function works like `digitalRead()` on Arduino, but it takes two extra arguments. The first argument is the `context` data structure which is passed in to `render()`. This is needed because `context` holds all the references to the I/O buffers. The second argument is the frame (i.e. the time) at which to read the pin. The third argument, `channel`, is the pin to read, similar to the Arduino function. The value of the pin (`HIGH` or `LOW`) is returned.
 
