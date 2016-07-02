@@ -263,8 +263,7 @@ Use the `-m` flag for this, followed by the actual
 ```
 $ ./build_pd_heavy.sh  ../examples/08-PureData/basicAnalogIn -m projectclean
 ```
-will clean the basicAnalogIn project on the board before building it. See [[here|Date on the BeagleBone
-]] why you may want to do this.
+will clean the basicAnalogIn project on the board before building it. See [here](Date on the BeagleBone) why you may want to do this.
 
 ```
 $ ./build_project.sh  ../examples/03-Analog/analog-input/ -m COMPILER=gcc
