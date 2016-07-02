@@ -333,7 +333,7 @@ In order to override a default value for the duration of a single command you ne
 ```
 BBB_HOSTNAME=10.0.0.10 ./run_project.sh basic
 ```
-note that there has to be a space but no semicolon between the variable assignment and the command.
+note that there has to be a space but no semicolon between the variable assignment and the command. Also, no spaces around the `=` sign or in the middle of the IP address. The shell is pretty unforgiving about spaces.
 
 If you want an override to last for the entire duration of the current session (e.g.: until you close a given terminal window), then you can `export` the variable once.
 ```
