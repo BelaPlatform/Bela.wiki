@@ -40,10 +40,36 @@ This is to ensure forward compatibility for audio capelet support or future deve
 
 An easy fix for this to add in your `setup()` a check that the number of inputs and outputs match up and return otherwise and then use either `audioInChannels` or `audioOutChannels` in your `render()`.
 
-A simple one-liner that should be capable to bring your code up-to-date is
+These two lines, run on the terminal, should be capable to bring your code up-to-date:
 ```
 grep -RIl BeagleRT ./ | xargs sed -i '.bak' s/audioChannels/audioInChannels/g ;
+grep -RIl BeagleRT ./ | xargs sed -i '.bak' s/analogChannels/analogInChannels/g ;
 ```
 but this should be used with care, as it does not add the mentioned check in `setup`, so you may have troubles if later down the line you try to run your code using different channel counts for inputs and outputs.
 
-1. The 
+1. The functions to read and write digital and analog pins have been renamed dropping the `Frame` affix, so that
+```
+analogReadFrame
+analogWriteFrame
+analogWriteFrameOnce
+digitalReadFrame
+digitalWriteFrame
+digitalWriteFrameOnce
+```
+have become, respectively
+```
+analogRead
+analogWrite
+analogWriteOnce
+digitalRead
+digitalWrite
+digitalWriteOnce
+```
+
+These two lines, run on the terminal, should be capable to bring your code up-to-date:
+```
+grep -RIl BeagleRT ./ | xargs sed -i '.bak' s/analogReadFrame/analogRead/g ;
+grep -RIl BeagleRT ./ | xargs sed -i '.bak' s/analogWriteFrame/analogWrite/g ;
+grep -RIl BeagleRT ./ | xargs sed -i '.bak' s/digitalReadFrame/analogRead/g ;
+grep -RIl BeagleRT ./ | xargs sed -i '.bak' s/digitalWriteFrame/analogWrite/g ;
+```
