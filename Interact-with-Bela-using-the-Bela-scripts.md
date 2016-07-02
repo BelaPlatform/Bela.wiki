@@ -1,7 +1,8 @@
 While the [[browser-based IDE|Building Bela projects with the IDE]] is the recommended method to run your code on Bela, you can alternatively use the available shell scripts in order to interact with the board.
 These scripts allow to access all the functions provided by the IDE and also a few extra ones.
 
-**Why would I want to use the shell scripts and why should I keep reading this lengthy page?** (any of the below)
+**Why would I want to use the shell scripts and why should I keep reading this lengthy page?**  
+(If any of the below applies, then keep reading)
 * you want to use the Heavy compiler for PureData patches
 * you want to use your favourite text editor instead of the one built into the IDE
 * you want to improve your confidence with the terminal
@@ -9,7 +10,7 @@ These scripts allow to access all the functions provided by the IDE and also a f
 * you want to automatize the building process (e.g.: re-compile when a file changes).
 * you are a plain nerd
 
-If you are still here, **what do you need?**
+**What do I need?**
 
 * a terminal emulator
 
