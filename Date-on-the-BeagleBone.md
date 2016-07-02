@@ -7,7 +7,10 @@ The date on the board is set to the same date as your computer in the following 
 * the build scripts (`build_project.sh` or `build_pd_heavy.sh`) will set the date on the board invoking the `date` command on your machine, before copying the files to the board.
 * if you connect the board to a wired or wireless network which is connected to the internet, the clock on the board will probably be updated through the network.
 
-Note that when the board runs in stand-alone mode, that is when it is powered through a battery or power supply, and it is not connected to any network, or even if you are  connecting it to the computer but you are not running the build scripts or you do not use the IDE, then date will not be set.
+Note that there are still a few cases when the date is **not** set, e.g.:
+* when the board runs in stand-alone mode, that is when it is powered through a battery or power supply, and it is not connected to any network
+* if the board is connected to the computer but you do not run the build scripts (`build_project.sh` or `build_pd_heavy.sh`) and you do not use the IDE.
+
 The most immediate consequence of this is that you cannot rely on the date when operating in stand-alone mode.
 For instance, if you were to create some log files to log how a performer interacts with an instrument across multiple sessions, then if you were to rely on the date at the moment the program starts, you would probably end up overwriting your log files over and over again, because every time the program starts, the date would, as far as the board is concerned, always the same.
 As a workaround for this, you will want to make sure you check if a file exists before overwriting it. See the `d-box` example project for an example of how to do so.
