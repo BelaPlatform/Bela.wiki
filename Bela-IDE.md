@@ -105,7 +105,12 @@ Once the project is set to run on boot, every time the board is powered up the p
 You can pass options to `make` using the `Makefile parameters` textbox. These options are appended at the end of the `make` command line.
 
 **Format**
-Options passed to `make` have to be semicolon-separated in the text box. For instance, if you 
+Options passed to `make` have to be semicolon-separated in the text box and should not include quotes. For instance, if you want the following line to be executed:
+```
+make <default arguments> AT= COMPILER=gcc CFLAGS="-I./myincludes -I./myotherincludes"
+```
+you should then write the following into the `Makefile parameters` textbox:
+AT=;COMPILER=gcc;CFLAGS=-I./myincludes -I./myotherincludes;
 
 ##Loading examples
 
