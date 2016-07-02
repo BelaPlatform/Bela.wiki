@@ -139,7 +139,7 @@ Compile and run your project stored in `~/Desktop/myBelaProjects/testProject` in
 $ ./build_project.sh ~/Desktop/myBelaProjects/testProject -b --watch
 ```
 
-For more info see [Run modes](#run-modes), [Project naming](#project-naming), [Passing command line options](passing-command-line-options), [Passing options to `make`](#passing-options-to-make).
+For more info see [Run modes](#run-modes), [Project naming](#project-naming), [Passing command line options](#passing-command-line-options), [Passing options to `make`](#passing-options-to-make).
 
 For a full list of the available options, run: 
 ```
@@ -162,7 +162,7 @@ Build a Pd project against the latest revision of heavy (`-r dev')  and run it w
 ```
 $ ./build_pd_heavy.sh ../examples/terminal-only/vangelisiser/ -r dev -c "-p 64"
 ```
-For more info see [Run modes](#run-modes), [Project naming](#project-naming), [[Bela command line arguments]], [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
+For more info see [Run modes](#run-modes), [Project naming](#project-naming),  [Passing command line options](#passing-command-line-options), [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
 For a full list of the available options, run:
 ```
 $ ./build_pd_project.sh --help
@@ -172,7 +172,7 @@ $ ./build_pd_project.sh --help
 
 This script runs a Bela project that is already on the board. To know what projects are already on the board, run it without any argument.
 
-For more info see [Run modes](#run-modes), [Project naming](#project-naming), [[Bela command line arguments]].
+For more info see [Run modes](#run-modes), [Project naming](#project-naming),  [Passing command line options](#passing-command-line-options).
 For a full list of the available options, run:
 ```
 $ ./run_project.sh --help
@@ -189,7 +189,7 @@ This program does not take any command line option.
 
 This script enables or disables running a Bela project when the board starts up. Run it to make your project start automatically every time you power up the board.
 
-For more info see [Project naming](#project-naming), [[Bela command line arguments]].
+For more info see [Project naming](#project-naming), [Passing command line options](#passing-command-line-options),.
 For a full list of the available options, run:
 ```
 $ ./set_project.sh --help
