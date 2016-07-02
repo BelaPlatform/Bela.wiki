@@ -102,7 +102,7 @@ Once the project is set to run on boot, every time the board is powered up the p
 
 ###Passing options to `make`
 
-You can pass options to `make` using the `Makefile parameters` textbox. These options are appended at the end of the `make` command line.
+You can pass options to `make` using the `Make parameters` textbox. These options are appended at the end of the `make` command line.
 
 **Format**
 Options passed to `make` have to be semicolon-separated in the text box and should not include quotes. For instance, if you want the following line to be executed:
