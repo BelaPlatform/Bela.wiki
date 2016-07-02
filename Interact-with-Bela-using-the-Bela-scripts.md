@@ -243,7 +243,7 @@ When running in the background, you _do not_ see the values printed by your prog
 When you build a project using `build_project.sh` or `build_pd_heavy.pd` the folder content will be copied to the board in `~/Bela/projects/projectname`, where `projectname` is, by default, the name of the folder that is passed to the build script.
 For instance, if you run:
 ```
-$ ./build_project.sh ~/Desktop/myBelaProjects/testProject -b --watch
+$ ./build_project.sh ~/Desktop/myBelaProjects/testProject
 ```
 this will store the project's files and binary on Bela in `~/Bela/projects/testProject`. If a folder already exists at the destination, you will be prompted for confirmation.
 
