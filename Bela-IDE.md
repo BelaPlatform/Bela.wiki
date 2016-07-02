@@ -100,6 +100,13 @@ In the settings tab of the IDE go to **Run project on boot** and select your pro
 
 Once the project is set to run on boot, every time the board is powered up the project will start running automatically. Perfect for making self contained instruments without the need for a computer.
 
+###Passing options to `make`
+
+You can pass options to `make` using the `Makefile parameters` textbox. These options are appended at the end of the `make` command line.
+
+**Format**
+Options passed to `make` have to be semicolon-separated in the text box. For instance, if you 
+
 ##Loading examples
 
 In the examples tab you will find many examples that cover most aspects of what's possible with Bela. Examples are arranged into topics to make them easy to navigate and can be loaded by clicking on the project name. These examples are good foundations to start building your own projects and we recommend saving a copy with a different name and experimenting with parameters and growing projects from there. 
