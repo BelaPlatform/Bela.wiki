@@ -233,7 +233,7 @@ When running a script using the scripts, you can either run it in the foreground
 
 When running in the foreground you see the output of your program there in your terminal. This is very useful when debugging it, as you can see the values you print on screen. When running in the foreground, you can stop the currently running program with ctrl-C.
 
-When running in the background, you _do not_ see the values printed by your program. If you are using the in-browser scope, you will still be able to use the scope as normal. When a Bela program is running in the background you can use `./connect_to_project.sh' to see the program's output and `./stop_running.sh' to stop the current process. The two main advantages of running a project in the background are:
+When running in the background, you _do not_ see the values printed by your program. If you are using the in-browser scope, you will still be able to use the scope as normal. When a Bela program is running in the background you can use `./connect_to_project.sh` to see the program's output and `./stop_running.sh` to stop the current process. The two main advantages of running a project in the background are:
 1. You can detach the board from the computer and it will keep running (of course, the board needs to be powered from a battery or power supply to _actually_ keep running)
 1. You can update your running project automatically when one of the files in the source folder is modified (using the `--watch` option). 
 
