@@ -87,6 +87,7 @@ press `y` followed by enter if you want to continue.
 ### Arguments:
 
 The default behaviour can be overridden with command line options as described below (this requires you to use a terminal).
+```
     -i arg : allows to set the username and IP address of the remote end (default: root@192.168.7.2)
     -b arg : allows to set the path to the Bela folder on the remote end. Use quotes if you use the \"~\" symbol (default: ~/Bela)
     --clean : removes all the files in the remote ~/Bela folder, INCLUDING any files you may have in the ~/Bela/projects/ subdirectory.
@@ -94,7 +95,7 @@ The default behaviour can be overridden with command line options as described b
     -n : do not update the IDE.
     --no-frills : skips some optional commands (e.g.: the IDE is not stopped/restarted).
     -y : does not prompt the user before deleting the remote files.
-
+```
 ### Examples:
 If your Bela board is configured with the default settings, e.g.: it is on IP address 192.168.7.2, you would simply run
 ```
