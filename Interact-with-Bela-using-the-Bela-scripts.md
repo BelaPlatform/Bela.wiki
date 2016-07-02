@@ -301,7 +301,7 @@ The build scripts assume the following default values for your Bela board:
 username: root
 IP address: 192.168.7.2
 ```
-These and other values are set in the `scripts/.bela_common` file. Note the '.' at the beginning of the file name. This means that the file is hidden and will not be shown by default by many file browsers. You can easily access it from the terminal. You can, for instance, use the command:
+These and other values are set in the `scripts/.bela_common` file. Note the '.' at the beginning of the file name. This means that the file is hidden and will not be shown by default by many file browsers. If you want to peek into the file, you can easily access it from the terminal. You can, for instance, use the command:
 ```
 less .bela_common
 ```
