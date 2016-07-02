@@ -4,4 +4,4 @@ Setting projects to run automatically on boot is easily configured in the **Proj
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_settings_2.png)
 
-If you're using the terminal then the `set_startup.sh` script lets you enable or disable auto-running the Bela project when the BeagleBone Black boots up. See [[ Compiling BeagleRT projects on the board| Compiling Bela projects on the board]] for further details.
+If you're using the terminal then the `set_startup.sh` script lets you enable or disable auto-running the Bela project when the BeagleBone Black boots up. See [[Interact with Bela using the Bela scripts]] for further details.
