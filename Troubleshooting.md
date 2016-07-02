@@ -1,6 +1,6 @@
 At the moment, not much more than just a note of what we need to provide troubleshooting instructions for.
 
-## File changes not reflected in the program
+##File changes not reflected in the program
 
 Solution: Clean the project
 
@@ -9,20 +9,20 @@ Solution: Clean the project
 (in case old .o file is in the build/ folder)
 Solution: Clean the project
 
-## IDE does not show up
+##IDE does not show up
 * Check IP address is correct
 * Try 
 ```
 ./ide.sh start
 ```
 
-## When using `build_pd_heavy.sh` you get a warning from Python of the type
+##When using `build_pd_heavy.sh` you get a warning from Python of the type
 `InsecurePlatformWarning: A true SSLContext object is not available.`
 
 This would be caused by the lack of some optional python packages.
 It can be fixed with
 ```bash
-# pip install requests[security]
+#pip install requests[security]
 ```
 (see [here](http://stackoverflow.com/questions/29134512/insecureplatformwarning-a-true-sslcontext-object-is-not-available-this-prevent) for more info)
 

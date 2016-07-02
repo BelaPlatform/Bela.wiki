@@ -10,7 +10,7 @@ If you have an old Bela image (before v0.1) and want to use the NETGEAR A6100-10
 ###Network setup
 1. Edit the /etc/network/interfaces
 ````
-# WiFi Example
+#WiFi Example
  auto wlan0
  iface wlan0 inet dhcp
      wpa-ssid "yourNetworkName"
@@ -26,7 +26,7 @@ $ ifconfig wlan0
 ````
 This checks that your device is working and has an IP address.
 
-### Driver setup 
+###Driver setup 
 Note: These steps are not required if you have a Bela image v0.1 or above. We are maintaining it here for reference. 
 **Be careful with these steps - if not done correctly, you will not be able to ssh into the board.**
 

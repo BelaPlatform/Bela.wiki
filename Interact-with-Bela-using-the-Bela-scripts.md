@@ -28,7 +28,7 @@ A copy of the Bela source code. You can get the latest version downloading this 
 
 ***
 
-# The Bela scripts
+#The Bela scripts
 
 If you got to this point, downloaded the Bela source code, and (if on Windows) installed a terminal emulator, but still you don't know how to use one, read the [[minimal introduction to the terminal|A minimal introduction to the use of the terminal]] before continuing.
 
@@ -66,7 +66,7 @@ bash: ./.bela_common: No such file or directory
 then try running the scripts from within the scripts/ folder itself and please [[raise an issue|https://github.com/BelaPlatform/Bela/issues/new]].  
 Examples below assume you run the scripts from within the `scripts/` folder.
 
-## `update_board`
+##`update_board`
 
 This script updates the core and IDE Bela files on the board, discarding all changes made on the board to the following folders and files : 
 `~/Bela/core/, ~/Bela/include/, ~/Bela/Makefile, ~/Bela/libNE10.a, ~/Bela/libprussdrv.a, ~/Bela/examples/, ~/Bela/Doxyfile, ~/Bela/samples/, ~/Bela/Documentation/, ~/Bela/IDE/, /usr/lib/libpd.so`
@@ -84,7 +84,7 @@ Are you sure you want to continue? (y/N)
 ```
 press `y` followed by enter if you want to continue.
 
-### Arguments:
+###Arguments:
 
 The default behaviour can be overridden with command line options as described below (this requires you to use a terminal).
 ```
@@ -96,7 +96,7 @@ The default behaviour can be overridden with command line options as described b
     --no-frills : skips some optional commands (e.g.: the IDE is not stopped/restarted).
     -y : does not prompt the user before deleting the remote files.
 ```
-### Examples:
+###Examples:
 If your Bela board is configured with the default settings, e.g.: it is on IP address 192.168.7.2, you would simply run
 ```
 $ ./update-board
@@ -122,13 +122,13 @@ so that the script:
 * does not generate the documentation `-d`
 * does not update the IDE `-n`
 
-## `build_project.sh`
+##`build_project.sh`
 
 This script copies a directory of source files to the boar, compiles and runs it.
 The source directory should contain at least one .c, .cpp, .S or .pd file.
 The first time you run this after running `update_board` the build will take over a minute. Successive builds will be much faster.
 
-### Examples:
+###Examples:
 Compile and run the basics/print example:
 ```
 $ ./build_project.sh ../examples/01-Basics/print/
@@ -145,13 +145,13 @@ For a full list of the available options, run:
 ```
 $ ./build_project.sh --help
 ```
-## `build_pd_heavy.pd`
+##`build_pd_heavy.pd`
 
 This program compiles a PureData patch using the online Heavy Audio Tools compiler. Before using this script for the first time you need to go through the preparation steps detailed in [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
 
 Also, using this script requires a working internet connection.
 
-### Examples:
+###Examples:
 Build a Pd project from the examples folders:
 ```
 $ ./build_pd_heavy.sh ../examples/08-PureData/basicAnalogIn
@@ -168,7 +168,7 @@ For a full list of the available options, run:
 $ ./build_pd_project.sh --help
 ```
 
-## `run_project.sh`
+##`run_project.sh`
 
 This script runs a Bela project that is already on the board. To know what projects are already on the board, run it without any argument.
 
@@ -178,14 +178,14 @@ For a full list of the available options, run:
 $ ./run_project.sh --help
 ```
 
-## `connect_to_project.sh`
+##`connect_to_project.sh`
 
 This script brings to the foreground a Bela program that is already running in the background, so that it can be run interactively (e.g.: you can display the standard output).
 
 For more info see [Run modes](#run-modes).
 This program does not take any command line option.
 
-## `set_startup.sh`
+##`set_startup.sh`
 
 This script enables or disables running a Bela project when the board starts up. Run it to make your project start automatically every time you power up the board.
 
@@ -195,17 +195,17 @@ For a full list of the available options, run:
 $ ./set_project.sh --help
 ```
 
-## `stop_running.sh`
+##`stop_running.sh`
 
 This script stops the Bela program that is currently running on the board.
 
 This program does not take any command line option.
 
-## `ide.sh`
+##`ide.sh`
 
 This program controls the Bela IDE.
 
-### Examples
+###Examples
 To start or restart the IDE run:
 ```
 $ ./ide.sh start
@@ -221,13 +221,13 @@ For a full list of the available options, run:
 $ ./ide.sh --help
 ```
 
-## `halt_board.sh`
+##`halt_board.sh`
 
 This script gracefully halts the BeagleBone Black. Run it and wait for the on-board LEDs to stop blinking before disconnecting the board.
 
 This program does not take any command line option.
 
-## Run modes
+##Run modes
 
 When running a script using the scripts, you can either run it in the foreground or in the background.
 
@@ -238,7 +238,7 @@ When running in the background, you _do not_ see the values printed by your prog
 1. You can detach the board from the computer and it will keep running (of course, the board needs to be powered from a battery or power supply to _actually_ keep running)
 1. You can update your running project automatically when one of the files in the source folder is modified (using the `--watch` option). 
 
-## Project naming
+##Project naming
 
 When you build a project using `build_project.sh` or `build_pd_heavy.pd` the folder content will be copied to the board in `~/Bela/projects/projectname`, where `projectname` is, by default, the name of the folder that is passed to the build script.
 For instance, if you run:
@@ -261,7 +261,7 @@ You can pass options to `make` from the `build_project.sh` and `build_pd_heavy.s
 These options are passed to `make` before the run target.
 Use the `-m` flag for this, followed by the actual 
 
-### Examples:
+###Examples:
 ```
 $ ./build_pd_heavy.sh  ../examples/08-PureData/basicAnalogIn -m projectclean
 ```
@@ -279,7 +279,7 @@ $ ./build_project.sh  ../examples/03-Analog/analog-input/ -m 'COMPILER=gcc CPPFL
 
 To learn more about the options you can pass to `make`, read [[ the Bela makefile ]].
 
-## Passing command line options
+##Passing command line options
 
 You can pass command line options to the program that is executed when using the `build_project.sh`, `build_pd_heavy.sh`, `run_project.sh`, `set_startup.sh` scripts using the `-c` option . Any program will respond to the arguments listed [here](Bela command line arguments) but specific programs can respond to additional arguments.
 
@@ -296,7 +296,7 @@ To run the project `basic` which has already been built and already exists on th
 ./run_project.sh -c "-p 32 -C 2 -H -20"
 ```
 
-## Default values in scripts
+##Default values in scripts
 
 The build scripts assume the following default values for your Bela board:
 ```

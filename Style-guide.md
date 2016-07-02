@@ -1,4 +1,4 @@
-#  Style guide
+#Style guide
 
 You are welcome to contribute to this repository. If you decide to, please follow our style guide (which we have not followed thoroughly ourselves so far, but we are trying to improve).
 

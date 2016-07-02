@@ -1,8 +1,8 @@
-#  Timing and I/O in Bela 
+#Timing and I/O in Bela 
 
 All I/O in Bela -- audio, analog and digital -- is synchronised to the same master clock. This means that audio and sensor data is always strongly aligned with no latency or jitter. It also means that programming conventions for handling I/O are somewhat different from other platforms.
 
-## Functions in a Bela project
+##Functions in a Bela project
 
 Every Bela project must declare three functions: `setup()`, `render()` and `cleanup()`.
 
@@ -12,7 +12,7 @@ Every Bela project must declare three functions: `setup()`, `render()` and `clea
 
 `cleanup(BeagleRTContext *context, void *userData)` runs once at the *end* of the program, after audio and sensor processing has finished. Use it to clean up resources allocated in `setup()`.
 
-## Working with I/O
+##Working with I/O
 
 All audio processing, as well as all analog and digital I/O, should be handled from `render()`. Every call to `render()` represents a small slice of time:
 
@@ -28,13 +28,13 @@ On Bela, analog and digital I/Os are sampled at a constant rate, _regardless of 
 
 This is a contrast to Arduino and similar environments. For example, calling `analogRead()` on Arduino would cause the analog pin to be read at the moment the function runs. The rest of the code will stop until the analog to digital conversion has finished and `analogRead()` returns. On Bela, the analog input data is _already present in the buffer_. Calling `analogReadFrame()` will retrieve the sample from the buffer. Your code does not need to wait for the conversion to happen.
 
-### Understanding the "frame" argument
+###Understanding the "frame" argument
 
 All the I/O functions in Bela (`digitalReadFrame()`, `analogWriteFrame()`, etc.) take an argument for which frame to read or write the I/O pin. The frame indicates exactly what time the read/write should take place. The number of frames in any given call to `render()` depends on the Bela buffer size (which can be changed with the `- p` command line argument). By default, the buffer size is 8 analog frames or 16 audio frames. Valid frame numbers will range from 0 to `(context->analogFrames - 1)` for analog, `(context->digitalFrames - 1)` for digital and `(context->audioFrames - 1)` for audio.
 
 Remember when calling `analogWriteFrame()` or `digitalWriteFrame()` that the value will not be updated immediately upon returning from the function. Instead, the output will be buffered and will change when the designated frame arrives.
 
-### I/O Functions
+###I/O Functions
 
 Bela provides a number of I/O functions. Your files should contain `#include <Utilities.h>` in order to use these functions. See the code docs for detailed usage: https://code.soundsoftware.ac.uk/projects/beaglert/embedded/Utilities_8h.html
 
@@ -47,11 +47,11 @@ Bela provides a number of I/O functions. Your files should contain `#include <Ut
 * `analogWriteFrame` -- write an analog pin, and (depending on system setting) hold the value going forward
 * `analogWriteFrameOnce` -- write an analog pin for one frame only
 
-### Example: `int digitalReadFrame(BeagleRTContext *context, int frame, int channel)`
+###Example: `int digitalReadFrame(BeagleRTContext *context, int frame, int channel)`
 
 This function works like `digitalRead()` on Arduino, but it takes two extra arguments. The first argument is the `context` data structure which is passed in to `render()`. This is needed because `context` holds all the references to the I/O buffers. The second argument is the frame (i.e. the time) at which to read the pin. The third argument, `channel`, is the pin to read, similar to the Arduino function. The value of the pin (`HIGH` or `LOW`) is returned.
 
-### Input/output pins
+###Input/output pins
 
 Analog input and output pins are provided on dedicated headers, labelled "IN" and "OUT" respectively.
 The 8 analog inputs are ordered sequentially from 0 to 7 starting from the one closer to P9 and moving towards P8.

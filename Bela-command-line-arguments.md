@@ -1,4 +1,4 @@
-#  Command-line arguments 
+#Command-line arguments 
 
 Every Bela program supports a standard set of command-line arguments, listed below. Either the long form or the short (single-character) form can be used 
 

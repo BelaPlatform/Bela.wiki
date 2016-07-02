@@ -1,4 +1,4 @@
-### [[FAQs and extra info]]
+###[[FAQs and extra info]]
 
 * [[ Flashing or backing up your SD card ]]
 
