@@ -158,7 +158,7 @@ $ ./build_pd_heavy.sh ../examples/08-PureData/basicAnalogIn
 ```
 this will generate a long log and may take up to a minute to run (especially the first time you create a new project.
 
-Build a Pd project against the latest revision of heavy (`-r dev')  and run it with a block size of 64 (`-c "-p 64"`):
+Build a Pd project against the latest revision of heavy (`-r dev`)  and run it with a block size of 64 (`-c "-p 64"`):
 ```
 $ ./build_pd_heavy.sh ../examples/terminal-only/vangelisiser/ -r dev -c "-p 64"
 ```
