@@ -26,7 +26,7 @@ There are two main ways of building projects with Bela:
 
 Plus a handful of more experimental ways for the adventurous:
 
-* [[ Interact with Bela using the Bela scripts ]]
+* [[ Interact with Bela using the Bela scripts ]] (for power users)
 
 * [[ Compiling Bela projects in Eclipse]]
 
