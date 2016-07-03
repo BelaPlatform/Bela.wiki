@@ -6,13 +6,13 @@ void 	render (BeagleRTContext *context, void *userData)
 void 	cleanup (BeagleRTContext *context, void *userData)
 ```
 
-If that is the case, then thank you.
+If this is the case, then, first of all, thank you.
 
-If you are willing to port your code to the latest stable API, you will need a few minor changes:
+If you are willing to port your code to the latest stable API, you will need a few minor changes. Note that apart from the changes detailed below, you will also have to updated the core code from the [repo](https://github.com/BelaPlatform/bela).
 
-1. `BeagleRTContext` has been renamed to `BelaContext`. Quick command-line fix:
+1. `BeagleRTContext` has been renamed to `BelaContext`. These can probably be fixed with the following one-liner fix. Run this from a terminal in a folder containing your projects:
 ```
-grep -RIl BeagleRT ./ | xargs sed -i '.bak' s/BeagleRTContext/BelaContext/g ;
+grep -RIl BeagleRT /path/to/your/project/s | xargs sed -i '.bak' s/BeagleRTContext/BelaContext/g ;
 ```
 
 1. Most of the members of `BelaContext` have now the `const` attribute. This may require you to redefine some of your own functions/methods to use the `const` attribute accordingly in case the compile complains.
