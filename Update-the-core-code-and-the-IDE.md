@@ -1,0 +1,1 @@
+You can update the core code and the IDE with the latest fixes and improvements using the [[IDE|Bela IDE#updating]] or the [[Bela scripts|Interact with Bela using the Bela scripts#update_board]].
