@@ -629,7 +629,7 @@ For this example we use a Force Sensing Resistor (FSR) to control a physical mod
 - connect the other leg of the FSR to analog input 0
 - also connect this leg to a 10KOhm resistor that goes to ground
 
-This is another example of a voltage divider circuit - as you press the FSR it's resistance decreases and the change in voltage at the analog input can be measured. In the PureData patch we then calculate the differential of this input signal and use that to drive the sound model. This gives this sound model a much more realistic response when the FSR is squeezed. Try removing the differential and hear how it sounds. Open up the patch in the IDE to find out more about the sound model.
+This is another example of a voltage divider circuit - as you press the FSR its resistance decreases -- we measure the change in voltage at the analog input. In the PureData patch we then calculate the differential of this input signal (how much it changes) and use this to drive the sound model. This gives the sound model a much more realistic response when the FSR is squeezed. Try removing the differential and listen to how it sounds. Open up the patch in the IDE to find out more details about the sound model.
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/06-Sensors_FSR_bb.png)
 
