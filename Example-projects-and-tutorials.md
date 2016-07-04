@@ -31,6 +31,9 @@ Below is a list of the sample sketches, and what they do.
 - [delay](#delay)
 - [tremolo](#tremolo)
 
+####PureData:
+- [rubberDuckie](#rubberDuckie)
+
 -------------------------
 -------------------------
 
@@ -611,6 +614,16 @@ Hardware
 -----------------------
 - connect a 10K pot to 3.3V and GND on its 1st and 3rd pins.
 - connect the 2nd middle pin of the pot to analogIn 0.
+
+-------------------------
+-------------------------
+
+#rubberDuckie
+
+Using an FSR to control a rubber duck sound model with PureData.
+-------------------------
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/06-Sensors_FSR.png)
 
 -------------------------
 -------------------------
