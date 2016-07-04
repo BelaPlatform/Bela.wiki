@@ -623,7 +623,7 @@ Hardware
 Using an FSR to control a rubber duck sound model with PureData.
 -------------------------
 
-![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/06-Sensors_FSR.png)
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/06-Sensors_FSR_bb.png)
 
 -------------------------
 -------------------------
