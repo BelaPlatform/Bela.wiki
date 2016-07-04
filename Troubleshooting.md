@@ -1,5 +1,10 @@
 At the moment, not much more than just a note of what we need to provide troubleshooting instructions for.
 
+##Speaker does not work
+
+* Check that your BeagleBone Black is powered with an external 5V power supply through the barrel cable.
+* Check that the [[speaker-mute|Bela command line arguments]] command-line flag is set to 0 (e.g.: `-M 0`).
+
 ##File changes not reflected in the program
 
 Solution: Clean the project
