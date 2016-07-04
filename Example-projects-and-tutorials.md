@@ -34,6 +34,9 @@ Below is a list of the sample sketches, and what they do.
 ####PureData:
 - [rubberDuckie](#rubberduckie)
 
+####Instruments:
+- [airHarp](#airharp)
+
 -------------------------
 -------------------------
 
@@ -633,6 +636,20 @@ For this example we use a Force Sensing Resistor (FSR) to control a physical mod
 This is another example of a voltage divider circuit - as you press the FSR its resistance decreases -- we measure the change in voltage at the analog input. In the PureData patch we then calculate the differential of this input signal (how much it changes) and use this to drive the sound model. This gives the sound model a much more realistic response when the FSR is squeezed. Try removing the differential and listen to how it sounds. Open up the patch in the IDE to find out more details about the sound model.
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/06-Sensors_FSR_bb.png)
+
+-------------------------
+-------------------------
+
+#airharp
+
+This project is a instrument that uses an accelerometer to sense movement. The movement of the accelerometer is used to excite a physical model of 9 strings.
+
+- Connect the X, Y and Z of the accelerometer to analog inputs 0, 1 and 2 respectively.
+- Connect the GND of the accelerometer to ground and VCC to 5V
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/06-Sensors_accelerometer_bb.png)
+
+As you tilt the accelerometer along one axis it will move a virtual mass across the strings, plucking each string as it passes. As well as tilting it you can try violently shaking it back and forth which will create a strumming effect like on a guitar. This shows the great variety of gestures that you can get from a simple accelerometer and also shows some techniques for using this sensor to control sound synthesis. Note that the panning of the strings changes as you move the sensor, high strings are in one ear and low strings in the other. Try attaching the accelerometer to a ruler or piece of wood and note how the interaction with the instrument changes depending on the position of the sensor.
 
 -------------------------
 -------------------------
