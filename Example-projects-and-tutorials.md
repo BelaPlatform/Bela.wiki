@@ -32,7 +32,7 @@ Below is a list of the sample sketches, and what they do.
 - [tremolo](#tremolo)
 
 ####PureData:
-- [rubberDuckie](#rubberDuckie)
+- [rubberDuckie](#rubberduckie)
 
 -------------------------
 -------------------------
