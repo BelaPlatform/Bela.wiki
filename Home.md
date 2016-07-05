@@ -1,4 +1,4 @@
-**NOTE:** we are actively updating this wiki through to the end of June.
+**NOTE:** we are currently actively updating this wiki.
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/LOGOS/belaLogo_june2016_black.png)
 
