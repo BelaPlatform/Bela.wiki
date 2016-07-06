@@ -5,7 +5,7 @@ The Bela IDE (Integrated Development Environment) is browser-based. This means t
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_open.png)
 
-The IDE has many features: a [text editor](#editing-code) for writing code; a [console window and terminal prompt](#console-window-and-terminal-prompt); a [main toolbar](#main-toolbar) for running and monitoring projects; a side toolbar with access to [file management](#opening-projects), [project settings](#project-settings), [examples](#loading-examples), [in-built documentation](#in-built-documentation); plus a fully functional [oscilloscope](#oscilloscope).
+The IDE has many features: a [text editor](#editing-code) for writing code; a [console window and terminal prompt](#console-window-and-terminal-prompt); a [main toolbar](#main-toolbar) for running and monitoring projects; a side toolbar with access to [file management](#managing-projects), [project settings](#project-settings), [examples](#loading-examples), [in-built documentation](#in-built-documentation); plus a fully functional [oscilloscope](#oscilloscope).
 
 ##Editing code
 
@@ -50,11 +50,11 @@ The green tick or red cross in the righthand side of the toolbar lets you know w
 <a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_syntaxG.png" height="48">
 <a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_syntaxR.png" align="left" height="48">
 
-##Opening projects
+##Managing projects
 
 On the righthand side of the IDE there is a collapsable toolbar that can be expanded by clicking on the arrow in the top righthand corner.
 
-The file explorer tab (the folder icon) is the main way of loading and saving projects. The **Open existing project** dropdown allows you to load projects that you have previously saved. The **Manage projects** section allows you to create new projects from scratch, delete or clean current projects. The **Manage project files** allows you to upload additional files to a project, both files used in the core code and other media files like .wav for example.
+The file explorer tab (the folder icon) is the main way of loading and saving projects. The **Open existing project** dropdown allows you to load projects that you have previously saved. The **Manage projects** section allows you to create **new** projects from scratch or **delete** or **clean** the current project. The **Manage project files** allows you to upload additional files to a project, both files used in the core code and other media files like .wav for example.
 
 <a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_explorer.png" width="500px">
 
