@@ -14,11 +14,12 @@ Two are the most frequent causes for this:
 
 * **Header files**
 Changing the content of a header file (`.h`, `.hpp`, `.hh`) does not trigger a new build of the `.c`, `.cc` or `.cpp` file(s) that includes the header.  
-Solution: if you edited a header file, you will have to "touch" (as in: do and undo a change) all the files that include that header file in order for the change to be propagated. This is a known issue and we are working towards fixing it. See here for more details https://github.com/BelaPlatform/Bela/issues/10
+Solution: if you edited a header file, you will have to "touch" (as in: do and undo a change) all the files that include that header file in order for the change to be propagated.  
+This is a known issue and we are working towards fixing it. See here for more details https://github.com/BelaPlatform/Bela/issues/10
 
 * **All files**
 If you are editing a file that is not a header file and you are experiencing the above mentioned issues, then this is probably because something strange happened at some point with the date on your board.  
-Solution: clean your project. This can be done from the [[IDE|Bela IDE#managing-projects]] or the [[Bela scripts||Interact with Bela using the Bela scripts#passing-options-to-make]].
+Solution: clean your project. This can be done from the [[IDE|Bela IDE#managing-projects]] or the [[ Bela scripts | Interact with Bela using the Bela scripts#passing-options-to-make]].  
 See [[ here | Date on the BeagleBone]] for more details on how the date works on Bela.
 
 ##No rule to make target
