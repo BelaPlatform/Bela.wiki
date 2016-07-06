@@ -7,7 +7,19 @@ At the moment, not much more than just a note of what we need to provide trouble
 
 ##File changes not reflected in the program
 
-Solution: Clean the project
+Sometimes file changes may not be reflected in the program when you build and run it.
+This is probably due to the Makefile not recompiling that particular file.
+For this reason, when your changes to a file are not applied to the program, you probably also have suspiciously fast building times, as the file is not re-compiled, it is only (if at all) re-linked.
+Two are the most frequent causes for this:
+
+* **Header files**
+Changing the content of a header file (`.h`, `.hpp`, `.hh`) does not trigger a new build of the `.c`, `.cc` or `.cpp` file(s) that includes the header.  
+Solution: if you edited a header file, you will have to "touch" (as in: do and undo a change) all the files that include that header file in order for the change to be propagated. This is a known issue and we are working towards fixing it. See here for more details https://github.com/BelaPlatform/Bela/issues/10
+
+* **All files**
+If you are editing a file that is not a header file and you are experiencing the above mentioned issues, then this is probably because something strange happened at some point with the date on your board.  
+Solution: clean your project. This can be done from the [[IDE|Bela IDE#managing-projects]] or the [[Bela scripts||Interact with Bela using the Bela scripts#passing-options-to-make]].
+See [[ here | Date on the BeagleBone]] for more details on how the date works on Bela.
 
 ##No rule to make target
 
