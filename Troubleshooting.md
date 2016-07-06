@@ -19,20 +19,22 @@ This is a known issue and we are working towards fixing it. See here for more de
 
 * **All files**
 If you are editing a file that is not a header file and you are experiencing the above mentioned issues, then this is probably because something strange happened at some point with the date on your board.  
-Solution: clean your project. This can be done from the [[IDE|Bela IDE#managing-projects]] or the [[ Bela scripts | Interact with Bela using the Bela scripts#passing-options-to-make]].  
+**Solution**: clean your project. This can be done from the [[IDE|Bela IDE#managing-projects]] or the [[ Bela scripts | Interact with Bela using the Bela scripts#passing-options-to-make]].  
 See [[ here | Date on the BeagleBone]] for more details on how the date works on Bela.
 
 ##No rule to make target
 
-(in case old .o file is in the build/ folder)
-Solution: Clean the project
+While compiling your project you get the error "No rule to make target". This may happen when you remove a source file from your project and the old object file is still in the `build/` folder.
+**Solution**: clean your project. This can be done from the [[IDE|Bela IDE#managing-projects]] or the [[ Bela scripts | Interact with Bela using the Bela scripts#passing-options-to-make]].  
 
 ##IDE does not show up
-* Check IP address is correct
-* Try 
-```
-./ide.sh start
-```
+If you open a browser tab to the IP address of your board and the IDE does not show up, then try the following:
+* check IP address is correct. This defaults to 192.168.7.2 but may be different for your configuration.
+* If the above does not work, then maybe the IDE is disabled or has crashed. Try first to reboot the board: remove the power for a few seconds and then re-apply it. Wait about 30 seconds and then try again to reach the IDE.
+* If the above does not work, then the IDE may have been disabled at boot. You will need to reach for the [[ Bela scripts | Interact with Bela using the Bela scripts#passing-options-to-make]] and use a terminal to browse to the `scripts/` folder and run the following command:  
+`$./ide.sh start`
+Within 10 seconds, the IDE should be up and running at the board's IP address.
+* If the above does not work, then you may want to try to reset the board, updating it with the latest code. See [[here|Update the core code and the IDE]] for details on how to do it.
 
 ##When using `build_pd_heavy.sh` you get a warning from Python of the type
 `InsecurePlatformWarning: A true SSLContext object is not available.`
