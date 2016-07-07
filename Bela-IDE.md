@@ -65,6 +65,8 @@ The **Current project files** is an important section as it displays the files c
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_header.png)
 
+It is important to note that the projects saved through the IDE are stored by default on the SD card plugged into your BeagleBone. Like all forms of electronic storage, SD cards are not 100% reliable and have been known to occasionally lose or corrupt the data stored on them. For this reason it is highly recommended that you regularly back up your Bela projects by downloading them to your host computer, using either the 'download project' button located on the main toolbar next to the 'new tab' button, or alternatively with the 'download all projects' button located at the bottom of the settings tab in the sidebar of the IDE.
+
 ##Console window and terminal prompt
 
 The console window is where you will receive messages about build status, compile errors or syntax checking. You can also print to the console to help with debugging using the `rt_printf()` function or the [print] object when using PureData.
