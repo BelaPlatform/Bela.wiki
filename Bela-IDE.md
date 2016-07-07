@@ -12,7 +12,7 @@ The IDE has the following features: a [text editor](#editing-code) for writing c
 
 ##Editing code
 
-The text editor on the left hand side of the window allows you to edit your code. It is capable of autocomplete and syntax checking which you can toggle on or off in the settings window of the righthand tab.
+The text editor on the left hand side of the window allows you to edit your code. It is capable of autocomplete and syntax checking which you can toggle on or off in the settings window of the righthand tab. The editor is powered by [Ace.js](https://ace.c9.io) which provides a number of convenient keyboard shortcuts (see [here](https://github.com/ajaxorg/ace/wiki/Default-Keyboard-Shortcuts)).
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_syntaxcheck.png)
 
