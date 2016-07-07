@@ -81,7 +81,7 @@ In the project settings tab it is possible to set most of the important settings
 
 <a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_settings_1.png" width="500px">
 
-This is also where it is possible to configure the behaviour of the IDE. You can toggle syntax checking and autocomplete on or off as well as set projects to run on boot, an extremely useful feature. When projects are set to run on boot it means that once you have finished editing on the computer it is possible to unplug the board, power it with a battery and when Bela boots up it will automatically start running your project.
+This is also where it is possible to configure the behaviour of the IDE. You can toggle syntax checking and autocomplete on or off as you prefer. Enabling verbose build errors causes the full output of the compiler to be printed to the console, which can be useful when diagnosing difficult compilation issues or linker errors. Enabling xenomai stats prints the contents of /proc/xenomai/stat to the console when Bela is running. This can be useful for advanced users to monitor the CPU usage of auxiliary tasks and to track down xenomai mode switches. Disabling delete old console records prevents the IDE from removing lines printed to the console once there are over 200 present.
 
 <a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_settings_2.png" width="500px">
 
