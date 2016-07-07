@@ -73,6 +73,8 @@ The console window is where you will receive messages about build status, compil
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_console.png)
 
+At the bottom of the console is the terminal prompt. Standard bash commands can be entered here and will be executed on the BeagleBone. Note that the commands will be executed with full root privileges, and any changes to the filesystem cannot be undone, so use it with caution! Due to the issue described [here](https://github.com/BelaPlatform/Bela/issues/16) interactive commands and those requiring a full terminal (e.g vim) are not currently supported.
+
 ##Project settings
 
 In the project settings tab it is possible to set most of the important settings that effect your project, for example the audio buffer size, the number of analog inputs and their sampling rate.
