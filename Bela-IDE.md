@@ -6,7 +6,9 @@ The Bela IDE (Integrated Development Environment) is browser-based. This means t
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_open.png)
 
-The IDE has many features: a [text editor](#editing-code) for writing code; a [console window and terminal prompt](#console-window-and-terminal-prompt); a [main toolbar](#main-toolbar) for running and monitoring projects; a side toolbar with access to [file management](#managing-projects), [project settings](#project-settings), [examples](#loading-examples), [in-built documentation](#in-built-documentation); plus a fully functional [oscilloscope](#oscilloscope).
+The IDE has been designed to provide everything that is necessary for editing, compiling and running code on Bela in the most intuitive and convenient way possible. The front-end editor of the IDE is built using [Ace.js](https://ace.c9.io), and the back-end is powered by a [node.js](https://nodejs.org) application running on the BeagleBone.
+
+The IDE has the following features: a [text editor](#editing-code) for writing code; a [console window and terminal prompt](#console-window-and-terminal-prompt); a [main toolbar](#main-toolbar) for running and monitoring projects; a side toolbar with access to [file management](#managing-projects), [project settings](#project-settings), [examples](#loading-examples), [in-built documentation](#in-built-documentation); plus a fully functional [oscilloscope](#oscilloscope).
 
 ##Editing code
 
