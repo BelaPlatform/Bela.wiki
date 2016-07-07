@@ -1,3 +1,5 @@
+**NOTE:** this page is in the process of being updated.
+
 #Coding in Bela
 
 ##An introduction to audio and sensor processing on Bela
