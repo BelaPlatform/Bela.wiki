@@ -1,7 +1,8 @@
 #Bela IDE
 
-The Bela IDE (Integrated Development Environment) is browser-based. This means that you don't need to install any additional software to get it working - just open up your a browser and go to [http://192.168.7.2](http://192.176.7.2). There is no need for an internet connection.  
-(**Please note:** This IDE should work fine on the most up-to-date versions of Chrome, Firefox and Safari, so if you encounter any issue please update your browser and [your board](#updating) before looking up if it is a [known issue](https://github.com/BelaPlatform/bela/issues) that we are currently working on or fill-in a [new issue](https://github.com/BelaPlatform/bela/issues/new) in order to help us improve it.
+The Bela IDE (Integrated Development Environment) is browser-based. This means that you don't need to install any additional software to get it working - just open your browser and go to [http://192.168.7.2](http://192.168.7.2). There is no need for an internet connection.
+
+**Please note:** The IDE should work fine on the most up-to-date versions of Chrome, Firefox and Safari, so if you encounter any issue please update your browser and [your board](#updating) before looking up if it is a [known issue](https://github.com/BelaPlatform/bela/issues) that we are currently working on or fill-in a [new issue](https://github.com/BelaPlatform/bela/issues/new) in order to help us improve it.
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_open.png)
 
@@ -135,7 +136,7 @@ The IDE also features an in-built oscilloscope, a great tool for visualising sig
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_scope.png)
 
-The oscilloscope has all the features you would expect from a regular scope including full triggering functionality and the ability to change the horizontal and vertical offset as well as amplitude of each of the channels. There is no upper limit to the amount of channels that you can scope simultaneously, see the examples for details of how to increase the number of channels and pass signals to the scope. You can access the settings of the scope, including triggering etc., by clicking on the **controls** button. It is also possible to save the image by clicking on the **Save image** button, and download the data via the **Export data** button.
+The oscilloscope has all the features you would expect from a regular scope including full triggering functionality and the ability to change the horizontal and vertical offset as well as amplitude of each of the channels. There is no upper limit to the amount of channels that you can scope simultaneously, see the examples for details of how to increase the number of channels and pass signals to the scope. You can access the settings of the scope, including triggering etc., by clicking on the **controls** button. It is also possible to save the current scope display as an image by clicking on the **Save image** button, and download the data displayed on the scope via the **Export data** button. The data will be formatted as a CSV (comma-separated-values) file, with the first column representing the x-axis time in seconds, and the following columns representing the y-axis scope channels. This makes it convenient to import into third-party plotting software.
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_scopesettings.png)
 
