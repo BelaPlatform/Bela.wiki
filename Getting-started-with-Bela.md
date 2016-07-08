@@ -149,13 +149,13 @@ $ ifconfig
 ```
 The command will return a list of the network interfaces available on your computer, one of them will be the BeagleBone Black. Once you identify the name of the interface, you have to self-assign an IP address on that interface. To do so, run:
 ```bash
-$ ifconfig interfaceName up 192.168.7.1
+$ sudo ifconfig interfaceName up 192.168.7.1
 ```
 where you will have to replace interfaceName with the interface representing the BeagleBone Black.
 
 Alternatively, if you have `dhclient` installed AND you are using the USB connection, you can try to ask the interface to self-configure itself with
 ```bash
-$ dhclient interfaceName
+$ sudo dhclient interfaceName
 ```
 note that this will not work if the board is connected via ethernet or wi-fi.
 
