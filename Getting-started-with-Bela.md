@@ -153,10 +153,11 @@ $ ifconfig interfaceName up 192.168.7.1
 ```
 where you will have to replace interfaceName with the interface representing the BeagleBone Black.
 
-Alternatively, if you have `dhclient` installed AND you are using the USB connection, you can try to ask the interface to self-configure itself with"
+Alternatively, if you have `dhclient` installed AND you are using the USB connection, you can try to ask the interface to self-configure itself with
 ```bash
 $ dhclient interfaceName
 ```
+note that this will not work if the board is connected via ethernet or wi-fi.
 
 #####Troubleshooting - Windows
 
