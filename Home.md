@@ -40,7 +40,7 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 ###FAQs and extra info
 
-* [[ Update the core code and the IDE ]]
+* [[ Updating Bela]]
 
 * [[ Manage your SD card ]]
 
