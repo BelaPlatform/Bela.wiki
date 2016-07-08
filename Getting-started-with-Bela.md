@@ -151,6 +151,10 @@ The command will return a list of the network interfaces available on your compu
 ```bash
 $ ifconfig interfaceName up 192.168.7.1
 ```
+alternatively, if you have `dhclient` installed, you can try to ask the interface to self-configure itself with"
+```bash
+$ dhclient interfaceName
+```
 where you will have to replace interfaceName with the name of the machine connected to the BeagleBone Black.
 
 #####Troubleshooting - Windows
