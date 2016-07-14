@@ -17,7 +17,6 @@ sudo apt-get install gcc-arm-linux-gnueabihf g++-arm-linux-gnueabihf
 ````
 * Eclipse IDE (http://www.eclipse.org), including the C/C++ development tools
 * xenomai libraries and include files are already on the BBB's SD card. You can copy them over to your machine as follows:
-````
 cd ~
 ssh root`192.168.7.2 "cd /usr/; tar -zcvf ~/xenomai.tar.gz xenomai" 
 rsync -avz --remove-source-files root`192.168.7.2:xenomai.tar.gz .
