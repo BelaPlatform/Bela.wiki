@@ -28,15 +28,19 @@ sudo scp -r root`192.168.7.2:/usr/include/ne10 /usr/arm-linux-gnueabihf/include/
 ```
 
 * Make sure that the following line is in your Eclipse project's includes
-````/usr/arm-linux-gnueabihf/include/xenomai/include````
+```
+/usr/arm-linux-gnueabihf/include/xenomai/include
+```
 and the following line is in your Eclipse project's libraries search path
-````/usr/arm-linux-gnueabihf/include/xenomai/lib````
+```
+/usr/arm-linux-gnueabihf/include/xenomai/lib
+```
 
 ###On a 64bit MacOS X
 
 * You can get the arm cross-compiler toolchain from here http://www.welzels.de/blog/projekte/arm-cross-toolchain/, which will place the binaries into your /usr/local/linaro/arm-linux-gnueabihf/bin/ folder
 * xenomai libraries and include files are already on the BBB's SD card. You can copy them over to your machine as follows:
-````
+```
 cd ~ &&\
 ssh root`192.168.7.2 "cd /usr/; tar -zcvf ~/xenomai.tar.gz xenomai/include xenomai/lib include/ne10" &&\
 rsync -avz --remove-source-files root`192.168.7.2:xenomai.tar.gz . &&\
@@ -45,13 +49,17 @@ sudo tar -xvf ~/xenomai.tar.gz &&\
 sudo mv include/ne10 ./ &&\
 sudo rm -rf ./include &&\
 rm ~/xenomai.tar.gz
-````
+```
 
 * Make sure that the following lines are in your Eclipse project's includes
-````/usr/local/linaro/arm-linux-gnueabihf/include/xenomai/include
-/usr/local/linaro/arm-linux-gnueabihf/include/ne10/````
+```
+/usr/local/linaro/arm-linux-gnueabihf/include/xenomai/include
+/usr/local/linaro/arm-linux-gnueabihf/include/ne10/
+```
 and the following line is in your Eclipse project's libraries search path
-````/usr/local/linaro/arm-linux-gnueabihf/include/xenomai/lib/````
+```
+/usr/local/linaro/arm-linux-gnueabihf/include/xenomai/lib/
+```
 
 ###Other operating systems
 
