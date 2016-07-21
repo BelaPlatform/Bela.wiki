@@ -65,7 +65,7 @@ To run Pd patches on Bela using libpd, you simply have to compile the basic_libp
 A pre-compiled copy of the project is attached to this wiki page.
 The project will load the patch called _main.pd from the folder where you launch it from.
 You need to have the libpd.so file installed in /usr/lib on your BBB in order to be able to run projects with libpd.
-~~You can either "compile it from source":https://github.com/giuliomoro/libpd or use the pre-compiled file attached to this wiki.~~ This is provided with the Bela image and also updated through the _update_board_ script.
+This is provided with the Bela image and is updated through the _update_board_ script.
 
 The original libpd implementation reads files and sockets at every audio callback from within the audio thread, which is bad practice in general, and particularly in the case of Bela, as this causes mode switches in the audio thread.
 The file and socket input has therefore been moved to a separate thread so that it does not interfere with the audio thread.
