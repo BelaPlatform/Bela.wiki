@@ -120,10 +120,10 @@ pip install request`
 
 *5. Compile your first project!*
 
-* `./build_pd_heavy.sh -i ../projects/heavy/pd/hello-world/`
+* `./build_pd_heavy.sh ../projects/heavy/pd/hello-world/`
 This script compiles your project, uploads it to the Beaglebone and starts it.
 If you run this script with the --watch --screen flags, it will check automatically for edits in your Pd files and refresh your build automatically: no need to touch the terminal again, as long as you keep working in the same folder. For example:
-`./build_pd_heavy.sh -i ../projects/heavy/pd/hello-world/ --screen --watch`
+`./build_pd_heavy.sh ../projects/heavy/pd/hello-world/ --screen --watch`
 
 *6. Create a new pd project*
 
