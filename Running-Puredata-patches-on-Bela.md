@@ -65,7 +65,7 @@ At this point, it is not possible to edit the file in the browser.
 ![pd-project-tab](https://github.com/BelaPlatform/bela/wiki/Images/PD/pd-project-tab.png)
 ![pd-new](https://github.com/BelaPlatform/bela/wiki/Images/PD/pd-new.png)
 
-* You can now simply drag-and-drop your PD patch into the browser IDE. Note that the top-level patch needs to be named `_main.pd`. This will replace the default patch displayed in the browser window. To edit existing examples or write your own patches, you will need to install PureData on your computer. Get the latest version of Pd from here: [http://puredata.info/downloads/pure-data](http://puredata.info/downloads/pure-data)
+* You can now simply drag-and-drop the from your PD patch into the browser IDE, replacing the default `_main.pd` file in the folder. Note that the top-level patch needs to be named `_main.pd`. To edit existing examples or write your own patches, you will need to install PureData on your computer. Get the latest version of Pd from here: [http://puredata.info/downloads/pure-data](http://puredata.info/downloads/pure-data)
 
 ###Compiling libpd projects using the build scripts
 
