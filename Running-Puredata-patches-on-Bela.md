@@ -115,16 +115,14 @@ pip install request`
 
 *4. Make sure the Beaglebone is plugged in to laptop and open a terminal window:*
 
-* Navigate to the _scripts_ folder `cd /path/to/folder/scripts`
+* Navigate to the _scripts_ folder `cd /path/to/Bela/scripts`
 
-* If running for the first time `sh setup_board.sh`
+* If running for the first time, make sure you update your board to the latest revision of Bela by executing: `./update_board`
 
 *5. Compile your first project!*
 
 * `./build_pd_heavy.sh ../projects/heavy/pd/hello-world/`
-This script compiles your project, uploads it to the Beaglebone and starts it.
-If you run this script with the --watch --screen flags, it will check automatically for edits in your Pd files and refresh your build automatically: no need to touch the terminal again, as long as you keep working in the same folder. For example:
-`./build_pd_heavy.sh ../projects/heavy/pd/hello-world/ --screen --watch`
+This script compiles your project, uploads it to the Beaglebone and starts it. More details can be found [here](Interact with Bela using the Bela scripts#build_pd_heavypd)
 
 *6. Create a new pd project*
 
