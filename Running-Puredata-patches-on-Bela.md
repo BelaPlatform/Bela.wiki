@@ -82,17 +82,17 @@ The use of the compiler is subject to Enzien Audio's terms and conditions and th
 
 ###Getting everything up and running
 
-Follow the following steps to get everything up and running on your Beaglebone Black. Commands below must be run in a terminal on your computer which must be connected to the internet:
+Follow the following steps to get everything up and running on your computer to compile PureData patches with Heavy and run them on your Bela board. Commands below must be run in a terminal on your computer which has to be connected to the internet. If you are not familiar with the terminal, you can go through [[a minimal introduction to the use of the terminal |A-minimal-introduction-to-the-use-of-the-terminal]].
 
-1. Download the project archive from https://github.com/BelaPlatform/Bela/archive/master.zip
+* Setup your machine
+  
+  * If you are on *Windows*, make sure you have a terminal emulator installed. We recommend the bash that comes with mingw, see more details [[here | Interact-with-Bela-using-the-Bela-scripts]]
 
-* Extract the archive (and remember where you extracted it to)
+  * Make sure python is installed:
 
-1. Make sure python is installed:*
+  * Type `which python` in a terminal window. If not installed, follow instructions here: https://wiki.python.org/moin/BeginnersGuide/Download
 
-* Type `which python` in a terminal window. If not installed, follow instructions here: https://wiki.python.org/moin/BeginnersGuide/Download
-
-* Install the most up-to-date version of the *requests* python package (version 2.7.0). You can get it from http://docs.python-requests.org/en/latest/user/install/
+  * Install the most up-to-date version of the *requests* python package (version 2.7.0). You can get it from http://docs.python-requests.org/en/latest/user/install/
      or typing the following in a terminal window (make sure it is not currently installed):
 
 `curl -OL https://github.com/kennethreitz/requests/zipball/master && unzip master && cd kenneth* && sudo python setup.py install`
@@ -103,32 +103,36 @@ if the above does not work, try this:
 sudo python get-pip.py #install pip packet manager for python
 pip install request`
 
-*3. Create an account on enzienaudio.com:*
+* Download the project archive from https://github.com/BelaPlatform/Bela/archive/master.zip
 
-* Go to http://www.enzienaudio.com
+  * Extract the archive (and remember where you extracted it to)
 
-* Click *Login* on the top right corner of the page
+* Create an account on enzienaudio.com:
 
-* Create a new account
+  * Go to http://www.enzienaudio.com
 
-* Create a new patch and call it **bela** _(N.B. compiling won't work if you use a different name)_
+  * Click *Login* on the top right corner of the page
 
-*4. Make sure the Beaglebone is plugged in to laptop and open a terminal window:*
+  * Create a new account
 
-* Navigate to the _scripts_ folder `cd /path/to/Bela/scripts`
+  * Create a new patch and call it **bela** _(N.B. compiling won't work if you use a different name)_
 
-* If running for the first time, make sure you update your board to the latest revision of Bela by executing: `./update_board`
+* Compile your first project
 
-*5. Compile your first project!*
+  * Make sure the Beaglebone is plugged in to laptop and open a terminal window:*
 
-* `./build_pd_heavy.sh ../projects/heavy/pd/hello-world/`
+  * Navigate to the _scripts_ folder `cd /path/to/Bela/scripts`
+
+  * If running for the first time, make sure you update your board to the latest revision of Bela by executing: `./update_board`
+
+  * `./build_pd_heavy.sh ../projects/heavy/pd/hello-world/`
 This script compiles your project, uploads it to the Beaglebone and starts it. More details can be found [here](Interact with Bela using the Bela scripts#build_pd_heavypd)
 
-*6. Create a new pd project*
+* Create a new pd project*
 
-* Create a new folder inside the /pd directory
+  * Create a new folder inside the /pd directory
 
-* The pd patch must exist in its own folder and be named *_main.pd*. You can use abstractions if you like.
+  * The pd patch must exist in its own folder and be named *_main.pd*. You can use abstractions if you like.
 
 ###Important notes
 
