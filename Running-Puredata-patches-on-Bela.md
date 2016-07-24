@@ -86,7 +86,7 @@ Follow the following steps to get everything up and running on your computer to 
 
 * Setup your machine
   
-  * If you are on *Windows*, make sure you have a terminal emulator installed. We recommend the bash that comes with mingw, see more details [[here | Interact-with-Bela-using-the-Bela-scripts]]
+  * If you are on *Windows*, make sure you have a terminal emulator installed. We recommend the bash that comes with [[mingw|https://sourceforge.net/projects/mingw/]], see more details [[here | Interact-with-Bela-using-the-Bela-scripts]]
 
   * Make sure python is installed:
 
