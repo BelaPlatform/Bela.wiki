@@ -1,4 +1,4 @@
-If you are one of the early adopters of Bela, then you probably wrote some programs which API looked like
+If you are one of the early adopters of Bela, then you probably wrote some programs whose API looked like
 
 ```c
 bool 	setup (BeagleRTContext *context, void *userData)
