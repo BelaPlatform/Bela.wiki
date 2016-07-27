@@ -65,7 +65,8 @@ and the following line is in your Eclipse project's libraries search path
 You have several options:
 * find your own way and share it here
 * use the Ubuntu VirtualBox image provided [ask for link].
-* compile on the board: [[ Compiling Bela projects on the board]]
+* compile on the board using either the [IDE](Bela IDE) or the [Bela scripts](Interact with Bela using the Bela scripts
+).
 
 ##Getting started
 
