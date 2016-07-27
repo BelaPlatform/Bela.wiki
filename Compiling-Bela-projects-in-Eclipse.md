@@ -24,7 +24,6 @@ rsync -avz --remove-source-files root@192.168.7.2:xenomai.tar.gz .
 cd  /usr/arm-linux-gnueabihf/include/
 sudo tar -xvf ~/xenomai.tar.gz
 rm ~/xenomai.tar.gz
-sudo scp -r root@192.168.7.2:/usr/include/ne10 /usr/arm-linux-gnueabihf/include/
 ```
 
 * Make sure that the following line is in your Eclipse project's includes
@@ -42,11 +41,10 @@ and the following line is in your Eclipse project's libraries search path
 * xenomai libraries and include files are already on the BBB's SD card. You can copy them over to your machine as follows:
 ```
 cd ~ &&\
-ssh root`192.168.7.2 "cd /usr/; tar -zcvf ~/xenomai.tar.gz xenomai/include xenomai/lib include/ne10" &&\
-rsync -avz --remove-source-files root`192.168.7.2:xenomai.tar.gz . &&\
+ssh root@192.168.7.2 "cd /usr/; tar -zcvf ~/xenomai.tar.gz xenomai/include xenomai/lib include/ne10" &&\
+rsync -avz --remove-source-files root@192.168.7.2:xenomai.tar.gz . &&\
 cd /usr/local/linaro/arm-linux-gnueabihf/include &&\
 sudo tar -xvf ~/xenomai.tar.gz &&\
-sudo mv include/ne10 ./ &&\
 sudo rm -rf ./include &&\
 rm ~/xenomai.tar.gz
 ```
@@ -92,7 +90,7 @@ If the project is not copied automatically:
 * open a terminal window and `cd` to the directory where the binary was compiled. For example, if you installed Bela in your home directory: `cd ~/Bela/Release`
 * Copy the Bela executable to the BeagleBone Black using `scp` (you may need to create the `Bela` directory first):
 ```
-scp Bela root`192.168.7.2:~/EclipseBela
+scp Bela root@192.168.7.2:~/EclipseBela
 ```
 
 ##Selecting different Bela examples within the Eclipse project
