@@ -90,9 +90,9 @@ git clone git@github.com:BelaPlatform/Bela.git
 Once the project has compiled, Eclipse should automatically copy the generated binary it over to the Beaglebone in the `~/` folder.
 If the project is not copied automatically:
 * open a terminal window and `cd` to the directory where the binary was compiled. For example, if you installed Bela in your home directory: `cd ~/Bela/Release`
-* Copy the Bela executable to the BeagleBone Black using `scp` (you may need to create the `Bela` directory first):
+* Copy the Bela executable to the BeagleBone Black using `scp`:
 ```
-scp Bela root@192.168.7.2:~/EclipseBela
+scp Bela root@192.168.7.2:EclipseBela
 ```
 
 ##Selecting different Bela examples within the Eclipse project
