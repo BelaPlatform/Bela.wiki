@@ -96,9 +96,9 @@ scp Bela root@192.168.7.2:~/EclipseBela
 
 ##Selecting different Bela examples within the Eclipse project
 
-The Eclipse project contains several examples within the `projects` directory. Follow these steps to choose which one to compile:
+The Eclipse project contains several examples within the `examples` directory. User-generated projects can be stored anywhere, as long as each project is in a stand-alone folder. Follow these steps to choose which project to compile:
 
-* Only one of the folders within `projects` should be enabled at a time. This one will be in solid black text; the remainder will be grey.
+* Only one of the folders containing a project should be enabled at a time. This one will be in solid black text; the remainder will be grey.
 * Right-click on the folder which is currently enabled (solid black). Choose _Resource Configurations -> Exclude from Build..._
 * Click _Select All_ to disable the code in this folder. Click _OK_.
 * Now right-click on the folder which you want to enable. Choose _Resource Configurations -> Exclude from Build..._
