@@ -1,6 +1,6 @@
 If you are one of the early adopters of Bela, then you probably wrote some programs whose API looked like
 
-```c
+```
 bool 	setup (BeagleRTContext *context, void *userData)
 void 	render (BeagleRTContext *context, void *userData)
 void 	cleanup (BeagleRTContext *context, void *userData)
@@ -20,6 +20,8 @@ grep -RIl BeagleRT /path/to/your/project/s | xargs sed -i '.bak' s/BeagleRTConte
 * Methods and variables that had a `BeagleRT` prefix, now have a `Bela` prefix.
 
 * Instead of including `BeagleRT.h` you now include the file `Bela.h`.
+
+* `audioSampleCount` is now `audioFramesElapsed`.
 
 * The `BeagleRTContext` member
 ```
