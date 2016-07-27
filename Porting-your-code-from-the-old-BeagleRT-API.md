@@ -19,6 +19,8 @@ grep -RIl BeagleRT /path/to/your/project/s | xargs sed -i '.bak' s/BeagleRTConte
 
 * Methods and variables that had a `BeagleRT` prefix, now have a `Bela` prefix.
 
+* Instead of including `BeagleRT.h` you now include the file `Bela.h`.
+
 * The `BeagleRTContext` member
 ```
 uint32_t  analogChannels
