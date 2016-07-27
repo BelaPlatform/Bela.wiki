@@ -17,7 +17,7 @@ grep -RIl BeagleRT /path/to/your/project/s | xargs sed -i '.bak' s/BeagleRTConte
 
 * Most of the members of `BelaContext` have now the `const` attribute. This may require you to redefine some of your own functions/methods to use the `const` attribute accordingly in case the compiler complains.
 
-* Methods and variables that had a BeagleRT prefix, now have a Bela prefix.
+* Methods and variables that had a `BeagleRT` prefix, now have a `Bela` prefix.
 
 * The `BeagleRTContext` member
 ```
