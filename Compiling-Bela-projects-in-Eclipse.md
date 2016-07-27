@@ -41,10 +41,12 @@ and the following line is in your Eclipse project's libraries search path
 * xenomai libraries and include files are already on the BBB's SD card. You can copy them over to your machine as follows:
 ```
 cd ~ &&\
-ssh root@192.168.7.2 "cd /usr/; tar -zcvf ~/xenomai.tar.gz xenomai/include xenomai/lib" &&\
+ssh root@192.168.7.2 "cd /usr/; tar -zcvf ~/xenomai.tar.gz xenomai/include xenomai/lib lib/arm-linux-gnueabihf/libsndfile.*" &&\
 rsync -avz --remove-source-files root@192.168.7.2:xenomai.tar.gz . &&\
 cd /usr/local/linaro/arm-linux-gnueabihf/include &&\
 sudo tar -xvf ~/xenomai.tar.gz &&\
+sudo mv lib/arm-linux-gnueabihf/libsndfile.*  ../lib/ &&\
+sudo rm -rf lib &&\
 sudo rm -rf ./include &&\
 rm ~/xenomai.tar.gz
 ```
