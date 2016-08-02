@@ -37,3 +37,19 @@ The voltage ranges are translated into numbers in software: analog inputs are de
 See an interactive reference map of the pins and features of the cape:
 http://bela.io/belaDiagram/
 This interactive reference map is also available in the **Pin Diagram** tab of the IDE.
+
+##Supply voltages
+
+There are several places to get power supply voltages on the BeagleBone Black and Bela cape. For the pins below, refer to the interactive diagram above or to the [BeagleBone header pinouts](https://github.com/derekmolloy/boneDeviceTree/tree/master/docs) compiled by Derek Molloy.
+
+* **3.3V** is available from the BeagleBone connector **P9** pins **3** and **4**. This is in the corner of the BeagleBone near the 5V power socket. **Always use 3.3V with digital I/O!**
+
+* **5V** is available from three sources:
+
+* The Bela cape, on the *Analog Out* connector. This 5V source is in series with a 100 ohm resistor. This makes it the safest 5V source to use for experimentation and exploration, because a short circuit is unlikely to power off the board or cause damage. On the other hand, the resistor means it is not suitable for supplying more than a few milliamps of current.
+
+* **P9** pins **7** and **8**. This is the *SYS_5V* supply on the BeagleBone Black, which is the regulated supply coming from the USB port. It will always be available regardless of how the BeagleBone is powered, but it has a limit of 250mA of current. 
+
+* **P9** pins **5** and **6**. This is the *VDD_5V* supply on the BeagleBone Black, which is **only** available when the BeagleBone Black is powered from the DC barrel connector. It is not available on the BeagleBone Green, which does not have the DC connector. Given a suitable power supply, these pins can supply up to 1A of current. These are the pins used to power the audio amplifiers on the Bela cape.
+
+The 3.3V supply has much better noise performance than the 5V supply. Therefore, if you are using one of these supply voltages as a reference in a sensitive analog circuit, we recommend you use the 3.3V supply, or a separate low-noise voltage reference.
