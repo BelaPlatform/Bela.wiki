@@ -8,6 +8,6 @@ You are welcome to contribute to this repository. If you decide to, please follo
 ````
  if(a == 2) not if( a == 2 ) nor if(a==2)
 ````
-* space between comment symbol and beginning of text: // Like this
+* space between comment symbol and beginning of text: `// Like this`
 * comments aligned to same indentation as the code
 * documentation in the .h files using Doxygen syntax
