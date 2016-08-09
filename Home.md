@@ -52,6 +52,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ The Bela Makefile ]]
 
+* [[ Powering off the board ]]
+
 * [[ Date on the BeagleBone ]]
 
 * [[ Bela command line arguments ]]
