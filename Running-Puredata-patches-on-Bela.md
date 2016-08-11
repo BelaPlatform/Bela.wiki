@@ -125,7 +125,7 @@ pip install request`
 
   * If running for the first time, make sure you update your board to the latest revision of Bela by executing: `./update_board`
 
-  * `./build_pd_heavy.sh ../projects/heavy/pd/hello-world/`
+  * `./build_pd_heavy.sh ../examples/08-PureData/hello-world/`
 This script compiles your project, uploads it to the Beaglebone and starts it. More details can be found [here](Interact with Bela using the Bela scripts#build_pd_heavypd)
 
 * Create a new pd project*
