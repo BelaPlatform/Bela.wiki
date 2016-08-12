@@ -28,11 +28,11 @@ Plus a handful of more experimental ways for the adventurous:
 
 * [[ Compiling Bela projects in Eclipse]]
 
+* [[ SuperCollider on Bela]]
+
 * [[ Compiling Faust code for Bela]]
 
 * [[ Pyo and Bela]]
-
-* [[ SuperCollider on Bela]]
 
 ###[[Example projects and tutorials]]
 
