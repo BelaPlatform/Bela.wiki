@@ -32,6 +32,8 @@ Plus a handful of more experimental ways for the adventurous:
 
 * [[ Pyo and Bela]]
 
+* [[ SuperCollider on Bela]]
+
 ###[[Example projects and tutorials]]
 
 Here you'll find documentation for the built-in examples that will guide you through all the basic commands of Bela.
