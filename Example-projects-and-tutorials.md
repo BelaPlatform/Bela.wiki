@@ -213,6 +213,8 @@ In the render() function above a counter is implemented in order to only print t
 after a specified interval has passed. A counter variable is used to keep track of the amount
 of samples elapsed after starting the program.
 The usage of rt_printf() is identical to printf(): http://en.cppreference.com/w/cpp/io/c/fprintf
+Similarly, Xenomai functions exist to replace `fprintf()`, `vfprintf()`, `rt_vprintf()`. See
+here for more on the rtdk real-time printing library [here](http://www.cs.ru.nl/lab/xenomai/tips.html).
 
 -------------------------
 -------------------------
