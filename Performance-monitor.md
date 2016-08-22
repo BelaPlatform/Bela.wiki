@@ -1,0 +1,19 @@
+When a process is running, you may want to monitor the CPU usage, in order to know how much power is left on the board for you to use. 
+Another important metric for Xenomai programs is that time-critical tasks should always run in primary (Xenomai) mode and never in secondary (kernel) mode or switch back and forth.
+
+When using the IDE, the cumulative CPU usage of the Xenomai tasks is displayed on the [main toolbar](Bela-IDE#main-toolbar), provided you ticked the appropriate box in the settings.
+Every time a mode switch is detected in the `bela-audio` thread, this is logged to the IDE window.
+
+You can monitor CPU usage and mode switches in more detail either activating the "_Xenomai stats_" option in the IDE or from the command line.
+
+The file `/proc/xenomai/stat` contains the current CPU usage for all the Xenomai tasks. To monitor it, once you have `ssh`ed into the board, you can run:
+```
+$ watch -n 0.5 cat /proc/xenomai/stat
+```
+
+Here you can see the CPU used by every Xenomai thread when running in primary (Xenomai) mode. The CPU usage of tasks running in secondary (kernel) mode, or switching back an forth between the two will be displayed, as a cumulative value, through the usual `top` command:
+```
+$ top -p `pgrep projectName`
+```
+
+Mode switches are listed in the MSW column and this value should NEVER increase for the `bela-audio` thread (it usually starts at `2`). Non real-time critic tasks that continuously switch back and forth between primary and secondary mode, for which MSW increments rapidly and steadily, are less evil, but should still be avoided whenever possible.
