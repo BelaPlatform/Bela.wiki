@@ -20,3 +20,8 @@ $ top -p `pgrep projectName`
 ```
 
 Mode switches are listed in the MSW column and this value should NEVER increase for the `bela-audio` thread (it usually starts at `2`). Non real-time critic tasks that continuously switch back and forth between primary and secondary mode, for which MSW increments rapidly and steadily, are less evil, but should still be avoided whenever possible.
+
+Links on mode switches, how to detect them and how to avoid them (note we are using Xenomai 2.6.3 and the option CONFIG_XENO_OPT_DEBUG_SYNCH_RELAX is enabled in our kernel):
+
+https://xenomai.org/2014/08/porting-a-linux-application-to-xenomai-dual-kernel/#Chasing_the_unwanted_mode_switches 
+https://xenomai.org/2014/06/finding-spurious-relaxes/
