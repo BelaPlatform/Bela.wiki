@@ -23,5 +23,5 @@ Mode switches are listed in the MSW column and this value should NEVER increase 
 
 Links on mode switches, how to detect them and how to avoid them (note we are using Xenomai 2.6.3 and the option CONFIG_XENO_OPT_DEBUG_SYNCH_RELAX is enabled in our kernel):
 
-https://xenomai.org/2014/08/porting-a-linux-application-to-xenomai-dual-kernel/#Chasing_the_unwanted_mode_switches 
-https://xenomai.org/2014/06/finding-spurious-relaxes/
+* https://xenomai.org/2014/08/porting-a-linux-application-to-xenomai-dual-kernel/#Chasing_the_unwanted_mode_switches 
+* https://xenomai.org/2014/06/finding-spurious-relaxes/
