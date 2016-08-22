@@ -54,6 +54,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Powering off the board ]]
 
+* [[ Performance monitor ]]
+
 * [[ Date on the BeagleBone ]]
 
 * [[ Bela command line arguments ]]
