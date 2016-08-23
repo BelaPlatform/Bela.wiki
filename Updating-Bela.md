@@ -14,3 +14,9 @@ In the Bela IDE go to the **Settings** tab and click on **Upload an update patch
 <a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update.png" width="500px">
 
 Choose the .zip file on your computer and click **Upload**. This will automatically update Bela to the version you downloaded. Once the download is complete you will need to refresh the browser - this can sometimes take ten seconds or so.
+
+###Getting the experimental release
+
+In the development of the Bela platform, we keep a stable branch (the _master_ branch) which contains the improvements that have undergone some testing and are safe for everyone to use. We also maintain many unstable development branches which contain the latest features but are not yet 100% tested. In case you want to download the archive for a branch different from the default one, you can go through the procedure above selecting a different branch before hitting the download button:
+<a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_dev.png" width="500px">
+
