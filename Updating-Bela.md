@@ -18,5 +18,5 @@ Choose the .zip file on your computer and click **Upload**. This will automatica
 ###Getting the experimental release
 
 In the development of the Bela platform, we keep a stable branch (the _master_ branch) which contains the improvements that have undergone some testing and are safe for everyone to use. We also maintain many unstable development branches which contain the latest features but are not yet 100% tested. In case you want to download the archive for a branch different from the default one, you can go through the procedure above selecting a different branch before hitting the download button:
-<img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_dev.png" width="500px">
+<img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_dev.png" width="100%">
 
