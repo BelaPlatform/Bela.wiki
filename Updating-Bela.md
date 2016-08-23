@@ -6,7 +6,7 @@ It is recommended that you keep the code on your board always up to date with th
 
 To update to the latest version of Bela go to [https://github.com/BelaPlatform/Bela](https://github.com/BelaPlatform/Bela) and download the latest version of the Bela core code. Click **Clone or download** and then **Download ZIP**.
 
-<a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_git.png">
+<img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_git.png">
 
 
 In the Bela IDE go to the **Settings** tab and click on **Upload an update patch** at the bottom of the page. This window will pop up: 
@@ -18,5 +18,5 @@ Choose the .zip file on your computer and click **Upload**. This will automatica
 ###Getting the experimental release
 
 In the development of the Bela platform, we keep a stable branch (the _master_ branch) which contains the improvements that have undergone some testing and are safe for everyone to use. We also maintain many unstable development branches which contain the latest features but are not yet 100% tested. In case you want to download the archive for a branch different from the default one, you can go through the procedure above selecting a different branch before hitting the download button:
-<a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_dev.png" width="500px">
+<img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_dev.png" width="500px">
 
