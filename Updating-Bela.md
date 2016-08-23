@@ -6,7 +6,7 @@ It is recommended that you keep the code on your board always up to date with th
 
 To update to the latest version of Bela go to [https://github.com/BelaPlatform/Bela](https://github.com/BelaPlatform/Bela) and download the latest version of the Bela core code. Click **Clone or download** and then **Download ZIP**.
 
-<img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_git.png">
+<img width="100%" src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_git.png">
 
 
 In the Bela IDE go to the **Settings** tab and click on **Upload an update patch** at the bottom of the page. This window will pop up: 
