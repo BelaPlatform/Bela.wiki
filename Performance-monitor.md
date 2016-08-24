@@ -1,5 +1,5 @@
-When a process is running, you may want to monitor the CPU usage, in order to know how much power is left on the board for you to use. 
-Another important metric for Xenomai programs is that time-critical tasks should always run in primary (Xenomai) mode and never in secondary (kernel) mode or switch back and forth.
+When a process is running, you may want to monitor the CPU usage, in order to know how much CPU power is left on the board for you to use.
+Another important metric for Xenomai programs is that time-critical tasks should always run in primary (Xenomai) mode and never in secondary (kernel) mode or switch back and forth. A mode switch occurs every time the task switches from primary to secondary mode or viceversa.
 
 When using the IDE, the cumulative CPU usage of the Xenomai tasks is displayed on the [main toolbar](Bela-IDE#main-toolbar), provided you ticked the appropriate box in the settings. The "_IDE_" percentage is an estimate of the CPU used by the IDE and its sub-processes (e.g.: the compiler or the scope). As this value is an estimate, you will occasionally see it go above 100%.
 
@@ -21,7 +21,7 @@ $ top -p `pgrep projectName`
 
 Mode switches are listed in the MSW column and this value should NEVER increase for the `bela-audio` thread (it usually starts at `2`). Non real-time critic tasks that continuously switch back and forth between primary and secondary mode, for which MSW increments rapidly and steadily, are less evil, but should still be avoided whenever possible.
 
-Links on mode switches, how to detect them and how to avoid them (note we are using Xenomai 2.6.3 and the option CONFIG_XENO_OPT_DEBUG_SYNCH_RELAX is enabled in our kernel):
+More info on mode switches, how to detect them and how to avoid them (note we are using Xenomai 2.6.3 and the option CONFIG_XENO_OPT_DEBUG_SYNCH_RELAX is enabled in our kernel) can be found at the URLs below:
 
 * https://xenomai.org/2014/08/porting-a-linux-application-to-xenomai-dual-kernel/#Chasing_the_unwanted_mode_switches 
 * https://xenomai.org/2014/06/finding-spurious-relaxes/
