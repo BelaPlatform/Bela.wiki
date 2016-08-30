@@ -7,7 +7,7 @@ Alternatively, you can use the online compiler http://faust.grame.fr/onlinecompi
 
 To interface Bela's analog and digital in, you need to click the edit button on a patch to edit it.
 
-See the attached file as an example. You need to use the [BELA:ANALOG_0] or [BELA:DIGITAL_0] label , as in :
+See the [attached file](vfl.dsp) as an example. You need to use the [BELA:ANALOG_0] or [BELA:DIGITAL_0] label , as in :
 ````
 freq = hslider("[1]Frequency[BELA:ANALOG_0]", 440,460,1500,1):smooth(0.999);
 pressure = hslider("[2]Pressure[style:knob][BELA:ANALOG_4]", 0.96, 0.2, 2.0, 0.01):smooth(0.999):min(0.99):max(0.2);
