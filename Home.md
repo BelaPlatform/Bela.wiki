@@ -56,7 +56,7 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Performance monitor ]]
 
-* [[ The structure of a Bela project ]]
+* [ The structure of a Bela project ](https://github.com/BelaPlatform/Bela/wiki/Example-projects-and-tutorials#minimal)
 
 * [[ Date on the BeagleBone ]]
 
