@@ -30,6 +30,8 @@ The 3-pin connectors labelled **IN** on the edge of the audio expander give you 
 
 The audio expander inputs have a selectable gain: installing wire jumpers on J12 (labelled **IN-GAIN**) will increase the gain of selected channels by a factor of 20dB (x10).
 
+![](https://raw.githubusercontent.com/wiki/BelaPlatform/bela/Images/audio_expander_jumpers.jpg)
+
 ##Software
 
 Special software is not required to use the Audio Expander Capelet. That said, the `dev-capelet` branch of the core Bela software on Github has some command-line options which make working with the audio expander more convenient. These options will eventually be merged back into the master branch.
