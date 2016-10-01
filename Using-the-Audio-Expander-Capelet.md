@@ -4,6 +4,8 @@ The Audio Expander Capelet is a hardware accessory for the Bela cape which conve
 
 Please read the entirety of this guide before using the Audio Expander in your project so you understand its capabilities and how to enable it on particular channels.
 
+![](https://raw.githubusercontent.com/wiki/BelaPlatform/bela/Images/audio_expander.jpg)
+
 ##Hardware Setup
 
 ###Installation
@@ -27,6 +29,8 @@ The 3-pin connectors labelled **IN** on the edge of the audio expander give you 
 **Important: to use the audio expander inputs, you must install wire jumpers between connectors J10 and J11 for the channels you want to use.** The jumpers connect the output of the audio expander circuits to the Bela analog inputs. With the jumper installed, the audio expander is enabled, overriding the analog input; with the jumper removed, the analog input works normally and you can connect an analog signal directly to J10.
 
 The audio expander inputs have a selectable gain: installing wire jumpers on J12 (labelled **IN-GAIN**) will increase the gain of selected channels by a factor of 20dB (x10).
+
+![](https://raw.githubusercontent.com/wiki/BelaPlatform/bela/Images/audio_expander_jumpers.jpg)
 
 ##Software
 
