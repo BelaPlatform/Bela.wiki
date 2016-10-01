@@ -4,6 +4,8 @@ The Audio Expander Capelet is a hardware accessory for the Bela cape which conve
 
 Please read the entirety of this guide before using the Audio Expander in your project so you understand its capabilities and how to enable it on particular channels.
 
+![](https://raw.githubusercontent.com/wiki/BelaPlatform/bela/Images/audio_expander.jpg)
+
 ##Hardware Setup
 
 ###Installation
