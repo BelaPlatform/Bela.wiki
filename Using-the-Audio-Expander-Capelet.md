@@ -36,6 +36,16 @@ The audio expander inputs have a selectable gain: installing wire jumpers on J12
 
 Special software is not required to use the Audio Expander Capelet. That said, the `dev-capelet` branch of the core Bela software on Github has some command-line options which make working with the audio expander more convenient. These options will eventually be merged back into the master branch.
 
+###dev-capelet branch options
+
+*Reminder: you must be using the dev-capelet branch of the Bela core code for the information below to work!*
+
+Two command-line options are provided for working with the audio expander (more may follow in future versions):
+
+`-Y` or `--audio-expander-inputs` selects analog input channels to rescale and filter for use with the audio expander. Provide a list of channels (0 through 7) separated by commas. Example: `-Y 0,1,2,3` would rescale analog inputs 0-3 for use with the audio expander. In this case, the analog input range is -1 to 1 rather than 0 to 1, and a highpass filter is added to remove the DC offset from the audio expander circuit. 
+
+`-Z` or `--audio-expander-outputs` selects analog output channels to rescale for use with the audio expander. Provide a list of channels (0 through 7) separated by commas. Example: `-Z 4,5` would rescale analog outputs 4 and 5 for use with the audio expander. In this case, the analog output range is -1 to 1 rather than 0 to 1, and this will be rescaled internally to a single-ended signal suitable for the analog output.
+
 ###Working with raw signals: C++
 
 You can access the audio expander the same way you normally access the analog inputs and outputs on Bela. The `analogRead()` and `analogWrite()` functions work as they normally do, and these pins can now connect to the audio expander. The main differences to consider have to do with scaling and level shifting:
@@ -53,10 +63,6 @@ Using `analogRead()` will likewise return a signal between 0 and 1, with an offs
 ###Working with raw signals: Pd
 
 In Pd, the analog inputs and outputs are on ADC and DAC channels 3 through 10. These are also scaled between 0 and 1, and will need to be rescaled in the same way as above.
-
-###dev-capelet branch options
-
-Coming soon!
 
 ##Tech Specs
 
