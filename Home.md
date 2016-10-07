@@ -49,6 +49,7 @@ Here you'll find documentation for the built-in examples that will guide you thr
  * [ Backing up an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#backing-up-your-sd-card)
 
  * [ Resizing a file system on an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#resizing-filesystems-on-an-existing-sd-card)
+* [[ Experimenter kit parts ]]
 
 * [[ The Bela Makefile ]]
 
