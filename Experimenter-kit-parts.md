@@ -9,7 +9,7 @@ Here is a list of parts we put in it, so that you can source them from your favo
 1	|Square FSR	|78-4008|	Rapid
 1	|Accelerometer	|ADXL337|	Cool Components
 1	|LDR		|58-0134|	Rapid
-1	|Microphone|	|51-7375|	Rapid
+1	|Microphone	|51-7375|	Rapid
 2	|Piezos		|7243162|	RS
 5	|Tactile buttons|78-3800|	Rapid
 2	|Potentiometers (large)|	68-0242|	Rapid
