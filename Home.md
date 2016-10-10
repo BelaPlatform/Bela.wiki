@@ -55,6 +55,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Powering off the board ]]
 
+* [[ Fast math functions ]]
+
 * [[ Performance monitor ]]
 
 * [ The structure of a Bela project ](https://github.com/BelaPlatform/Bela/wiki/Example-projects-and-tutorials#minimal)
