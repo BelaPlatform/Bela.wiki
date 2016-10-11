@@ -120,6 +120,8 @@ make <default arguments> AT= COMPILER=gcc CFLAGS="-I./myincludes -I./myotherincl
 you should then write the following into the `Makefile parameters` textbox:
 AT=;COMPILER=gcc;CFLAGS=-I./myincludes -I./myotherincludes;
 
+Note that you will have to manually [clean the project](#managing-projects) in order for the objects to be recompiled with the new flags.
+
 ##Loading examples
 
 In the examples tab you will find many examples that cover most aspects of what's possible with Bela. Examples are arranged into topics to make them easy to navigate and can be loaded by clicking on the project name. These examples are good foundations to start building your own projects and we recommend saving a copy with a different name and experimenting with parameters and growing projects from there. 
