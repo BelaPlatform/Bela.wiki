@@ -38,6 +38,8 @@ Remember when calling `analogWrite()` or `digitalWrite()` that the value will no
 
 Bela provides a number of I/O functions. Your files should contain `#include <Utilities.h>` in order to use these functions. See the [code docs](https://docs.bela.io) for detailed usage.
 
+* `audioRead` -- read an audio input
+* `audioWrite` -- write a digital output
 * `digitalRead` -- read a digital pin
 * `digitalWrite` -- write a digital pin, and hold the value going forward
 * `digitalWriteOnce` -- write a digital pin for one frame only
