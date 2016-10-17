@@ -8,7 +8,7 @@ Every Bela project must declare three functions: `setup()`, `render()` and `clea
 
 `setup(BelaContext *context, void *userData)` runs once at the *beginning* of the program, before any audio or sensor processing has taken place. It is analogous to the `setup()` function in the Arduino environment. Your code here should allocate any needed memory and initialise program state.
 
-`render(BelaContext *context, void *userData)` runs *regularly, in a loop* as long as the program is running. It is called by the Bela system. Your code within `render()` should process one buffer worth of audio, analog and digital data, using the information stored in the `context` data structure. For further information, see [[ Tutorial Sketches - Explanations ]].
+`render(BelaContext *context, void *userData)` runs *regularly, in a loop* as long as the program is running. It is called by the Bela system. Your code within `render()` should process one buffer worth of audio, analog and digital data, using the information stored in the `context` data structure. For further information, see [[ Example projects and tutorials ]].
 
 `cleanup(BelaContext *context, void *userData)` runs once at the *end* of the program, after audio and sensor processing has finished. Use it to clean up resources allocated in `setup()`.
 
