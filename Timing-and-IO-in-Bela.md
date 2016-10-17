@@ -26,28 +26,28 @@ On Bela, analog and digital I/Os are sampled at a constant rate, _regardless of 
 * `context->analogOut` is an array of 4 frames * 8 channels = 32 analog output samples which your program should write.
 * `context->digital` is an array of 8 frames. Digital frames are encoded as 32bit words where bits 31-16 are the input or output value and bits 15-0 set the direction. While these can be set directly using bitwise operators, it is recommended that you use I/O functions below.
 
-This is a contrast to Arduino and similar environments. For example, calling `analogRead()` on Arduino would cause the analog pin to be read at the moment the function runs. The rest of the code will stop until the analog to digital conversion has finished and `analogRead()` returns. On Bela, the analog input data is _already present in the buffer_. Calling `analogReadFrame()` will retrieve the sample from the buffer. Your code does not need to wait for the conversion to happen.
+This is a contrast to Arduino and similar environments. For example, calling `analogRead()` on Arduino would cause the analog pin to be read at the moment the function runs. The rest of the code will stop until the analog to digital conversion has finished and `analogRead()` returns. On Bela, the analog input data is _already present in the buffer_. Calling `analogRead()` will retrieve the sample from the buffer. Your code does not need to wait for the conversion to happen.
 
 ###Understanding the "frame" argument
 
-All the I/O functions in Bela (`digitalReadFrame()`, `analogWriteFrame()`, etc.) take an argument for which frame to read or write the I/O pin. The frame indicates exactly what time the read/write should take place. The number of frames in any given call to `render()` depends on the Bela buffer size (which can be changed with the `- p` command line argument). By default, the buffer size is 8 analog frames or 16 audio frames. Valid frame numbers will range from 0 to `(context->analogFrames - 1)` for analog, `(context->digitalFrames - 1)` for digital and `(context->audioFrames - 1)` for audio.
+All the I/O functions in Bela (`digitalRead()`, `analogWrite()`, etc.) take an argument for which frame to read or write the I/O pin. The frame indicates exactly what time the read/write should take place. The number of frames in any given call to `render()` depends on the Bela buffer size (which can be changed with the `- p` command line argument). By default, the buffer size is 8 analog frames or 16 audio frames. Valid frame numbers will range from 0 to `(context->analogFrames - 1)` for analog, `(context->digitalFrames - 1)` for digital and `(context->audioFrames - 1)` for audio.
 
-Remember when calling `analogWriteFrame()` or `digitalWriteFrame()` that the value will not be updated immediately upon returning from the function. Instead, the output will be buffered and will change when the designated frame arrives.
+Remember when calling `analogWrite()` or `digitalWrite()` that the value will not be updated immediately upon returning from the function. Instead, the output will be buffered and will change when the designated frame arrives.
 
 ###I/O Functions
 
 Bela provides a number of I/O functions. Your files should contain `#include <Utilities.h>` in order to use these functions. See the [code docs](https://docs.bela.io) for detailed usage.
 
-* `digitalReadFrame` -- read a digital pin
-* `digitalWriteFrame` -- write a digital pin, and hold the value going forward
-* `digitalWriteFrameOnce` -- write a digital pin for one frame only
-* `pinModeFrame` -- change a digital pin to an input or output and maintain this going forward
-* `pinModeFrameOnce` -- change a digital pin to an input or output for one frame only
-* `analogReadFrame` -- read an analog pin
-* `analogWriteFrame` -- write an analog pin, and (depending on system setting) hold the value going forward
-* `analogWriteFrameOnce` -- write an analog pin for one frame only
+* `digitalRead` -- read a digital pin
+* `digitalWrite` -- write a digital pin, and hold the value going forward
+* `digitalWriteOnce` -- write a digital pin for one frame only
+* `pinMode` -- change a digital pin to an input or output and maintain this going forward
+* `pinModeOnce` -- change a digital pin to an input or output for one frame only
+* `analogRead` -- read an analog pin
+* `analogWrite` -- write an analog pin, and (depending on system setting) hold the value going forward
+* `analogWriteOnce` -- write an analog pin for one frame only
 
-###Example: `int digitalReadFrame(BelaContext *context, int frame, int channel)`
+###Example: `int digitalRead(BelaContext *context, int frame, int channel)`
 
 This function works like `digitalRead()` on Arduino, but it takes two extra arguments. The first argument is the `context` data structure which is passed in to `render()`. This is needed because `context` holds all the references to the I/O buffers. The second argument is the frame (i.e. the time) at which to read the pin. The third argument, `channel`, is the pin to read, similar to the Arduino function. The value of the pin (`HIGH` or `LOW`) is returned.
 
