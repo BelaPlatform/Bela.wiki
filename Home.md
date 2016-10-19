@@ -50,16 +50,11 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
  * [ Resizing a file system on an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#resizing-filesystems-on-an-existing-sd-card)
 
-
-* [[ The Bela Makefile ]]
-
 * [[ Powering off the board ]]
 
 * [[ Fast math functions ]]
 
 * [[ Performance monitor ]]
-
-* [ The structure of a Bela project ](https://github.com/BelaPlatform/Bela/wiki/Example-projects-and-tutorials#minimal)
 
 * [[ Date on the BeagleBone ]]
 
@@ -71,17 +66,23 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Powering Bela with an external power source]]
 
-* [[ Timing and IO in Bela ]]
-
 * [[ Using the Audio Expander Capelet ]]
 
 * [[ Editing the core code ]]
 
-* [[ Hardware explained]]
-
 * [[ Troubleshooting ]]
 
 * [[ Porting your code from the old BeagleRT API ]]
+
+###Learn more
+
+* [ The structure of a Bela project ](https://github.com/BelaPlatform/Bela/wiki/Example-projects-and-tutorials#minimal)
+
+* [[ Timing and IO in Bela ]]
+
+* [[ Hardware explained]]
+
+* [[ The Bela Makefile ]]
 
 * [[ Nerdy notes ]]
 
