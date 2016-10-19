@@ -93,4 +93,4 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Experimenter kit parts ]]
 
-* [[ Related Resources]]
+* [[ Related Online Resources]]
