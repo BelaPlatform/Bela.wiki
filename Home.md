@@ -38,7 +38,7 @@ Plus a handful of more experimental ways for the adventurous:
 
 Here you'll find documentation for the built-in examples that will guide you through all the basic commands of Bela.
 
-###FAQs and extra info
+###Guides and troubleshooting
 
 * [[ Updating Bela]]
 
@@ -51,8 +51,6 @@ Here you'll find documentation for the built-in examples that will guide you thr
  * [ Resizing a file system on an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#resizing-filesystems-on-an-existing-sd-card)
 
 * [[ Powering off the board ]]
-
-* [[ Fast math functions ]]
 
 * [[ Performance monitor ]]
 
@@ -75,6 +73,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 * [[ Porting your code from the old BeagleRT API ]]
 
 ###Learn more
+
+* [[ Fast math functions ]]
 
 * [ The structure of a Bela project ](https://github.com/BelaPlatform/Bela/wiki/Example-projects-and-tutorials#minimal)
 
