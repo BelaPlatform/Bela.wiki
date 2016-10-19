@@ -20,7 +20,7 @@ There are two main ways of building projects with Bela:
 
 * [[ Building Bela projects with the IDE]] (recommended)
 
-* [[ Running Puredata patches on Bela]]
+* [[ Running Puredata patches on Bela]] (recommended)
 
 Plus a handful of more experimental ways for the adventurous:
 
