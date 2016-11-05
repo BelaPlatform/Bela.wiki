@@ -94,11 +94,12 @@ If you're using Windows you'll need to install the following network drivers:
    * **Note**: You may need to reboot Windows.
    * **Note**: for more info visit [the manufacturer's website](http://beagleboard.org/getting-started)
 
-Plug in the board using the USB cable and wait about 40 seconds.
+If you get an error of the likes of "drivers were not installed successfully", you may have to disable driver signature verification, see [here](http://www.howtogeek.com/167723/how-to-disable-driver-signature-verification-on-64-bit-windows-8.1-so-that-you-can-install-unsigned-drivers/) for how to do it.
+
+Once the drivers are installed, plug in the board using the USB cable and wait about 40 seconds.
 Depending on your system configuration, everything could already be working. Open a browser and go to [192.168.7.2](http://192.168.7.2), if the IDE show ups then **you are all set** and you can jump to [Build your first project](#build-your-first-project). 
 
 If you cannot see the IDE in the browser visit [Troubleshooting - Windows](#troubleshooting---windows).
-
 
 
 ------------------------------
