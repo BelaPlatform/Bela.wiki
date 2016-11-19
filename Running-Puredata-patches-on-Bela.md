@@ -51,7 +51,7 @@ Most class-compliant USB MIDI devices are compatible with Bela. You can use the 
 
 ##Libpd
 
-Libpd on Bela is a port of the original libpd with a few minor modifications to make it run smoothly in Bela's Xenomai environment. Libpd patches can be compiled from the IDE or from the command line using the supplied build scripts.
+Libpd on Bela is a port of the original libpd with a few minor modifications to make it run smoothly in Bela's Xenomai environment. Libpd patches can be compiled from the IDE or from the command line using the supplied [build scripts](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts).
 
 The original libpd implementation reads files and sockets at every audio callback from within the audio thread, which is bad practice in general, and particularly in the case of Bela, as this causes mode switches in the audio thread.
 The file and socket input has therefore been moved to a separate thread so that it does not interfere with the audio thread.
