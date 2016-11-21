@@ -43,9 +43,9 @@ $ diskutil list
 
 Your volumes will be listed - at least one will be your hard drive, and one will be your SD card. If you're not sure which is your SD card, eject it and list your volumes again - the missing volume will be your SD card.
 
-NOTE: on MacOS, if your SD card is, e.g.: in /dev/disk3, you will be able to write to and read from the corresponding "raw" disk /dev/rdisk3 (note the additional 'r'). This will make the copy faster.
+NOTE: on MacOS, if your SD card is, e.g.: in `/dev/disk3`, you will be able to write to and read from the corresponding "raw" disk `/dev/rdisk3` (note the additional 'r'). This will make the copy faster.
 
-We assume for the rest of this document that your SD card is /dev/mydisk. Other valid values could be, e.g.: /dev/rdisk3 or /dev/mmcblk0 . In any case, make sure you:
+We assume for the rest of this document that your SD card is `/dev/mydisk`. Other valid values could be, e.g.: `/dev/rdisk3` or `/dev/mmcblk0` . In any case, make sure you:
 * select a disk (e.g.: sdc, disk3, mmcblk0) and _not_ a partition (e.g.: sdc1, disk3s1, mmcblk0p0)
 * select the correct disk (you could delete the entire content of your computer if you were to write to the wrong disk).
 
@@ -62,7 +62,7 @@ $ sudo diskutil unmountDisk /dev/mydisk
 
 Make sure that the SD card is inserted and it is unmounted (as explained in the previous step) and:
 ```bash
-$ sudo dd if=~/bbb_images/inputFile.img of=/dev/mydisk bs=1024k
+$ sudo dd if=/path/to/inputFile.img of=/dev/mydisk bs=1024k
 ```
 (again, on Mac it would be faster if it was `of=/dev/rmydisk)
 
