@@ -106,7 +106,22 @@ $ sudo dd conv=sparse count=3743144 if=/dev/mydisk of=outputFile.img
 ```
 
 ***
+##Copying the SD card to the eMMC
 
+If you want to get rid of the SD card and use only the internal storage, then you can copy the content of the SD card to the eMMC.
+Before doing this, make sure that the last sector used on your SD card is smaller or equal to 7553023. If that is not the case, then it means that the partitions on your SD card are larger than the space available on the eMMC and you will not be able to proceed unless you [resize the partition](#Resizing filesystems on an existing SD card).
+
+When you are ready to copy the SD card to the eMMC, first thing you should [backup your SD card](#Backing up your SD card), then boot the BeagleBone from the SD card, `ssh` into it and run the following command:
+
+```
+dd if=/dev/mmcblk0 of=/dev/mmcblk1 bs=1024k
+```
+
+This copies the content of disk `/dev/mmcblk0` to disk `/dev/mmcblk1`. When booted from the SD card, the former will be the SD card and the latter will be the eMMC. When booted from the eMMC, these will be reversed, so be careful!
+This will take a few minutes to complete and then quit once it's done.
+Remove the SD card and reboot to verify it is working properly.
+
+***
 ##Resizing filesystems on an existing SD card
 
 The images that we provide use smaller filesystem sizes, so that they can be flashed on a small SD cards and also on the BeagleBone's internal eMMC which is just under 4GB. On the other hand, this means you will not be able to use all of the space available on your SD card if it is larger than the size of the image. In order to use all of the space available on your SD card you will need to resize your partition or create a new one.
