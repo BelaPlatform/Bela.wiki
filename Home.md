@@ -11,6 +11,7 @@ Here you'll find a step-by-step guide to setting up the hardware and installing 
 - To learn about the browser-based IDE visit [[Bela IDE]]
 - To get an overview of coding in Bela visit [[Introduction to Bela Code]]
 - To understand the hardware available on Bela visit [[Hardware Explained]]
+- For a guide on how to build some basic projects look at the [Experimenter's Guide](http://bela.io/archive/BelaBook.pdf)
 
 But, first of all, make sure you setup your hardware and software appropriately and you can build a basic project, by  [[getting started with Bela]].
 
