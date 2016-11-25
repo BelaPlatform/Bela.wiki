@@ -118,10 +118,9 @@ If that is not the case, then it means that the partitions on your SD card are l
 When you are ready to copy the SD card to the eMMC, first thing you should [backup your SD card](#backing-up-your-sd-card), then boot the BeagleBone from the SD card, `ssh` into it and run the following command:
 
 ```
-dd if=/dev/mmcblk0 of=/dev/mmcblk1 bs=1024k
+/boot/uboot/tools/scripts/beaglebone-black-copy-microSD-to-eMMC.sh
 ```
 
-This copies the content of disk `/dev/mmcblk0` to disk `/dev/mmcblk1`. When booted from the SD card, the former will be the SD card and the latter will be the eMMC. When booted from the eMMC, these will be reversed, so be careful!
 This will take a few minutes to complete and then quit once it's done.
 Remove the SD card and reboot to verify it is working properly.
 
