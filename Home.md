@@ -51,6 +51,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
  * [ Resizing a file system on an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#resizing-filesystems-on-an-existing-sd-card)
 
+  * [ Copying the SD card to the eMMC ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#copying-the-sd-card-to-the-emmc)
+
 * [[ Powering off the board ]]
 
 * [[ Performance monitor ]]
