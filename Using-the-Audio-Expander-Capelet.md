@@ -40,19 +40,24 @@ Special software is not required to use the Audio Expander Capelet. Two command-
 
 `-Z` or `--audio-expander-outputs` selects analog output channels to rescale for use with the audio expander. Provide a list of channels (0 through 7) separated by commas. Example: `-Z 4,5` would rescale analog outputs 4 and 5 for use with the audio expander. In this case, the analog output range is -1 to 1 rather than 0 to 1, and this will be rescaled internally to a single-ended signal suitable for the analog output.
 
-###Working with raw signals: C++
+###Under the hood
 
-You can access the audio expander the same way you normally access the analog inputs and outputs on Bela. The `analogRead()` and `analogWrite()` functions work as they normally do, and these pins can now connect to the audio expander. The main differences to consider have to do with scaling and level shifting:
+When you specify the `--audio-expander-` options, what happens has to do with scaling and level shifting:
 
-Using `analogWrite()`, the signal should be scaled between 0 and 1, not between -1 and 1 as with `audioWrite()`. To rescale an audio signal to this range, add 1 and multiply by 0.5. That said, the very top of the analog output range is sometimes clipped if the USB port powering the board has a voltage of less than 5V, so it is recommended to scale it down so the output never goes above 0.92.
-
-If `n` is the frame number, `ch` is the channel, and `signal` ranges from -1 to 1:
+Using `analogWrite()`, the signal would normally be scaled between 0 and 1, not between -1 and 1 as with `audioWrite()`. To rescale an audio signal to this range, you should add 1 and multiply by 0.5. That said, the very top of the analog output range is sometimes clipped if the USB port powering the board has a voltage of less than 5V, so it is recommended to scale it down so the output never goes above 0.92.
+This is done for you in the background, but it is equivalent to using the following line without enabling the `--audio-expander-outputs` option:
 
 ```
 analogWrite(context, n, ch, (signal + 1.0) * 0.46);
 ```
+where `n` is the frame number, `ch` is the channel, and `signal` is a bipolar signal in the range -1 to 1, then you would write this signal using `analogWrite` as follows:
 
-Using `analogRead()` will likewise return a signal between 0 and 1, with an offset of about 0.4 from the audio expander filters. This needs to be high-pass filtered to eliminate the DC offset. A first-order filter will be sufficient for this task. 
+Similarly, the analog input is rescaled in the background so that the input range from 0 to 1 is scaled between -1 and 1, with an offset of about 0.4 from the audio expander filters. The signal is then filtered with a first-order high-pass to eliminate the DC offset. 
+
+###Working with raw signals: C++
+
+What the above options do may not be the perfect fit for your specific application.
+If you do not specify any of the `--audio-expander-` options, you can still access the audio expander the same way you usually access the analog inputs and outputs on Bela. The `analogRead()` and `analogWrite()` functions will work as usual (no rescaling or filtering in the background) and you can implement these functionalities yourself.
 
 ###Working with raw signals: Pd
 
