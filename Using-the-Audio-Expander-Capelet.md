@@ -54,14 +54,13 @@ where `n` is the frame number, `ch` is the channel, and `signal` is a bipolar si
 
 Similarly, the analog input is rescaled in the background so that the input range from 0 to 1 is scaled between -1 and 1, with an offset of about 0.4 from the audio expander filters. The signal is then filtered with a first-order high-pass to eliminate the DC offset. 
 
-###Working with raw signals: C++
+###Working with raw signals:
 
 What the above options do may not be the perfect fit for your specific application.
-If you do not specify any of the `--audio-expander-` options, you can still access the audio expander the same way you usually access the analog inputs and outputs on Bela. The `analogRead()` and `analogWrite()` functions will work as usual (no rescaling or filtering in the background) and you can implement these functionalities yourself.
+If you do not specify any of the `--audio-expander-` options, you can still access the audio expander the same way you usually access the analog inputs and outputs on Bela. 
+When using C++, the `analogRead()` and `analogWrite()` functions will work as usual (no rescaling or filtering in the background) and you can implement these functionalities yourself.
 
-###Working with raw signals: Pd
-
-In Pd, the analog inputs and outputs are on ADC and DAC channels 3 through 10. These are also scaled between 0 and 1, and will need to be rescaled in the same way as above.
+Similarly, when using libpd or Heavy, the analog inputs and outputs will show up on channels 3 through 10, scaled between 0 and 1, and will need to be manually rescaled and filtered.
 
 ##Tech Specs
 
