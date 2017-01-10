@@ -8,6 +8,8 @@
 
 [patchstorage.com](http://patchstorage.com/)
 
+[cyclone - a set of MaxMSP objects cloned in pd](https://github.com/porres/pd-cyclone)
+
 ### DSP
 
 [Ross Bencina's guide to real-time audio programming](http://www.rossbencina.com/code/real-time-audio-programming-101-time-waits-for-nothing)
