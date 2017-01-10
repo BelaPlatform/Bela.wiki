@@ -10,7 +10,11 @@
 
 [cyclone - a set of MaxMSP objects cloned in pd](https://github.com/porres/pd-cyclone)
 
-### DSP
+### C++
+
+[learn-cpp.org](https://www.learn-cpp.org/)
+
+### Real-time DSP
 
 [Ross Bencina's guide to real-time audio programming](http://www.rossbencina.com/code/real-time-audio-programming-101-time-waits-for-nothing)
 
