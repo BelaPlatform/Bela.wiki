@@ -4,6 +4,10 @@
 
 [flossmanuals.net/pure-data](http://www.flossmanuals.net/pure-data/)
 
+[pdpatchrepo.info](http://www.pdpatchrepo.info/)
+
+[patchstorage.com](http://patchstorage.com/)
+
 ### DSP
 
 [Ross Bencina's guide to real-time audio programming](http://www.rossbencina.com/code/real-time-audio-programming-101-time-waits-for-nothing)
