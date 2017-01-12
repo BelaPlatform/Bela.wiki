@@ -109,13 +109,8 @@ $ sudo dd conv=sparse count=3743144 if=/dev/mydisk of=outputFile.img
 ##Copying the SD card to the eMMC
 
 If you want to get rid of the SD card and use only the internal storage, then you can copy the content of the SD card to the eMMC.
-Before doing this, make sure that the last sector used on your SD card is smaller or equal to 7553023 using the `fdisk` command:
-```
- fdisk /dev/mmcblk0
-```
-If that is not the case, then it means that the partitions on your SD card are larger than the space available on the eMMC and you will not be able to proceed unless you [resize the partition](#resizing-filesystems-on-an-existing-sd-card).
 
-When you are ready to copy the SD card to the eMMC, first thing you should [backup your SD card](#backing-up-your-sd-card), then boot the BeagleBone from the SD card, `ssh` into it and run the following command:
+When you are ready to copy the SD card to the eMMC, first thing you should [backup your SD card](#backing-up-your-sd-card), then boot the BeagleBone from the SD card, and run the following command in the console at the bottom or the IDE (or from an `ssh` shell):
 
 ```
 /boot/uboot/tools/scripts/beaglebone-black-copy-microSD-to-eMMC.sh
@@ -123,6 +118,8 @@ When you are ready to copy the SD card to the eMMC, first thing you should [back
 
 This will take a few minutes to complete and then quit once it's done.
 Remove the SD card and reboot to verify it is working properly.
+
+Note: the filesystems on the Bela image we provide has the correct size to fit the 4GB available on the eMMC. If you changed the size of the partition at some point, then there may not be enough space in the eMMC for all of your files.
 
 ***
 ##Resizing filesystems on an existing SD card
