@@ -300,6 +300,6 @@ $ ls /root/other/
 bin  boot  dev  etc  home  lib  lost+found  media  mnt  opt  proc  root  run  sbin  selinux  srv  sys  tmp  usr  var
 ```
 
-### Use case 
+#### Use case 
 
 At this point, say that you are running out of space in the device you booted from and you want to write a big file in the home folder of the mounted partition, you would write to file `/root/other/root/mynewbigfile`.
