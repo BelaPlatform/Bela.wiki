@@ -303,3 +303,5 @@ bin  boot  dev  etc  home  lib  lost+found  media  mnt  opt  proc  root  run  sb
 #### Use case 
 
 At this point, say that you are running out of space in the device you booted from and you want to write a big file in the home folder of the mounted partition, you would write to file `/root/other/root/mynewbigfile`.
+
+NOTE: you will need to re-`mount` the partition after every reboot, or set a rule in [`fstab`](https://help.ubuntu.com/community/Fstab) to automatically do that.
