@@ -275,7 +275,7 @@ The _Size_ column tells you the size of the filesystem you extended. The _G_ uni
 ***
 ##Accessing the _other_ card
 
-Whether you are running the operating system, the IDE and the Bela program out of the SD card or the eMMC (the embedded memory), you can still access the one storage device from the other.
+Whether you are running the operating system, the IDE and the Bela program out of the SD card or the eMMC (the embedded storage), you can still access the one storage device from the other.
 
 They will both show up in your `/dev/` folder:
 ```
