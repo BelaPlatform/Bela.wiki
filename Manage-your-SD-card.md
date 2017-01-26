@@ -270,3 +270,36 @@ Filesystem      Size  Used Avail Use% Mounted on
 /dev/mmcblk0p2  3.5G  1.9G  1.5G  57% /
 ```
 The _Size_ column tells you the size of the filesystem you extended. The _G_ unit stands for "gigabyte".
+
+
+***
+##Accessing the _other_ card
+
+Whether you are running the operating system, the IDE and the Bela program out of the SD card or the eMMC (the embedded memory), you can still access the one storage device from the other.
+
+They will both show up in your `/dev/` folder:
+```
+$ ls /dev/mmcbl*
+/dev/mmcblk0  /dev/mmcblk0p1  /dev/mmcblk0p2  /dev/mmcblk1  /dev/mmcblk1boot0  /dev/mmcblk1boot1  /dev/mmcblk1p1
+```
+
+The device you booted from will be `/dev/mmcblk0` and the _other_ will be `/dev/mmcblk1`. The file systems are denoted by the sub `p1`, `p2`, `boot0`, `boot1` etc.
+The `p0` partitions are the ones that contain configuration files useful for boot and the Linux kernel. `/dev/mmcblk0p1` is the device that would show up on your host computer as `BELABOOT` when you connect Bela to it.
+The  `p1` partitions are about 3.5G large by default and will contain most files for the operating system, programs, your home folder and - in the case of a Bela image - the Bela files.
+
+Typically you may want to access the "big" partition on the other device, that is `/dev/mmcblk1p1`.
+In order to access those files you need to `mount` it somewhere in your filesystem. For instance, let's mount it in `/root/other/`:
+
+1. create the destination folder if it does not exist:  
+`mkdir -p /root/other`
+2. mount the partition:  
+`mount /dev/mmcblk1p2 /root/other`
+3. you can now access the files stored on the mounted partition, e.g.:  
+```
+$ ls /root/other/
+bin  boot  dev  etc  home  lib  lost+found  media  mnt  opt  proc  root  run  sbin  selinux  srv  sys  tmp  usr  var
+```
+
+### Use case 
+
+At this point, say that you are running out of space in the device you booted from and you want to write a big file in the home folder of the mounted partition, you would write to file `/root/other/root/mynewbigfile`.
