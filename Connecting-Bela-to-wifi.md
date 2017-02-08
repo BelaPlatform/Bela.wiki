@@ -1,4 +1,11 @@
-We tested Bela with the NETGEAR A6100-100PES AC600 802.11AC wifi dongle. Here are the steps we followed.
+We tested Bela with a few wifi dongles. Many more dongles which are compatible with Linux will work out of the box if their drivers are included in the 3.8.13 kernel. Newer devices may require to compile the drivers for this kernel.
+Tested devices:
+
+* NETGEAR A6100-100PES AC600 802.11AC (more expensive, but better performing)
+* Ralink RT5370
+* Ralink MT7601U 148f:7601
+
+Here are some steps to follow to setup your network connection with a wifi dongle.
 
 First of all, run
 ````
