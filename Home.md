@@ -77,6 +77,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 ###Learn more
 
+* [[ Learn about the BeagleBone Black ]]
+
 * [[ Fast math functions ]]
 
 * [ The structure of a Bela project ](https://github.com/BelaPlatform/Bela/wiki/Example-projects-and-tutorials#minimal)
