@@ -169,7 +169,7 @@ The value in MB at the top is the size of your SD card, while the _Start_ and _E
 The two partitions `/dev/mmcblk0p1` and `/dev/mmcblk0p2` are the small FAT32 boot partition (a few MB) and your root filesystem, respectively.
 In this example you can see that /dev/mmcblk0p2 ends at 6289407*512=3220176384 bytes, that is about 3GB. So there are about 5GB unused in this SD card.
 
-* We now need to delete the large Linux partition and recreate it. The first sector of the new partition will need to match the one of the old partition, so make a not of the values in the _Start_ column above. Also, the End value of the new partition will have to be greater or equal than the value in the End column.
+* We now need to delete the large Linux partition and recreate it. The first sector of the new partition will need to match the one of the old partition, so make a note of the values in the _Start_ column above. Also, the End value of the new partition will have to be greater or equal than the value in the End column.
 
 _NOTE: changes made within `fdisk` are not applied to disk until they are written in the final step, so it is safe to exit (using ctrl-C) at any time._
 
