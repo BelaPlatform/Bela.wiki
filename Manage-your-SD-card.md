@@ -64,7 +64,7 @@ Make sure that the SD card is inserted and it is unmounted (as explained in the 
 ```bash
 $ sudo dd if=/path/to/inputFile.img of=/dev/mydisk bs=1024k
 ```
-(again, on Mac it would be faster if it was `of=/dev/rmydisk)
+Again, using `of=/dev/rmydisk` when on a Mac will perform the write faster.
 
 ***
 
