@@ -57,14 +57,14 @@ Communication between the BBB and the host pc takes place through the Ethernet o
 
 ###MacOS users
 
-If you are running *Yosemite* or earlier:
-* install network drivers for the BBB from http://beagleboard.org/static/beaglebone/latest/Drivers/MacOSX/RNDIS/HoRNDIS.pkg  
-NOTE: this requires a reboot.
+If you are running OS X 10.10 or earlier:
+* install network drivers for the BBB from http://joshuawise.com/downloads/HoRNDIS-rel7.pkg  
 
-If you are running *El Capitan*:
+If you are running OS X 10.11 or later:
 * make sure you upgrade to 10.11.4 or later. NOTE: earlier versions of *El Capitan* may have troubles with the Beaglebone Black over USB.
-* install HoRNDIS-rel8pre2.pkg instead  (from http://nyus.joshuawise.com/HoRNDIS-rel8pre2-dbg.pkg).  
-NOTE: this requires a reboot.
+* install HoRNDIS-rel8.pkg instead  (from http://beagleboard.org/static/beaglebone/latest/Drivers/MacOSX/RNDIS/HoRNDIS.pkg).  
+
+NOTE: after installing the drivers you will have to reboot.
 
 Now you should be ready to go:
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
