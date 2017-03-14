@@ -11,9 +11,8 @@ at the top of your file and then you can invoke the functions by adding `_neon` 
 Being these functions approximate, they may not suit all purposes and it is up to you to verify that they are accurate for your specific case. A list of the supported functions and a summary benchmark is in the table below.
 "rate" is the relative improvement of the "fast" version compared to the one in `libmath`.
 
-
-Function	|Range		|Number	|ABS Max Err	|REL Max Err(%)	|RMS Err	|Time	|Rate
-|----------| -----------|        ----------| -----------|----------| -----------|  -----| -------| -----|
+Function	|Range		|Number	| ABS Max Err	|REL Max Err(%)	|RMS Err	|Time	|Rate|
+----------------|--------------| ------| --------------|---------------| --------------|-------|-------| 
 sinf       	|-3.14, 3.14	|500000	|  0.00000000	|  0.00000000	|  0.00000000	|262041	|1.00	|
 sinf_neon  	|-3.14, 3.14	|500000	|  0.00000083	|  0.85972977	|  0.00000041	|66440	|3.94	|
 cosf       	|-3.14, 3.14	|500000	|  0.00000000	|  0.00000000	|  0.00000000	|215722	|1.00	|
