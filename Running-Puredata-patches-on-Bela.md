@@ -1,5 +1,3 @@
-#Running Puredata patches on Bela
-
 There are two ways you can run Pd patches on Bela: using Enzien Audio's Heavy Audio Tools or using libpd.
 Libpd is a GUI-less version of Pd which allows to embed Pd patches into other programs, whereas Heavy is an online service that generates highly-optimized C code from a Pd patch.
 Libpd runs all of Pd vanilla objects, almost all of of which are supported on Bela.
@@ -13,15 +11,15 @@ The inputs and outputs are handled the same way for both Heavy and libpd.
 In both cases, you need to have a file called `_main.pd` in your project folder, which is the patch that will be opened by the program, so this file should be the one which invokes your abstraction files.
 
 
-###Using analog ins/outs
+### Using analog ins/outs
 
 * You can directly address the analog ins and outs from within PD (note that you have to compile and run the patch onto the BeagleBone to receive the data)
 
-* Use the [adc~] and [dac~] objects to receive and send the data
+* Use the `[adc~]` and `[dac~]` objects to receive and send the data
 
 ![ADC](https://github.com/BelaPlatform/bela/wiki/Images/PD/adc.png)
 
-* [adc~ 3] refers to Analog Input 0 (first two channels of [adc~] are audio inputs), likewise for [dac~]
+* `[adc~ 3]` refers to Analog Input 0 (first two channels of `[adc~]` are audio inputs), likewise for `[dac~]`
 
 ![DAC](https://github.com/BelaPlatform/bela/wiki/Images/PD/dac.png)
 
@@ -31,7 +29,7 @@ In both cases, you need to have a file called `_main.pd` in your project folder,
 
 * See the example patches in the /puredata folder for more information
 
-###Using Digital I/O
+### Using Digital I/O
 
 * Bela's digital inputs and outputs can be addressed from pd. They can either be received as messages at message rate or as signals. Unlike analog channels, each digital pin can function as an input or an output - this needs to be set explicitly from within the patch.
 
@@ -45,11 +43,11 @@ In both cases, you need to have a file called `_main.pd` in your project folder,
 
 * See the `digital` example inside the Puredata examples folder for more information and practical examples.
 
-###Using MIDI input
+### Using MIDI input
 
 Most class-compliant USB MIDI devices are compatible with Bela. You can use the `[notein]` and `[ctlin]` objects to receive midinote and CC messages from the device. See the `hello-midi` example inside the Puredata examples folder for more information.
 
-##Libpd
+## Libpd
 
 Libpd on Bela is a port of the original libpd with a few minor modifications to make it run smoothly in Bela's Xenomai environment. Libpd patches can be compiled from the IDE or from the command line using the supplied [build scripts](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts).
 
@@ -59,7 +57,7 @@ Another thing that changed is the minimum block size, which is now 8 samples per
 Actual block size can be adjusted at runtime using the -C command line parameter.
 Accepted values are 8, 16, 32, 64, 128, default is 16.
 
-###Running libpd patches from the IDE
+### Running libpd patches from the IDE
 
 * You can run any PureData example simply by selecting it and hitting the _run_ button, just like any other project. When you open the example, the `_main.pd` file will be previewed in the browser window.
 At this point, it is not possible to edit the file in the browser.
@@ -71,19 +69,19 @@ At this point, it is not possible to edit the file in the browser.
 
 * You can now simply drag-and-drop the from your PD patch into the browser IDE, replacing the default `_main.pd` file in the folder. Note that the top-level patch needs to be named `_main.pd`. To edit existing examples or write your own patches, you will need to install PureData on your computer. Get the latest version of Pd from here: [http://puredata.info/downloads/pure-data](http://puredata.info/downloads/pure-data)
 
-###Compiling libpd projects using the build scripts
+### Compiling libpd projects using the build scripts
 
 To run Pd patches on Bela using libpd, you simply have to compile any project that contains a `_main.pd` file and run it.
 You need to have the libpd.so file installed in `/usr/lib` on your BBB in order to be able to run projects with libpd.
 This is provided with the Bela image and is updated through the `update_board` script.
 
-##Heavy
+## Heavy
 
 Heavy relies on an online Pd-to-C compiler.
 The Pd patch and the related abstractions and audio files are uploaded to the Heavy server and then downloaded on Bela, where they are compiled into machine code.
 The use of the compiler is subject to Enzien Audio's terms and conditions and the generated C code is subject to the MIT license for non-commercial use.
 
-###Getting everything up and running
+### Getting everything up and running
 
 Follow the following steps to get everything up and running on your computer to compile PureData patches with Heavy and run them on your Bela board. Commands below must be run in a terminal on your computer which has to be connected to the internet. If you are not familiar with the terminal, you can go through [[a minimal introduction to the use of the terminal |A-minimal-introduction-to-the-use-of-the-terminal]].
 
@@ -138,7 +136,7 @@ This script compiles your project, uploads it to the Beaglebone and starts it. M
 
   * The pd patch must exist in its own folder and be named *_main.pd*. You can use abstractions if you like.
 
-###Important notes
+### Important notes
 
 * Make sure you aren't using any unsupported objects. For a full list of objects go to https://enzienaudio.com/docs/pdobjects.html
 
