@@ -35,7 +35,7 @@ In both cases, you need to have a file called `_main.pd` in your project folder,
 
 * Before using digital I/O the pins need to be initialised by sending messages to the `bela_setDigital` receiver.
 
-* To set a pin to be an input or output at message rate the following message needs to be passed to the receiver: `[PINMODE PIN#(`, where pinmode is `in` for input or `out` for output. The pin numbers PIN# range from 11-26, where 11 refers to digital pin 0 and 26 refers to digital pin 15. The reason for this numbering scheme is to retain consistency with the `[adc~]` and `[dac~]` numberings used. To set a pin to be received or written to at audio rate a tilde (~) is added as a third component of the message. To disable a pin the message `[disable PIN#(` can be sent to the receiver. See the following screenshot for example usage:
+* To set a pin to be an input or output at message rate the following message needs to be passed to the receiver: `[PINMODE PIN#(`, where `PINMODE` is `in` for input or `out` for output. The pin numbers `PIN#` range from 11-26, where 11 refers to digital pin 0 and 26 refers to digital pin 15. The reason for this numbering scheme is to retain consistency with the `[adc~]` and `[dac~]` numberings used. To set a pin to be received or written to at audio rate a tilde (~) is added as a third component of the message. To disable a pin the message `[disable PIN#(` can be sent to the receiver. See the following screenshot for example usage:
 
 ![digital-init](https://github.com/BelaPlatform/bela/wiki/Images/PD/digital-init.png)
 
