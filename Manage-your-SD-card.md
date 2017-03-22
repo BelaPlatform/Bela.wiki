@@ -6,9 +6,9 @@ If your image is smaller than the size of the eMMC, you can later copy your SD t
 
 ***
 
-##Flashing the Bela image
+## Flashing the Bela image
 
-###Preparing a disk image for flashing
+### Preparing a disk image for flashing
 
 Once you have downloaded the desired image file from the [official releases page](https://github.com/BelaPlatform/bela-image/releases), you will need to uncompress it. The size of the _xz_-compressed file is about 550MB. Once uncompressed it will be just below 4GB. Various GUI tools for uncompressing _xz_-compressed files are readily available for [Linux](http://xarchiver.sourceforge.net/), [Mac](http://www.kekaosx.com/en/) and [Windows](http://www.7-zip.org/download.html).
 
@@ -18,7 +18,7 @@ $ unxz -k bela_version_date.img.xz
 ```
 Once you have your .img file, you are now ready to flash the image on to the SD card. You may have an SD card reader embedded into your computer, otherwise you may need to source a USB SD card reader.
 
-###Flashing an SD card
+### Flashing an SD card
 
 **IMPORTANT NOTES:**
 
@@ -32,7 +32,7 @@ If, instead, you prefer to use the **command line** on Windows, the dd program i
 
 **NOTE**: instructions below are for **Mac** and **Linux** users only and require the use of the terminal
 
-###Find the name of your SD card
+### Find the name of your SD card
 Put your SD card in the SD card reader and open a terminal.
 ```
 #On Linux:
@@ -49,7 +49,7 @@ We assume for the rest of this document that your SD card is `/dev/mydisk`. Othe
 * select a disk (e.g.: sdc, disk3, mmcblk0) and _not_ a partition (e.g.: sdc1, disk3s1, mmcblk0p0)
 * select the correct disk (you could delete the entire content of your computer if you were to write to the wrong disk).
 
-##Unmount the SD card partitions
+## Unmount the SD card partitions
 Always start by unmounting the SD card. 
 ```
 #on Linux:
@@ -58,7 +58,7 @@ $ sudo umount /dev/mydisk
 $ sudo diskutil unmountDisk /dev/mydisk
 ```
 
-###Writing the image to the SD card
+### Writing the image to the SD card
 
 Make sure that the SD card is inserted and it is unmounted (as explained in the previous step) and:
 ```bash
@@ -68,7 +68,7 @@ Again, using `of=/dev/rmydisk` when on a Mac will perform the write faster.
 
 ***
 
-##Backing up your SD card
+## Backing up your SD card
 
 The simplest, most straightforward way is to make sure that the SD card is inserted and unmount all of its partitions as explained above and then run the following command:
 ```bash
@@ -77,7 +77,7 @@ $ sudo dd conv=sparse if=/dev/mydisk of=outputFile.img
 
 The following are optional steps which would reduce the size of the .img file:
 
-#####1. (optional) Fill the empty space with zeros
+##### 1. (optional) Fill the empty space with zeros
 Before backing up the data, if you are planning to compress your image file (e.g.: for sharing over the network, or for archiving), you may want to run the following commands, which fills the unused space with zeros, so that the compressed file will have a smaller size.
 ```bash
 #create a file and fill it with zeros 
@@ -87,7 +87,7 @@ $ sudo rm /path/to/the/mounted/sdcard/bigfile
 ```
 To run the commands above you need to be able to mount the ext4 partition on the SD card. Note that it is not advised to run these commands on the drive where your running operating system resides, as it could become unresponsive. If you have to do so, then make sure you set a `count=` parameter to dd with the number of block of size `bs` that need to be written. Set this value so that you fill, e.g.: 99% of the space, but not all of it.
 
-#####2. (optional) Determine the amount of data you need to copy
+##### 2. (optional) Determine the amount of data you need to copy
 
 In case your partition is smaller than the size of the SD card, you do not need to backup the whole card, so if this is the case, run: (Linux only, e.g.: from the BBB)
 ```
@@ -106,7 +106,7 @@ $ sudo dd conv=sparse count=3743144 if=/dev/mydisk of=outputFile.img
 ```
 
 ***
-##Copying the SD card to the eMMC
+## Copying the SD card to the eMMC
 
 If you want to get rid of the SD card and use only the internal storage, then you can copy the content of the SD card to the eMMC.
 
@@ -122,7 +122,7 @@ Remove the SD card and reboot to verify it is working properly.
 Note: the filesystems on the Bela image we provide has the correct size to fit the 4GB available on the eMMC. If you changed the size of the partition at some point, then there may not be enough space in the eMMC for all of your files.
 
 ***
-##Resizing filesystems on an existing SD card
+## Resizing filesystems on an existing SD card
 
 The images that we provide use smaller filesystem sizes, so that they can be flashed on a small SD cards and also on the BeagleBone's internal eMMC which is just under 4GB. On the other hand, this means you will not be able to use all of the space available on your SD card if it is larger than the size of the image. In order to use all of the space available on your SD card you will need to resize your partition or create a new one.
 
@@ -273,7 +273,7 @@ The _Size_ column tells you the size of the filesystem you extended. The _G_ uni
 
 
 ***
-##Accessing the _other_ card
+## Accessing the _other_ card
 
 Whether you are running the operating system, the IDE and the Bela program out of the SD card or the eMMC (the embedded storage), you can still access the one storage device from the other.
 
