@@ -34,7 +34,7 @@ If, instead, you prefer to use the **command line** on Windows, the dd program i
 
 ### Find the name of your SD card
 Put your SD card in the SD card reader and open a terminal.
-```
+```bash
 #On Linux:
 $ sudo fdisk -l
 #On MacOS:
@@ -51,7 +51,7 @@ We assume for the rest of this document that your SD card is `/dev/mydisk`. Othe
 
 ## Unmount the SD card partitions
 Always start by unmounting the SD card. 
-```
+```bash
 #on Linux:
 $ sudo umount /dev/mydisk
 #on MacOS:
@@ -77,10 +77,10 @@ $ sudo dd conv=sparse if=/dev/mydisk of=outputFile.img
 
 The following are optional steps which would reduce the size of the .img file:
 
-##### 1. (optional) Fill the empty space with zeros
-Before backing up the data, if you are planning to compress your image file (e.g.: for sharing over the network, or for archiving), you may want to run the following commands, which fills the unused space with zeros, so that the compressed file will have a smaller size.
+##### 1. (optional) Fill the empty space with zeroes
+Before backing up the data, if you are planning to compress your image file (e.g.: for sharing over the network, or for archiving), you may want to run the following commands, which fills the unused space with zeroes, so that the compressed file will have a smaller size.
 ```bash
-#create a file and fill it with zeros 
+#create a file and fill it with zeroes 
 $ sudo dd if=/dev/zero of=/path/to/the/mounted/sdcard/bigfile bs=1024k
 #delete the file you just created
 $ sudo rm /path/to/the/mounted/sdcard/bigfile
@@ -300,7 +300,7 @@ $ ls /root/other/
 bin  boot  dev  etc  home  lib  lost+found  media  mnt  opt  proc  root  run  sbin  selinux  srv  sys  tmp  usr  var
 ```
 
-#### Use case 
+### Use case 
 
 At this point, say that you are running out of space in the device you booted from and you want to write a big file in the home folder of the mounted partition, you would write to file `/root/other/root/mynewbigfile`.
 
