@@ -1,4 +1,4 @@
-#Compiling Faust code for Bela
+# Compiling Faust code for Bela
 
 We currently have beta support for Faust on Bela. Sorry, we do not have much documentation at the moment, but the below should be fine to get you started, whether or not you are familiar with Faust.
 

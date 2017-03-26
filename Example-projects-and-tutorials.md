@@ -1,48 +1,48 @@
-#Example projects and tutorials 
+# Example projects and tutorials 
 
 You can access the example projects through the **Example Projects** tab of the [[Bela IDE]]. Each example also has an accompanying example document that leads you through the example step-by-step. You can get to this document by clicking on the **example doc** button in the top righthand corner of the text editor.
 
 Below is a list of the sample sketches, and what they do.
 
-####Basics:
+#### Basics:
 - [minimal](#minimal)
 - [passthrough](#passthrough)
 - [sinetone](#sinetone)
 - [scope](#scope)
 - [print](#print)
 
-####Digital:
+#### Digital:
 - [digital-output](#digital-output)
 - [digital-input](#digital-input)
 - [level-meter](#level-meter)
 
-####Analog:
+#### Analog:
 - [analog-input](#analog-input)
 - [analog-output](#analog-output)
 - [scope-analog](#scope-analog)
 
-####Sensors:
+#### Sensors:
 - [LDR](#ldr)
 - [capacitive-touch](#capacitive-touch)
 - [accelerometer](#accelerometer)
 
-####Audio:
+#### Audio:
 - [sample-piezo](#sample-piezo)
 - [delay](#delay)
 - [tremolo](#tremolo)
 
-####PureData:
+#### PureData:
 - [rubberDuckie](#rubberduckie)
 
-####Instruments:
+#### Instruments:
 - [airHarp](#airharp)
 
 -------------------------
 -------------------------
 
-#minimal
+# minimal
 
-##The structure of a Bela project
+## The structure of a Bela project
 
 A collection of Bela files are called a "project".
 
@@ -105,7 +105,7 @@ Note that `audioIn`, `audioOut`, `analogIn`, `analogOut` are all arrays (buffers
 -------------------------
 -------------------------
 
-#passthrough
+# passthrough
 
 Audio and analog passthrough: input to output
 -----------------------------------------
@@ -157,7 +157,7 @@ It is also possible to address the buffers directly, for example:
 -------------------------
 -------------------------
 
-#sinetone
+# sinetone
 
 Producing your first bleep!
 ---------------------------
@@ -176,7 +176,7 @@ It is good to familiarise yourself with this structure as it's fundamental to pr
 -------------------------
 -------------------------
 
-#scope
+# scope
 
 Oscilloscope in-browser
 -----------------------
@@ -200,7 +200,7 @@ when the triggering mode is set to custom in the scope UI.
 -------------------------
 -------------------------
 
-#print
+# print
 
 Printing to the console
 -----------------------
@@ -219,7 +219,7 @@ here for more on the rtdk real-time printing library [here](http://www.cs.ru.nl/
 -------------------------
 -------------------------
 
-#digital-output
+# digital-output
 
 Blinking an LED
 ---------------
@@ -250,7 +250,7 @@ allows us to write the desired interval in seconds, stored in `interval`.
 -------------------------
 -------------------------
 
-#digital-input
+# digital-input
 
 Switching an LED on and off
 ---------------------------
@@ -283,7 +283,7 @@ the button is pressed.
 -------------------------
 -------------------------
 
-#level-meter
+# level-meter
 
 Visualise music with leds
 -------------------------
@@ -299,7 +299,7 @@ You will also need to connect an audio adapter to the audio input pins and conne
 -------------------------
 -------------------------
 
-#analog-input
+# analog-input
 
 Connecting potentiometers
 -------------------------
@@ -333,7 +333,7 @@ if(!(n % gAudioFramesPerAnalogFrame)) {
 -------------------------
 -------------------------
 
-#analog-output
+# analog-output
 
 Fading LEDs
 -----------
@@ -368,7 +368,7 @@ each of the eight LEDs a different phase.
 -------------------------
 -------------------------
 
-#scope-analog
+# scope-analog
 
 Scoping sensor input
 -------------------------
@@ -407,7 +407,7 @@ function.
 -------------------------
 -------------------------
 
-#LDR
+# LDR
 
 
 Using light as a controller
@@ -471,7 +471,7 @@ within a certain range (for example `gDark` to `gLight`).
 -------------------------
 -------------------------
 
-#capacitive-touch
+# capacitive-touch
 
 Capacitive touch sensing with MPR121
 ---------------------------
@@ -491,7 +491,7 @@ The sensor data will then be available for you to use in the array
 -------------------------
 -------------------------
 
-#accelerometer
+# accelerometer
 
 Accelerometer
 ---------------------------
@@ -505,7 +505,7 @@ This is required for some of the PureData examples.
 -------------------------
 -------------------------
 
-#sample-piezo
+# sample-piezo
 
 Piezo strike to WAV file playback
 --------------------------------
@@ -550,7 +550,7 @@ debounce on the stikes to avoid multiple strikes being detected for a single str
 -------------------------
 -------------------------
 
-#delay
+# delay
 
 Delay, delay, delay, delay...
 -----------------------------
@@ -589,7 +589,7 @@ of the effect.
 -------------------------
 -------------------------
 
-#tremolo
+# tremolo
 
 A simple tremolo effect
 -----------------------
@@ -624,7 +624,7 @@ Hardware
 -------------------------
 -------------------------
 
-#rubberDuckie
+# rubberDuckie
 
 Using an FSR to control a rubber duck sound model with PureData.
 -------------------------
@@ -642,7 +642,7 @@ This is another example of a voltage divider circuit - as you press the FSR its 
 -------------------------
 -------------------------
 
-#airharp
+# airharp
 
 This project is a instrument that uses an accelerometer to sense movement. The movement of the accelerometer is used to excite a physical model of 9 strings.
 

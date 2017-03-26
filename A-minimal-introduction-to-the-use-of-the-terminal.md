@@ -1,9 +1,9 @@
-#A minimal introduction to the use of the terminal
+# A minimal introduction to the use of the terminal
 
 For the purpose of using these scripts, you do not need to be a terminal wizard. Here is a summary of the few instructions you will need. Open a terminal and go through the instructions below.
 Note that in this wiki we use the convention here that commands to be typed by the user are here displayed prepended by a `$`, while the output of a program is displayed without the leading `$`.
 
-####Execute a program
+#### Execute a program
 
 Executing a program is as simple as typing its name and hit enter. Once your terminal is open, try typing the following
 ```bash
@@ -15,7 +15,7 @@ file3
 ```
 again, according to the convention mentioned above, in this snippet you will only have to type `ls` followed by enter, and the program will output a list of the files contained in the current folder. So we learned the command `ls`, which lists the files in the current directory. Again, executing a program is as simple as typing its name followed by enter
 
-#####Get help
+##### Get help
 
 Often times commands accept options that allow to modify their default behaviour. Most of the time, it is possible to obtain help on a command and info on the supported options by typing `--help` after the program name. Make sure you leave a space between the program name and the  `--help` option.
 
@@ -32,7 +32,7 @@ $ man ls
 
 On systems that support `man`, this will bring up a detailed help file which you can browse with the up and down arrow keys and you can quit by pressing `q`.
 
-#####Pass options to a program
+##### Pass options to a program
 
 As mentioned, a program may allow (or require) additional options beside the command name. We have already seen two examples above of how to pass options to a program:
 ```bash
@@ -51,7 +51,7 @@ $ ls -l -h
 ```
 will list the files in the folder with the `-l` option (which means long format) and the `-h` option (which means human-readable sizes).
 
-####Browsing the filesystem
+#### Browsing the filesystem
 
 You will often find that you have to move to a different folder than the one you are in before you are able to execute a particular program.
 To know the folder you are currently in, use `pwd` (print working directory):
@@ -75,7 +75,7 @@ bash: cd: Bela-master: No such file or directory
 ```
 then it means that you probably did not download this [[archive|https://github.com/BelaPlatform/Bela/archive/master.zip]] and unzipped it on your desktop. Do that before proceeding and make sure the `cd Bela-master` command succeeds before continuing.
 
-##Prepare to use the Bela scripts
+## Prepare to use the Bela scripts
 
 Now that you know everything (you need) about the terminal and you are in the `Bela-master` folder, have a look at the content of the `scripts/` folder. To do so run
 ```bash

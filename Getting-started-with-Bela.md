@@ -1,4 +1,4 @@
-#Getting started with Bela
+# Getting started with Bela
 
 1. [Hardware Setup](#hardware-setup)
 
@@ -10,9 +10,9 @@
 ------------------------------
 
 
-#Hardware Setup
+# Hardware Setup
 
-##What you'll need
+## What you'll need
 
 Before starting, make sure you have:
 * Beaglebone Black
@@ -31,9 +31,9 @@ Stack the audio cape on top of the Beaglebone Black (BBB). Make sure all the pin
 ------------------------------
 
 
-#Software Setup
+# Software Setup
 
-##Bela SD card image
+## Bela SD card image
 
 You will need an SD card with the Bela image on it before continuing.
 You can download a copy of the image from [here](https://github.com/BelaPlatform/bela-image/releases)
@@ -42,7 +42,7 @@ In case you did not get a Bela SD card with your kit, you will need to follow th
 
 Once you have your SD card, Insert it into the BBB and plug it into your computer with the USB cable. The BBB will boot up after around 40 seconds and advertise itself to your computer as a network interface.
 
-##Installing network drivers
+## Installing network drivers
 
 Communication between the BBB and the host pc takes place through the Ethernet over USB network connection. In order to log into the BBB you need an ssh client and you may need some network drivers according to your operating system, as detailed below.
 
@@ -55,7 +55,7 @@ Communication between the BBB and the host pc takes place through the Ethernet o
 ------------------------------
 
 
-###MacOS users
+### MacOS users
 
 If you are running OS X 10.10 or earlier:
 * install network drivers for the BBB from http://joshuawise.com/downloads/HoRNDIS-rel7.pkg  
@@ -74,7 +74,7 @@ If you cannot see the IDE in the browser visit [Troubleshooting - Mac OS](#troub
 
 ------------------------------
 
-###Linux users
+### Linux users
 
 If you're using Linux, everything you need should already be on your machine!
 
@@ -85,7 +85,7 @@ If you cannot see the IDE in the browser visit [Troubleshooting - Linux](#troubl
 
 ------------------------------
 
-###Windows users
+### Windows users
 
 If you're using Windows you'll need to install the following network drivers:
 * http://beagleboard.org/static/Drivers/Windows/BONE_D64.exe (Windows 64 bit) or 
@@ -104,7 +104,7 @@ If you cannot see the IDE in the browser visit [Troubleshooting - Windows](#trou
 ------------------------------
 ------------------------------
 
-#Build your first project
+# Build your first project
 
 Before building your first project it's a good idea to acquaint yourself with Bela's hardware. An explanation of everything that you have at your disposal and how it works can be found in the [[ Hardware explained]] section.
 
@@ -121,9 +121,9 @@ To find out more about building projects with Bela visit:
 ------------------------------
 
 
-##Troubleshooting
+## Troubleshooting
 
-#####Troubleshooting - Mac OS 
+##### Troubleshooting - Mac OS 
 
 In case the IDE is not showing up try the following:
 * go to _System Preferences->Network_, click the + symbol at the bottom left. From the popup window, select "Beaglebone Black"
@@ -142,7 +142,7 @@ sudo kextload /Library/Extensions/HoRNDIS.kext
 note that you may be prompted to enter your computer's password. If that happens, type it in and press enter. Note that there will be no characters or * will be displayed in the terminal window as you type the password in.
 * if none of the above works, go to the [Test the ssh connection](#test-the-ssh-connection) section below to troubleshoot even further.
 
-#####Troubleshooting - Linux
+##### Troubleshooting - Linux
 If you are having trouble, you may have to manually turn the interface on: bring up a terminal and type 
 ```bash
 $ ifconfig
@@ -159,7 +159,7 @@ $ sudo dhclient interfaceName
 ```
 note that this will not work if the board is connected via ethernet or wi-fi.
 
-#####Troubleshooting - Windows
+##### Troubleshooting - Windows
 
 If the IDE does NOT show up, then try the following:
 * open the Control Panel, select "Network and Internet" > "Network connections". The BeagleBone should show up with a name of the type "Local Area Connection Linux Ethernet Rndis Gadget". Right click on it and choose _Properties_. In the dialog (image below, left), click on _"Internet Protocol Version 4 (TCP/IPv4)"_ and press the _"Properties"_ button. Fill-in the details of as per the image below  (right ) and click exit on the two dialogs to exit.
@@ -170,7 +170,7 @@ Now try again to open a browser and go to [192.168.7.2](http://192.168.7.2), hop
 
 NOTE: if you're using Windows you will need a toolkit that allows you to use ssh and some other basic shell tools. The shell scripts in this project have been tested with *mingw* http://sourceforge.net/projects/mingw/. Make sure you install the optional package `rsync` with it. You will want to note that in order to paste code into the mingw terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
  
-###Test the ssh connection
+### Test the ssh connection
 
 When using the USB network connection, the BBB has a self-assigned IP of 192.168.7.2, we will log in with username *root* and an empty password.
 
@@ -194,7 +194,7 @@ If everything is ok, you will now be displayed the BBB prompt:
 If it does not work, make sure you installed the drivers for your operating system and you rebooted after installing them.
 At that point, try to get a list of the network interfaces from the terminal with `ifconfig` on Mac or Linux and `ipconfig` on Windows and check that your computer is assigned the address 192.168.7.1 in the ethernet-over-usb interface to the BeagleBone, as outlined above.
 
-###Last resort
+### Last resort
 
 In case none of the above works and you have the possibility to connect the BeagleBone through an ethernet cable to a home router, try the following:
 * once connected, the BeagleBone will expect a DHCP server on the port to assign an IP address to it. This should work on most home router configurations.

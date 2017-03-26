@@ -2,7 +2,7 @@ You can update the core code and the IDE with the latest fixes and improvements 
 
 It is recommended that you keep the code on your board always up to date with the latest releases from the github repo, to make sure you always have the latest features and bug fixes. Make sure you update your board at least once after flashing a new image, as the code contained in there may be a few weeks old.
 
-##Updating with the IDE
+## Updating with the IDE
 
 To update to the latest version of Bela go to [https://github.com/BelaPlatform/Bela](https://github.com/BelaPlatform/Bela) and download the latest version of the Bela core code. Click **Clone or download** and then **Download ZIP**.
 

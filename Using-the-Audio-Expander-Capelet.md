@@ -1,4 +1,4 @@
-#Using the Audio Expander Capelet
+# Using the Audio Expander Capelet
 
 The Audio Expander Capelet is a hardware accessory for the Bela cape which converts the 16-bit analog inputs and outputs to extra audio channels. It provides lowpass filtering to reduce noise and aliasing, and DC blocking and level-shifting to allow audio signals to be sent and received from the analog I/Os.
 
@@ -6,15 +6,15 @@ Please read the entirety of this guide before using the Audio Expander in your p
 
 ![](https://raw.githubusercontent.com/wiki/BelaPlatform/bela/Images/audio_expander.jpg)
 
-##Hardware Setup
+## Hardware Setup
 
-###Installation
+### Installation
 
 To install the audio expander, place it on top of the Bela cape. Ensure that all the pins fit into the sockets in the cape, especially the analog input and output sockets. 
 
 Make sure the audio expander is pushed down as far as it will go, so it makes a secure connection with the sockets underneath.
 
-###Audio Expander Outputs
+### Audio Expander Outputs
 
 The 3-pin connectors labelled **OUT** on the edge of the audio expander give you the extra audio outputs. These connectors contain low-pass filtered, level-shifted versions of the signals on each of the 8 analog output pins.
 
@@ -22,7 +22,7 @@ The 3-pin connectors use the same pinout as the audio input and output connector
 
 Unlike the Bela cape, the audio expander outputs are not designed to directly drive headphones. These should be considered line outputs only, and an external amp should be used for driving speakers and headphones.
 
-###Audio Expander Inputs
+### Audio Expander Inputs
 
 The 3-pin connectors labelled **IN** on the edge of the audio expander give you the extra audio inputs. Audio signals coming into these connectors will be low-pass filtered and level-shifted for use with the Bela analog inputs.
 
@@ -32,7 +32,7 @@ The audio expander inputs have a selectable gain: installing wire jumpers on J12
 
 ![](https://raw.githubusercontent.com/wiki/BelaPlatform/bela/Images/audio_expander_jumpers.jpg)
 
-##Software
+## Software
 
 Special software is not required to use the Audio Expander Capelet. Two command-line options are provided for working with the audio expander and are also accessible through the IDE settings tab:
 
@@ -40,7 +40,7 @@ Special software is not required to use the Audio Expander Capelet. Two command-
 
 `-Z` or `--audio-expander-outputs` selects analog output channels to rescale for use with the audio expander. Provide a list of channels (0 through 7) separated by commas. Example: `-Z 4,5` would rescale analog outputs 4 and 5 for use with the audio expander. In this case, the analog output range is -1 to 1 rather than 0 to 1, and this will be rescaled internally to a single-ended signal suitable for the analog output.
 
-###Under the hood
+### Under the hood
 
 When you specify the `--audio-expander-` options, what happens has to do with scaling and level shifting:
 
@@ -54,7 +54,7 @@ where `n` is the frame number, `ch` is the channel, and `signal` is a bipolar si
 
 Similarly, the analog input is rescaled in the background so that the input range from 0 to 1 is scaled between -1 and 1, with an offset of about 0.4 from the audio expander filters. The signal is then filtered with a first-order high-pass to eliminate the DC offset. 
 
-###Working with raw signals:
+### Working with raw signals:
 
 What the above options do may not be the perfect fit for your specific application.
 If you do not specify any of the `--audio-expander-` options, you can still access the audio expander the same way you usually access the analog inputs and outputs on Bela. 
@@ -62,7 +62,7 @@ When using C++, the `analogRead()` and `analogWrite()` functions will work as us
 
 Similarly, when using libpd or Heavy, the analog inputs and outputs will show up on channels 3 through 10, scaled between 0 and 1, and will need to be manually rescaled and filtered.
 
-##Tech Specs
+## Tech Specs
 
 Audio input channels:
 
@@ -79,7 +79,7 @@ Audio output channels:
 
 The filters are implemented with [OPA4348](http://www.ti.com/lit/ds/symlink/opa2348.pdf) opamps.
 
-##Comparison to Bela audio input and output
+## Comparison to Bela audio input and output
 
 The Audio Expander Capelet uses the Bela cape's DC-coupled ADC and DAC. These parts are of a different type to the sigma-delta codec used for the main Bela audio I/O. See [here](http://bela.io/audio-vs-analogue.html) for a discussion of the different types of converter and their performance for audio.
 

@@ -1,4 +1,4 @@
-#Hardware explained
+# Hardware explained
 
 ![Pins](https://github.com/BelaPlatform/bela/wiki/Images/HARDWARE/pins_labelled_replaceme.png)
 
@@ -19,7 +19,7 @@ Bela also provides you with many ways of connecting with the physical world:
 
 You can also use ethernet, USB (including MIDI), SD card storage and other features of the BeagleBone Black. [link to specific example projects].
 
-##Voltage levels
+## Voltage levels
 
 * *Audio I/O* levels depend on the adjustable settings of the audio codec. You can comfortably plug in a guitar, a dynamic microphone, a piezo pickup, most stuff really, having up to 59.5dB of gain at your disposal. You can refer to the TLV320AIC3104 datasheet for more details.
 The gain can be set via the **Project Settings** tab in the IDE.
@@ -32,13 +32,13 @@ The gain can be set via the **Project Settings** tab in the IDE.
 
 The voltage ranges are translated into numbers in software: analog inputs are defaulted to a range of 0 to 1, while audio defaults to -1 to 1.
 
-##Pin diagram
+## Pin diagram
 
 See an interactive reference map of the pins and features of the cape:
 http://bela.io/belaDiagram/
 This interactive reference map is also available in the **Pin Diagram** tab of the IDE.
 
-##Supply voltages
+## Supply voltages
 
 There are several places to get power supply voltages on the BeagleBone Black and Bela cape. For the pins below, refer to the interactive diagram above or to the [BeagleBone header pinouts](https://github.com/derekmolloy/boneDeviceTree/tree/master/docs) compiled by Derek Molloy.
 

@@ -3,7 +3,7 @@ This is a library that aims at replacing the accurate math functions implemented
 
 In order to use it, you will have to add 
 ```c
-#include <math_neon.h>
+# include <math_neon.h>
 ```
 at the top of your file and then you can invoke the functions by adding `_neon` at the end of the name of a regular `math.h` function, e.g.:
 `sinf(float)` becomes `sinf_neon(float)`

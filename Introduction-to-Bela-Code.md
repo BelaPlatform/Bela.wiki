@@ -1,8 +1,8 @@
 **NOTE:** this page is in the process of being updated.
 
-#Coding in Bela
+# Coding in Bela
 
-##An introduction to audio and sensor processing on Bela
+## An introduction to audio and sensor processing on Bela
 
 Audio and analog data are in interleaved format.
 
@@ -10,21 +10,21 @@ Sample alignment between audio, analog and digital. Unlike Arduino, the I/O func
 
 Caveat: if you're using PureData to build projects in Bela then you can get by without worrying about the following too much, but if you are serious about building great projects then it's very important to know. The concepts of Blocks, Frames and Samples that we will introduce below is fundamental to all digital signal processing applications, from realtime plugins to stand alone synthesisers, so it's definitely worthwhile familiarising yourself with these concepts and code structures.
 
-##Blocks, Frames and Samples
+## Blocks, Frames and Samples
 
-###Blocks
+### Blocks
 
 We gather, process and output signals in chunks known as blocks. Block size is the set by audio block size - the amount of samples across all channels.
 
-###Frames
+### Frames
 
 A frame is the slice of time across all channels.
 
-###Samples
+### Samples
 
 A sample is the individual value for each channel. Like frame but for a specific channel.
 
-##Nested for loop structure
+## Nested for loop structure
 
 In `render()` you'll see a nested for loop structure in almost all Bela projects. The first for loop cycles through `audioFrames` (up to the number of audioFrames in each block), the second through `audioOutChannels` (in this case left 0 and right 1).
 

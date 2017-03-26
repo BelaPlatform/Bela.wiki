@@ -35,9 +35,9 @@ If, instead, you prefer to use the **command line** on Windows, the dd program i
 ### Find the name of your SD card
 Put your SD card in the SD card reader and open a terminal.
 ```bash
-#On Linux:
+# On Linux:
 $ sudo fdisk -l
-#On MacOS:
+# On MacOS:
 $ diskutil list
 ```
 
@@ -52,9 +52,9 @@ We assume for the rest of this document that your SD card is `/dev/mydisk`. Othe
 ## Unmount the SD card partitions
 Always start by unmounting the SD card. 
 ```bash
-#on Linux:
+# on Linux:
 $ sudo umount /dev/mydisk
-#on MacOS:
+# on MacOS:
 $ sudo diskutil unmountDisk /dev/mydisk
 ```
 
@@ -80,9 +80,9 @@ The following are optional steps which would reduce the size of the .img file:
 ##### 1. (optional) Fill the empty space with zeroes
 Before backing up the data, if you are planning to compress your image file (e.g.: for sharing over the network, or for archiving), you may want to run the following commands, which fills the unused space with zeroes, so that the compressed file will have a smaller size.
 ```bash
-#create a file and fill it with zeroes 
+# create a file and fill it with zeroes 
 $ sudo dd if=/dev/zero of=/path/to/the/mounted/sdcard/bigfile bs=1024k
-#delete the file you just created
+# delete the file you just created
 $ sudo rm /path/to/the/mounted/sdcard/bigfile
 ```
 To run the commands above you need to be able to mount the ext4 partition on the SD card. Note that it is not advised to run these commands on the drive where your running operating system resides, as it could become unresponsive. If you have to do so, then make sure you set a `count=` parameter to dd with the number of block of size `bs` that need to be written. Set this value so that you fill, e.g.: 99% of the space, but not all of it.

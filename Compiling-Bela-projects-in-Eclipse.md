@@ -1,12 +1,12 @@
-#Compiling Bela projects in Eclipse
+# Compiling Bela projects in Eclipse
 
 This document contains information on how to compile the Bela software and upload it onto the BeagleBone Black.
 
-##Required tools
+## Required tools
 
 This document assumes you have the following tools installed:
 
-###On Linux
+### On Linux
 
 Requires:
 * Working Linux system, either running natively or on a virtual machine
@@ -35,7 +35,7 @@ and the following line is in your Eclipse project's libraries search path
 /usr/arm-linux-gnueabihf/include/xenomai/lib
 ```
 
-###On a 64bit MacOS X
+### On a 64bit MacOS X
 
 * You can get the arm cross-compiler toolchain from here http://www.welzels.de/blog/projekte/arm-cross-toolchain/, which will place the binaries into your /usr/local/linaro/arm-linux-gnueabihf/bin/ folder
 * xenomai libraries and include files are already on the BBB's SD card. You can copy them over to your machine as follows:
@@ -60,7 +60,7 @@ and the following line is in your Eclipse project's libraries search path
 /usr/local/linaro/arm-linux-gnueabihf/include/xenomai/lib/
 ```
 
-###Other operating systems
+### Other operating systems
 
 You have several options:
 * find your own way and share it here
@@ -68,7 +68,7 @@ You have several options:
 * compile on the board using either the [IDE](Bela IDE) or the [Bela scripts](Interact with Bela using the Bela scripts
 ).
 
-##Getting started
+## Getting started
 
 * Make sure you own a copy of the Bela files, if you do not already:
 ````
@@ -79,13 +79,13 @@ git clone git@github.com:BelaPlatform/Bela.git
 * Click the button _Select root directory_ and choose the path to the Bela repository you just cloned.
 * Make sure the `Bela` project is selected, and under Options, untick _Copy projects into workspace_. Click _Finish_ to complete the project import.
 
-##Compiling the Bela project
+## Compiling the Bela project
 
 * In Eclipse, right-click on the `Bela` project folder in the left-hand column, and choose _Build Project_. (If you don't see the list of projects, make sure the C/C++ Perspective is active in Eclipse, and choose _Window -> Show View -> Project Explorer_.)
 * The project should compile without errors, and the results should be visible in the Console tab (typically in the bottom pane of the window)
 * If any errors arise, check that you have all the dependencies installed, both header files and libraries.
 
-##Copying Bela binaries to the BeagleBone Black
+## Copying Bela binaries to the BeagleBone Black
 
 Once the project has compiled, Eclipse should automatically copy the generated binary it over to the Beaglebone in the `~/` folder.
 If the project is not copied automatically:
@@ -95,7 +95,7 @@ If the project is not copied automatically:
 scp Bela root@192.168.7.2:EclipseBela
 ```
 
-##Selecting different Bela examples within the Eclipse project
+## Selecting different Bela examples within the Eclipse project
 
 The Eclipse project contains several examples within the `examples` directory. User-generated projects can be stored anywhere, as long as each project is in a stand-alone folder. Follow these steps to choose which project to compile:
 
@@ -105,7 +105,7 @@ The Eclipse project contains several examples within the `examples` directory. U
 * Now right-click on the folder which you want to enable. Choose _Resource Configurations -> Exclude from Build..._
 * Click _Deselect All_ to enable the code in this folder. Click _OK_.
 
-##Creating a new executable within the Bela project
+## Creating a new executable within the Bela project
 
 Duplicate one of the existing project folders using the following steps:
 
