@@ -4,6 +4,6 @@
 
 [Bela Hardware](Hardware-explained)
 
-[Examples and Tutorials](Example projects and tutorials)
+[Examples and Tutorials](Example-projects-and-tutorials)
 
-[Updating Bela](Updating Bela)
+[Updating Bela](Updating-Bela)
