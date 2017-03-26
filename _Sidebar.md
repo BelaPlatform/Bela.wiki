@@ -2,7 +2,7 @@
 
 [[Bela IDE]]
 
-[Bela Hardware](Hardware Explained)
+[Bela Hardware](Hardware-explained)
 
 [Examples and Tutorials](Example projects and tutorials)
 
