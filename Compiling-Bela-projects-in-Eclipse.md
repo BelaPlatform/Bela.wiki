@@ -1,3 +1,8 @@
+**NOTE: the instructions below are not accurate and may not work out of the box for you.**
+**Please refer to this [forum post](https://forum.bela.io/d/251-trying-to-compile-bela-projects-in-eclipse-not-working/9) for further help until this page gets fixed.**
+**Contributions back to this page are welcome: any GitHub user can edit the wiki.**
+
+
 # Compiling Bela projects in Eclipse
 
 This document contains information on how to compile the Bela software and upload it onto the BeagleBone Black.
