@@ -143,7 +143,8 @@ note that you may be prompted to enter your computer's password. If that happens
 * if none of the above works, go to the [Test the ssh connection](#test-the-ssh-connection) section below to troubleshoot even further.
 
 ##### Troubleshooting - Linux
-If you are having trouble, you may have to manually turn the interface on: bring up a terminal and type 
+
+A. If you are having trouble, you may have to manually turn the interface on: bring up a terminal and type 
 ```bash
 $ ifconfig
 ```
@@ -153,7 +154,20 @@ $ sudo ifconfig interfaceName up 192.168.7.1
 ```
 where you will have to replace interfaceName with the interface representing the BeagleBone Black.
 
-Alternatively, if you have `dhclient` installed AND you are using the USB connection, you can try to ask the interface to self-configure itself with
+B. If `ifconfig` does not list your Bela device, in some systems you can identify the interface name by typing:
+
+```bash
+ip link
+```
+
+and once identified you can wake it up and assign the ip address by typing:
+
+```bash
+sudo ip link set interfaceName up
+sudo ip addr add 192.168.7.1/24 dev interfaceName
+```
+
+C. Alternatively, if you have `dhclient` installed AND you are using the USB connection, you can try to ask the interface to self-configure itself with
 ```bash
 $ sudo dhclient interfaceName
 ```
