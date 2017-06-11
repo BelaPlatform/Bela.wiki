@@ -10,26 +10,43 @@ Below is a summary:
 
 # Bela cape
 
-## Audio
+## Audio codec
 
-### McASP
+Uses both McASP channel 0 and I2C bus 2
 
+### McASP0
+
+```
 "P9.25", 0x1ac 0x00  /* mcasp0_ahclkx, MODE0 | OUTPUT_PULLDOWN */
 "P9.28", 0x19c 0x22  /* mcasp0_axr2, MODE2 | INPUT_PULLDOWN */
 "P9.29", 0x194 0x20  /* mcasp0_fsx, MODE0 | OUTPUT_PULLDOWN  */
 "P9.30", 0x198 0x20 /* mcasp0_axr0, MODE0 | OUTPUT_PULLDOWN */
 "P9.31", 0x190 0x20 /* mcasp0_aclkx, MODE0 | OUTPUT_PULLDOWN */
+```
 
-### I2C
+### I2C
 
+```
 "P9.21", 0x154 0x72 /* i2c2_scl,SLEWCTRL_SLOW | INPUT_PULLUP | MODE2*/
 "P9.22", 0x150 0x72 /* i2c2_sda,SLEWCTRL_SLOW | INPUT_PULLUP |MODE2*/
+```
 
-## Analog (McSPI)
+## Analog I/O
+
+### McSPI0
+
+```
+"P9.17", 0x15c 0x10 /* spi0_cs0, MODE0 | OUTPUT_PULLUP */
+"P9.18", 0x158 0x10 /* spi0_d1, MODE0 | OUTPUT_PULLUP */
+"P9.21", 0x154 0x30 /* spi0_d0, MODE0 | INPUT_PULLUP */
+"P9.22", 0x150 0x30 /* spi0_sclk, MODE0 | INPUT_PULLUP */
+```
 
 ## Bela button
 
+```
 0x1a4 0x37  /* P9 27 GPIO3_19: mcasp0_fsr.gpio3[19] | MODE7 | INPUT | pullup */
+```
 
 ## Bela digital I/O
 
@@ -51,6 +68,11 @@ Below is a summary:
 "P8.29", 0xe4 0x27 /* MODE7 | INPUT | GPIO */
 "P8.30", 0xec 0x27 /* MODE7 | INPUT | GPIO */
 ```
+
+## I2C header (unused)
+
+"P9.26", 0x180 0x73 /* i2c1_sda, MODE3 | INPUT_PULLUP | SLEWCTRL_SLOW */
+"P9.24", 0x184 0x73 /* i2c1_scl, MODE3 | INPUT_PULLUP | SLEWCTRL_SLOW */
 
 # Bela multiplexer capelet
 
