@@ -8,14 +8,32 @@ An up-to-date list of the pins an pinmuxer settings can be found in the device t
 
 Below is a summary:
 
-### Bela cape 
+# Bela cape
 
-#### Bela button
+## Audio
+
+### McASP
+
+"P9.25", 0x1ac 0x00  /* mcasp0_ahclkx, MODE0 | OUTPUT_PULLDOWN */
+"P9.28", 0x19c 0x22  /* mcasp0_axr2, MODE2 | INPUT_PULLDOWN */
+"P9.29", 0x194 0x20  /* mcasp0_fsx, MODE0 | OUTPUT_PULLDOWN  */
+"P9.30", 0x198 0x20 /* mcasp0_axr0, MODE0 | OUTPUT_PULLDOWN */
+"P9.31", 0x190 0x20 /* mcasp0_aclkx, MODE0 | OUTPUT_PULLDOWN */
+
+### I2C
+
+"P9.21", 0x154 0x72 /* i2c2_scl,SLEWCTRL_SLOW | INPUT_PULLUP | MODE2*/
+"P9.22", 0x150 0x72 /* i2c2_sda,SLEWCTRL_SLOW | INPUT_PULLUP |MODE2*/
+
+## Analog (McSPI)
+
+## Bela button
 
 0x1a4 0x37  /* P9 27 GPIO3_19: mcasp0_fsr.gpio3[19] | MODE7 | INPUT | pullup */
 
-#### Bela digital I/O:
+## Bela digital I/O
 
+```
 "P8.07", 0x90 0x27 /* MODE7 | INPUT | GPIO */
 "P8.08", 0x94 0x27 /* MODE7 | INPUT | GPIO */
 "P8.09", 0x9c 0x27 /* MODE7 | INPUT | GPIO */
@@ -32,12 +50,15 @@ Below is a summary:
 "P8.28", 0xe8 0x27 /* MODE7 | INPUT | GPIO */
 "P8.29", 0xe4 0x27 /* MODE7 | INPUT | GPIO */
 "P8.30", 0xec 0x27 /* MODE7 | INPUT | GPIO */
+```
 
-### Bela multiplexer capelet
+# Bela multiplexer capelet
 
+```
 "P8.41", 0x0b0 0x25  /* lcd_data4.pr1_pru1_pru_r30_4, MODE5 | OUTPUT | PRU */
 "P8.42", 0x0b4 0x25  /* lcd_data5.pr1_pru1_pru_r30_5, MODE5 | OUTPUT | PRU */
 "P8.43", 0x0a8 0x25  /* lcd_data2.pr1_pru1_pru_r30_2, MODE5 | OUTPUT | PRU */
 "P8.44", 0x0ac 0x25  /* lcd_data3.pr1_pru1_pru_r30_3, MODE5 | OUTPUT | PRU */
 "P8.45", 0x0a0 0x25  /* lcd_data0.pr1_pru1_pru_r30_0, MODE5 | OUTPUT | PRU */
 "P8.46", 0x0a4 0x25  /* lcd_data1.pr1_pru1_pru_r30_1, MODE5 | OUTPUT | PRU */
+```
