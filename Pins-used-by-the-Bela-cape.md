@@ -71,8 +71,10 @@ Uses both McASP channel 0 and I2C bus 2
 
 ## I2C header (unused)
 
+```
 "P9.26", 0x180 0x73 /* i2c1_sda, MODE3 | INPUT_PULLUP | SLEWCTRL_SLOW */
 "P9.24", 0x184 0x73 /* i2c1_scl, MODE3 | INPUT_PULLUP | SLEWCTRL_SLOW */
+```
 
 # Bela multiplexer capelet
 
