@@ -1,0 +1,43 @@
+The Bela cape uses pin 24 on header P8 and pins 10-15-17-18-19-20-21-22-23-24-25-26-28-29-30-31 on header P9, plus power and ground.
+Additionally, a number of pins are used for the digital I/O: pins 7-8-9-10-11-12-15-16-18-27-2-29-30 on header P8 and pins 12-14-16 on P9.
+
+The Bela multiplexer capelet additionally uses pins 41-42-43-44-45-46 on P8.
+The Bela audio expander capelet does not use any additional pins from P8 or P9.
+
+An up-to-date list of the pins an pinmuxer settings can be found in the device trees and overlays in https://github.com/BelaPlatform/Bela/tree/master/resources.
+
+Below is a summary:
+
+### Bela cape 
+
+#### Bela button
+
+0x1a4 0x37  /* P9 27 GPIO3_19: mcasp0_fsr.gpio3[19] | MODE7 | INPUT | pullup */
+
+#### Bela digital I/O:
+
+0x90 0x27
+0x94 0x27
+0x9c 0x27
+0x98 0x27
+0x34 0x27
+0x30 0x27
+0x78 0x27
+0x48 0x27
+0x3c 0x27
+0x38 0x27
+0x4c 0x27
+0x8c 0x27
+0xe0 0x27
+0xe8 0x27
+0xe4 0x27
+0xec 0x27
+
+### Bela multiplexer capelet
+
+"P8.41", 0x0b0 0x25  /* lcd_data4.pr1_pru1_pru_r30_4, MODE5 | OUTPUT | PRU */
+"P8.42", 0x0b4 0x25  /* lcd_data5.pr1_pru1_pru_r30_5, MODE5 | OUTPUT | PRU */
+"P8.43", 0x0a8 0x25  /* lcd_data2.pr1_pru1_pru_r30_2, MODE5 | OUTPUT | PRU */
+"P8.44", 0x0ac 0x25  /* lcd_data3.pr1_pru1_pru_r30_3, MODE5 | OUTPUT | PRU */
+"P8.45", 0x0a0 0x25  /* lcd_data0.pr1_pru1_pru_r30_0, MODE5 | OUTPUT | PRU */
+"P8.46", 0x0a4 0x25  /* lcd_data1.pr1_pru1_pru_r30_1, MODE5 | OUTPUT | PRU */
