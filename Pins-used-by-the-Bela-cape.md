@@ -24,11 +24,11 @@ Uses both McASP channel 0 and I2C bus 2
 "P9.31", 0x190 0x20 /* mcasp0_aclkx, MODE0 | OUTPUT_PULLDOWN */
 ```
 
-### I2C
+### I2C2
 
 ```
-"P9.21", 0x154 0x72 /* i2c2_scl,SLEWCTRL_SLOW | INPUT_PULLUP | MODE2*/
-"P9.22", 0x150 0x72 /* i2c2_sda,SLEWCTRL_SLOW | INPUT_PULLUP |MODE2*/
+"P9.19", 0x17c 0x33 /* i2c2_scl,SLEWCTRL_SLOW | INPUT_PULLUP | MODE2*/
+"P9.20", 0x178 0x33 /* i2c2_sda,SLEWCTRL_SLOW | INPUT_PULLUP | MODE2*/
 ```
 
 ## Analog I/O
@@ -45,7 +45,7 @@ Uses both McASP channel 0 and I2C bus 2
 ## Bela button
 
 ```
-0x1a4 0x37  /* P9 27 GPIO3_19: mcasp0_fsr.gpio3[19] | MODE7 | INPUT | pullup */
+"P9.27", 0x1a4 0x37  /* gpio3[19] | MODE7 | INPUT | pullup */
 ```
 
 ## Bela digital I/O
@@ -69,7 +69,7 @@ Uses both McASP channel 0 and I2C bus 2
 "P8.30", 0xec 0x27 /* MODE7 | INPUT | GPIO */
 ```
 
-## I2C header (unused)
+## I2C1 header (unused)
 
 ```
 "P9.26", 0x180 0x73 /* i2c1_sda, MODE3 | INPUT_PULLUP | SLEWCTRL_SLOW */
