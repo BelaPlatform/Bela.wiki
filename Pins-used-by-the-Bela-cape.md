@@ -1,5 +1,5 @@
 The Bela cape uses pin `24` on header `P8` and pins `10-15-17-18-19-20-21-22-23-24-25-26-28-29-30-31` on header `P9`, plus power and ground.
-Additionally, a number of pins are used for the digital I/O: pins `7-8-9-10-11-12-15-16-18-27-2-29-30` on header `P8` and pins `12-14-16` on `P9`. These can be disabled in software if they are needed for other users.
+Additionally, a number of pins are used for the digital I/O: pins `7-8-9-10-11-12-15-16-18-27-28-29-30` on header `P8` and pins `12-14-16` on `P9`. These can be disabled in software if they are needed for other users.
 
 The Bela multiplexer capelet additionally uses pins `41-42-43-44-45-46` on `P8`.
 The Bela audio expander capelet does not use any additional pins from `P8` or `P9`.
