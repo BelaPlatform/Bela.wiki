@@ -27,8 +27,8 @@ Uses both McASP channel 0 and I2C bus 2
 ### I2C2
 
 ```
-"P9.19", 0x17c 0x33 /* i2c2_scl,SLEWCTRL_SLOW | INPUT_PULLUP | MODE2*/
-"P9.20", 0x178 0x33 /* i2c2_sda,SLEWCTRL_SLOW | INPUT_PULLUP | MODE2*/
+"P9.19", 0x17c 0x33 /* i2c2_scl | INPUT_PULLUP | MODE2*/
+"P9.20", 0x178 0x33 /* i2c2_sda | INPUT_PULLUP | MODE2*/
 ```
 
 ## Analog I/O
