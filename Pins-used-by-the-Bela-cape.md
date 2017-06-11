@@ -4,6 +4,8 @@ Additionally, a number of pins are used for the digital I/O: pins `7-8-9-10-11-1
 The Bela multiplexer capelet additionally uses pins `41-42-43-44-45-46` on `P8`.
 The Bela audio expander capelet does not use any additional pins from `P8` or `P9`.
 
+The pin diagram for the I/O and power is available on the on-board IDE and online [here](http://bela.io/belaDiagram/).
+
 An up-to-date list of the pins an pinmuxer settings can be found in the device trees and overlays in https://github.com/BelaPlatform/Bela/tree/master/resources.
 
 Below is a summary:
