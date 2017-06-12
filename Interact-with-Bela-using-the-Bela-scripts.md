@@ -38,18 +38,17 @@ A number of shell scripts are available in the `scripts/` folder that allow you 
 
 These are the scripts contained in the `scripts/` folder:
 
-```
-build_pd_heavy.sh
-build_project.sh
-connect_to_project.sh
-halt_board.sh
-ide.sh
-run_project.sh
-set_startup.sh
-setup_ssh.sh
-stop_running.sh
-update_board
-```
++ `update_board`
++ `build_pd_heavy.sh`
++ `build_project.sh`
++ `connect_to_project.sh`
++ `halt_board.sh`
++ `ide.sh`
++ `run_project.sh`
++ `set_startup.sh`
++ `setup_ssh.sh`
++ `stop_running.sh`
+
 
 The scripts have been tailored for use with the `bash` shell (though they are mostly compatible with `sh` as well).
 There is a configuration file, `.bela_common` that contains the default values for username and IP address of the board, Bela path and to board and many other parameters and utility functions. Read about [how to change default values in scripts](#default-values-in-scripts) if your system is not using the most common configuration.
@@ -71,8 +70,19 @@ Examples below assume you run the scripts from within the `scripts/` folder.
 
 ## `update_board`
 
-This script updates the core and IDE Bela files on the board, discarding all changes made on the board to the following folders and files : 
-`~/Bela/core/, ~/Bela/include/, ~/Bela/Makefile, ~/Bela/libNE10.a, ~/Bela/libprussdrv.a, ~/Bela/examples/, ~/Bela/Doxyfile, ~/Bela/samples/, ~/Bela/Documentation/, ~/Bela/IDE/, /usr/lib/libpd.so`
+This script updates *core* and *IDE Bela* files on the board, discarding all changes made on the board to the following folders and files: 
+
++ `~/Bela/core/`
++ `~/Bela/include/`
++ `~/Bela/Makefile`
++ `~/Bela/libNE10.a`
++ `~/Bela/libprussdrv.a`
++ `~/Bela/examples/`
++ `~/Bela/Doxyfile`
++ `~/Bela/samples/`
++ `~/Bela/Documentation/`
++ `~/Bela/IDE/`
++ `/usr/lib/libpd.so`
 
 This is the only script that does not have a `.sh` extension, because this way it can be double clicked from a GUI folder explorer on some systems (e.g.: from a finder window on Mac OSX), thus allowing terminal-impaired users to restore their board if they soft-bricked it.
 
