@@ -1,14 +1,16 @@
-While the [[browser-based IDE|Building Bela projects with the IDE]] is the recommended method to run your code on Bela, you can alternatively use the available shell scripts in order to interact with the board.
+While the [[browser-based IDE|Building Bela projects with the IDE]] is the recommended method to run your code on Bela, you can alternatively use the available shell scripts in order to interact with the board via the command line (cli).
 These scripts allow to access all the functions provided by the IDE and also a few extra ones.
 
-**Why would I want to use the shell scripts and why should I keep reading this lengthy page?**  
-(If any of the below applies, then keep reading)
-* you want to use the Heavy compiler for PureData patches
-* you want to use your favourite text editor instead of the one built into the IDE
-* you want to improve your confidence with the terminal
-* you want to be more efficient
-* you want to automatize the building process (e.g.: re-compile when a file changes).
-* you are a plain nerd
+**Why would I want to use shell scripts and why should I keep reading this lengthy page?**  
+
+The shell scripts are needed/help to
+
+* use the Heavy compiler for PureData patches,
+* use your favourite text editor instead of the one built into the IDE,
+* improve your confidence with the terminal,
+* be more efficient,
+* automatize the building process (e.g.: re-compile when a file changes).
+* beeing a plain nerd
 
 **What do I need?**
 
@@ -16,8 +18,8 @@ These scripts allow to access all the functions provided by the IDE and also a f
 
 **What is a _terminal emulator_?**
 
-The answer is [[too long|http://www.linusakesson.net/programming/tty/]].
-Suffices to say: if you are on Mac or Linux you are ok, just "open a terminal". On Mac it will be spotlight, type terminal, hit enter. If you are on Linux, then you are not reading this paragraph anyhow.
+The answer is [[too long|http://www.linusakesson.net/programming/tty/]] for this text.
+Suffices to say: if you are on Mac or Linux you are ok, just "open a terminal". On Mac invoke spotlight (`cmd-<space>`), type `terminal`, and hit `<enter>`. If you are on Linux, then you are not reading this paragraph anyhow.
 
 If you are on **Windows** then you are in trouble, despite Satya is actively [[trying to help you|https://www.linux.com/news/bash-windows-what-does-it-mean]]. So, unless you are on Windows 10 Anniversary Update, you will need to install a terminal emulator and a toolkit that allows you to use ssh and some other basic shell tools. 
 The shell scripts in this project have been tested with [[mingw|http://sourceforge.net/projects/mingw/]]. Other options are `cygwin` or Windows 10 Anniversary Update's `bash`. If you decide to install `mingw`, make sure you select the optional component `rsync` with it. Useful note, in case you need to paste code into the `mingw` terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
@@ -54,7 +56,8 @@ The scripts have been tailored for use with the `bash` shell (though they are mo
 There is a configuration file, `.bela_common` that contains the default values for username and IP address of the board, Bela path and to board and many other parameters and utility functions. Read about [how to change default values in scripts](#default-values-in-scripts) if your system is not using the most common configuration.
 
 Extended documentation for each script can be accessed from the command line by invoking the script with the `--help` option, for instance 
-```
+
+```sh
 $ ./stop_running.sh --help
 Usage: stop_running.sh
 	This script stops the Bela program which is running on the
@@ -62,7 +65,8 @@ Usage: stop_running.sh
 ```
 
 As a last note, these scripts **should** be position-independent (as in: they can be run from any working directory, provided you give the appropriate path to the script), but if you get any error complaining about `.bela_common`, such as:
-```
+
+```sh
 bash: ./.bela_common: No such file or directory
 ```
 then try running the scripts from within the scripts/ folder itself and please [[raise an issue|https://github.com/BelaPlatform/Bela/issues/new]].  
@@ -100,34 +104,41 @@ press `y` followed by enter if you want to continue.
 ### Arguments:
 
 The default behaviour can be overridden with command line options as described below (this requires you to use a terminal).
+
+```txt
+-i arg : allows to set the username and IP address of the remote end (default: root@192.168.7.2)
+-b arg : allows to set the path to the Bela folder on the remote end. Use quotes if you use the \"~\" symbol (default: ~/Bela)
+--clean : removes all the files in the remote ~/Bela folder, INCLUDING any files you may have in the ~/Bela/projects/ subdirectory.
+-d : skips re-generating Doxygen documentation on the board.
+-n : do not update the IDE.
+--no-frills : skips some optional commands (e.g.: the IDE is not stopped/restarted).
+-y : does not prompt the user before deleting the remote files.
 ```
-    -i arg : allows to set the username and IP address of the remote end (default: root@192.168.7.2)
-    -b arg : allows to set the path to the Bela folder on the remote end. Use quotes if you use the \"~\" symbol (default: ~/Bela)
-    --clean : removes all the files in the remote ~/Bela folder, INCLUDING any files you may have in the ~/Bela/projects/ subdirectory.
-    -d : skips re-generating Doxygen documentation on the board.
-    -n : do not update the IDE.
-    --no-frills : skips some optional commands (e.g.: the IDE is not stopped/restarted).
-    -y : does not prompt the user before deleting the remote files.
-```
-### Examples:
+
+### Examples
+
 If your Bela board is configured with the default settings, e.g.: it is on IP address 192.168.7.2, you would simply run
-```
+
+```sh
 $ ./update-board
 ```
 or even just double click the file from the file browser window, if your system supports it.
 
 If your Bela board is not on the default IP address, but it is on, e.g.: 10.0.0.10, then you would run
-```bash
+
+```sh
 $ ./update_board -i root@10.0.0.10
 ```
 
 If you do not want to be prompted before deleting files on the board, you would run
-```bash
+
+```sh
 $ ./update_board -y
 ```
 
 If you are really trying to make a quick update of the core code only (e.g.: to copy over your local changes), you would probably do
-```bash
+
+```sh
 $ ./update_board -y -d -n
 ```
 so that the script:
@@ -137,57 +148,80 @@ so that the script:
 
 ## `build_project.sh`
 
-This script copies a directory of source files to the boar, compiles and runs it.
-The source directory should contain at least one .c, .cpp, .S or .pd file.
-The first time you run this after running `update_board` the build will take over a minute. Successive builds will be much faster.
+This script copies a directory of source files to the board, compiles and runs it.
+The source directory should contain at least one `.c`, `.cpp`, `.S`, `.pd`, or `_main.scd` file.
+The first time you run `update_board` after `update_board`, it will take over a minute. Successive runs will be much faster.
 
-### Examples:
+### Examples
 Compile and run the basics/print example:
-```
+
+```sh
 $ ./build_project.sh ../examples/01-Basics/print/
 ```
 
 Compile and run your project stored in `~/Desktop/myBelaProjects/testProject` in the background (`-b`) and refresh it every time a file in the source folder changes (`--watch`):
-```
+
+```sh
 $ ./build_project.sh ~/Desktop/myBelaProjects/testProject -b --watch
 ```
 
 For more info see [Run modes](#run-modes), [Project naming](#project-naming), [Passing command line options](#passing-command-line-options), [Passing options to `make`](#passing-options-to-make).
 
 For a full list of the available options, run: 
-```
+
+
+```sh
 $ ./build_project.sh --help
 ```
-## `build_pd_heavy.pd`
 
-This program compiles a PureData patch using the online Heavy Audio Tools compiler. Before using this script for the first time you need to go through the preparation steps detailed in [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
+## `build_pd_heavy.sh`
 
-Also, using this script requires a working internet connection.
+This script compiles a PureData patch using the online Heavy Audio Tools compiler. Before using this script for the first time you need to go through the preparation steps detailed in [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
 
-### Examples:
+Also, this script requires an internet connection on your desktop.
+
+### Examples
+
 Build a Pd project from the examples folders:
-```
+
+
+```sh
 $ ./build_pd_heavy.sh ../examples/08-PureData/basicAnalogIn
 ```
-this will generate a long log and may take up to a minute to run (especially the first time you create a new project.
+
+This generates a long log output and may take up to a minute to run (especially the first time you create a new project).
 
 Build a Pd project against the latest revision of heavy (`-r dev`)  and run it with a block size of 64 (`-c "-p 64"`):
-```
+
+```sh
 $ ./build_pd_heavy.sh ../examples/terminal-only/vangelisiser/ -r dev -c "-p 64"
 ```
-For more info see [Run modes](#run-modes), [Project naming](#project-naming),  [Passing command line options](#passing-command-line-options), [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
+
+For more info see 
+
++ [Run modes](#run-modes), 
++ [Project naming](#project-naming),  
++ [Passing command line options](#passing-command-line-options), and
++ [[ PureData and Heavy | Running Puredata patches on Bela#heavy ]].
+
 For a full list of the available options, run:
-```
+
+```sh
 $ ./build_pd_project.sh --help
 ```
 
 ## `run_project.sh`
 
-This script runs a Bela project that is already on the board. To know what projects are already on the board, run it without any argument.
+This script runs a Bela project that is already installed to the board. To know what projects are already on the board, run it without any argument.
+
+```sh
+$ ./run_project.sh # list all installed projects
+```
 
 For more info see [Run modes](#run-modes), [Project naming](#project-naming),  [Passing command line options](#passing-command-line-options).
 For a full list of the available options, run:
-```
+
+```sh
 $ ./run_project.sh --help
 ```
 
@@ -204,7 +238,8 @@ This script enables or disables running a Bela project when the board starts up.
 
 For more info see [Project naming](#project-naming), [Passing command line options](#passing-command-line-options),.
 For a full list of the available options, run:
-```
+
+```sh
 $ ./set_project.sh --help
 ```
 
@@ -220,17 +255,20 @@ This program controls the Bela IDE.
 
 ### Examples
 To start or restart the IDE run:
-```
+
+```sh
 $ ./ide.sh start
 ```
 To stop the IDE run:
-```
+
+```sh
 $ ./ide.sh stop
 ```
 
 For more info see [[Bela IDE]].
 For a full list of the available options, run:
-```
+
+```sh
 $ ./ide.sh --help
 ```
 
@@ -255,38 +293,44 @@ When running in the background, you _do not_ see the values printed by your prog
 
 When you build a project using `build_project.sh` or `build_pd_heavy.pd` the folder content will be copied to the board in `~/Bela/projects/projectname`, where `projectname` is, by default, the name of the folder that is passed to the build script.
 For instance, if you run:
-```
+
+```sh
 $ ./build_project.sh ~/Desktop/myBelaProjects/testProject
 ```
 this will store the project's files and binary on Bela in `~/Bela/projects/testProject`. If a folder already exists at the destination, you will be prompted for confirmation.
 
 You can override this default behaviour passing a `-p projectname` to the build script. For instance:
-```
+
+```sh
 $ ./build_pd_heavy.sh ../examples/08-PureData/basicAnalogIn -p theremin
 ```
 Please do not use spaces in your project names or paths (we are not ready for it yet).
 
 You will need to know the name with which your project is stored on the board when you want to act on it using the `run_project.sh` and `set_startup.sh` scripts.
 
-## Passing options to `make`
+## Passing options to `make`
 
 You can pass options to `make` from the `build_project.sh` and `build_pd_heavy.sh` scripts.
 These options are passed to `make` before the run target.
 Use the `-m` flag for this, followed by the actual 
 
-### Examples:
-```
+### Examples
+
+
+```sh
 $ ./build_pd_heavy.sh  ../examples/08-PureData/basicAnalogIn -m projectclean
 ```
 will clean the basicAnalogIn project on the board before building it. See [here](Date on the BeagleBone) why you may want to do this.
 
-```
+
+```sh
 $ ./build_project.sh  ../examples/03-Analog/analog-input/ -m COMPILER=gcc
 ```
 This tells `make` to use `gcc` as the compiler for C and C++ files. This may be useful if you want to benchmark your program with different compilers (default compiler is `clang`).
 
 If you want to pass multiple options, make sure you enclose them in quotes, e.g.:
-```
+
+```sh
 $ ./build_project.sh  ../examples/03-Analog/analog-input/ -m 'COMPILER=gcc CPPFLAGS="-g0 -O0" AT='
 ```
 
@@ -296,7 +340,8 @@ To learn more about the options you can pass to `make`, read [[ the Bela makefil
 
 You can pass command line options to the program that is executed when using the `build_project.sh`, `build_pd_heavy.sh`, `run_project.sh`, `set_startup.sh` scripts using the `-c` option . Any program will respond to the arguments listed [here](Bela command line arguments) but specific programs can respond to additional arguments.
 
-### Examples:
+### Examples
+
 
 To build the project `../projects/myproject` and run it with a blocksize of 64 samples per block, run:
 ```
@@ -327,7 +372,7 @@ to open the file in read-only mode. The first lines in the file set the default 
 which, in shell syntax, means:
 if (`[`) the variable `$BBB_HOSTNAME` is empty (`-z`), then (`&&`) assign to the variable `BBB_HOSTNAME` the value of `192.168.7.2`.
 
-### Changing defaults
+### Changing defaults
 
 Sometimes a Bela board is configured differently from the default values. For instance, you may be connecting to it over wifi or an ethernet connection, in which case the IP address of the board may be different from `192.168.7.2`.
 
