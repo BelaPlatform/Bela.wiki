@@ -6,9 +6,13 @@ The Bela audio expander capelet does not use any additional pins from `P8` or `P
 
 The pin diagram for the I/O and power is available on the on-board IDE and online [here](http://bela.io/belaDiagram/).
 
-An up-to-date list of the pins an pinmuxer settings can be found in the device trees and overlays in https://github.com/BelaPlatform/Bela/tree/master/resources.
+An up-to-date list of the pins an pinmuxer settings can be found in the [Bela device trees and overlays](https://github.com/BelaPlatform/Bela/tree/master/resources).
 
-Below is a summary:
+The reference pin diagram for the Beaglebone Black headers can be found here: [P8](
+https://github.com/derekmolloy/boneDeviceTree/blob/master/docs/BeagleboneBlackP8HeaderTable.pdf) and [P9](https://github.com/derekmolloy/boneDeviceTree/blob/master/docs/BeagleboneBlackP8HeaderTable.pdf).
+
+
+Below is a summary of the pins used on Bela:
 
 # Bela cape
 
