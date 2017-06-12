@@ -34,10 +34,12 @@ If you got to this point, downloaded the Bela source code, and (if on Windows) i
 
 A number of shell scripts are available in the `scripts/` folder that allow you to edit your project files on the host machine, copy them over to the BBB and have your project built on the BBB without the need to install any tools on your host. 
 
-## General considerations
+## General considerations
 
 These are the scripts contained in the `scripts/` folder:
-`build_pd_heavy.sh
+
+```
+build_pd_heavy.sh
 build_project.sh
 connect_to_project.sh
 halt_board.sh
@@ -46,7 +48,8 @@ run_project.sh
 set_startup.sh
 setup_ssh.sh
 stop_running.sh
-update_board`
+update_board
+```
 
 The scripts have been tailored for use with the `bash` shell (though they are mostly compatible with `sh` as well).
 There is a configuration file, `.bela_common` that contains the default values for username and IP address of the board, Bela path and to board and many other parameters and utility functions. Read about [how to change default values in scripts](#default-values-in-scripts) if your system is not using the most common configuration.
