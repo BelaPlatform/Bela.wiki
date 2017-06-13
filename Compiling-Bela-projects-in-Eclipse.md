@@ -1,4 +1,4 @@
-**NOTE: the instructions below are not accurate and may not work out of the box for you.**
+**NOTE: the instructions below are not up to date and may not work out of the box for you.**
 **Please refer to this [forum post](https://forum.bela.io/d/251-trying-to-compile-bela-projects-in-eclipse-not-working/9) for further help until this page gets fixed.**
 **Contributions back to this page are welcome: any GitHub user can edit the wiki.**
 
@@ -42,7 +42,7 @@ and the following line is in your Eclipse project's libraries search path
 
 ### On a 64bit MacOS X
 
-* You can get the arm cross-compiler toolchain from here http://www.welzels.de/blog/projekte/arm-cross-toolchain/, which will place the binaries into your /usr/local/linaro/arm-linux-gnueabihf/bin/ folder
+* You can get the arm cross-compiler toolchain from [here](http://bela.io/downloads/gcc-linaro-arm-linux-gnueabihf-2014.04_mac.pkg), which will place the binaries into your /usr/local/linaro/arm-linux-gnueabihf/bin/ folder
 * xenomai libraries and include files are already on the BBB's SD card. You can copy them over to your machine as follows:
 ```
 cd ~ &&\
