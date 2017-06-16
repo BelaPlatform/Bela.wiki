@@ -17,7 +17,7 @@ Bela also provides you with many ways of connecting with the physical world:
 * Digital channels: 16x digital GPIO at 44.1kHz or 88.2kHz
 * Analogue I/O is also software configurable to give 4 channels at 44.1kHz or 2 channels at 88.1kHz
 
-You can also use ethernet, USB (including MIDI), SD card storage and other features of the BeagleBone Black. [link to specific example projects].
+You can also use ethernet, USB (including MIDI), SD card storage and other features of the BeagleBone Black. See, e.g.: the [loggingSensors](https://github.com/BelaPlatform/Bela/tree/master/examples/07-DataLogging/logging-sensors) example, the various [sample-...](https://github.com/BelaPlatform/Bela/tree/master/examples/04-Audio) examples, [MIDI](https://github.com/BelaPlatform/Bela/tree/master/examples/05-Communication/MIDI) and [OSC](https://github.com/BelaPlatform/Bela/tree/master/examples/05-Communication/OSC).
 
 ## Voltage levels
 
