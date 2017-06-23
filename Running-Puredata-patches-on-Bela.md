@@ -33,7 +33,7 @@ In both cases, you need to have a file called `_main.pd` in your project folder,
 
 * Bela's digital inputs and outputs can be addressed from pd. They can either be received as messages at message rate or as signals. Unlike analog channels, each digital pin can function as an input or an output - this needs to be set explicitly from within the patch.
 
-* Before using digital I/O the pins need to be initialised by sending messages to the `bela_setDigital` receiver.
+* Before using digital I/O the pins need to be initialised by sending messages to the `bela_setDigital @hv_param` receiver.
 
 * To set a pin to be an input or output at message rate the following message needs to be passed to the receiver: `[PINMODE PIN#(`, where `PINMODE` is `in` for input or `out` for output. The pin numbers `PIN#` range from 11-26, where 11 refers to digital pin 0 and 26 refers to digital pin 15. The reason for this numbering scheme is to retain consistency with the `[adc~]` and `[dac~]` numberings used. To set a pin to be received or written to at audio rate a tilde (~) is added as a third component of the message. To disable a pin the message `[disable PIN#(` can be sent to the receiver. See the following screenshot for example usage:
 
