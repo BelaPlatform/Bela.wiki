@@ -119,28 +119,28 @@ pip install request
 
   * Create a new patch and call it **bela** _(N.B. compiling won't work if you use a different name)_
 
+  * go to https://enzienaudio.com/getmytokens/ and create a new token. This will be used for authentication and will be requested upon first usage of the Heavy services.
+
 * Compile your first project
 
-  * Make sure the Beaglebone is plugged in to laptop and open a terminal window:*
+  * Make sure the Beaglebone is plugged in and open a terminal window:*
 
   * Navigate to the _scripts_ folder `cd /path/to/Bela/scripts`
 
-  * If running for the first time, make sure you update your board to the latest revision of Bela by executing: `./update_board`
+  * If running for the first time, make sure you update your board to the same revision of Bela that you downloaded by executing: `./update_board`
 
   * `./build_pd_heavy.sh ../examples/08-PureData/hello-world/`
-This script compiles your project, uploads it to the Beaglebone and starts it. More details can be found [here](Interact with Bela using the Bela scripts#build_pd_heavypd)
+This script compiles your project, uploads it to the Beaglebone and starts it. More details can be found [here](Interact with Bela using the Bela scripts#build_pd_heavypd). Note: as mentioned above, the first time you run this you will need a user token you can obtain [here](https://enzienaudio.com/getmytokens/).
 
-* Create a new pd project*
-
-  * Create a new folder inside the /pd directory
-
-  * The pd patch must exist in its own folder and be named *_main.pd*. You can use abstractions if you like.
+* Create a new pd project
+  
+  * create folder with at least a file `_main.pd`: this is the entry point of your patch. You can then use abstractions if you like.
 
 ### Important notes
 
 * Make sure you aren't using any unsupported objects. For a full list of objects go to https://enzienaudio.com/docs/pdobjects.html
 
-* The Pd patch must exist in its own folder and be named *_main.pd*. You can use abstractions if you like.
+* The Pd patch must exist in its own folder and be named *_main.pd*.
 
 * See the example pd patches for more information.
 
