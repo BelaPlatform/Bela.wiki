@@ -102,7 +102,7 @@ if the above does not work, try this:
 ```
 curl "https://bootstrap.pypa.io/get-pip.py" -o "get-pip.py"
 sudo python get-pip.py #install pip packet manager for python
-pip install request
+sudo pip install request
 ```
 
 * Download the project archive from https://github.com/BelaPlatform/Bela/archive/master.zip
