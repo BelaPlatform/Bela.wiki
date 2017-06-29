@@ -96,7 +96,7 @@ Follow the following steps to get everything up and running on your computer to 
   * Install the most up-to-date version of the *requests* python package (version 2.7.0). You can get it from http://docs.python-requests.org/en/latest/user/install/
      or typing the following in a terminal window (make sure it is not currently installed):
 
-`curl -OL https://github.com/kennethreitz/requests/zipball/master && unzip master && cd kenneth* && sudo python setup.py install`
+`curl -OL https://github.com/kennethreitz/requests/zipball/master && unzip master && cd requests* && sudo python setup.py install`
 
 if the above does not work, try this:
 ```
