@@ -30,7 +30,7 @@ This is a contrast to Arduino and similar environments. For example, calling `an
 
 ### Understanding the "frame" argument
 
-All the I/O functions in Bela (`digitalRead()`, `analogWrite()`, etc.) take an argument for which frame to read or write the I/O pin. The frame indicates exactly what time the read/write should take place. The number of frames in any given call to `render()` depends on the Bela buffer size (which can be changed with the `- p` command line argument). By default, the buffer size is 8 analog frames or 16 audio frames. Valid frame numbers will range from 0 to `(context->analogFrames - 1)` for analog, `(context->digitalFrames - 1)` for digital and `(context->audioFrames - 1)` for audio.
+All the I/O functions in Bela (`digitalRead()`, `analogWrite()`, etc.) take an argument for which frame to read or write the I/O pin. The frame indicates exactly what time the read/write should take place. The number of frames in any given call to `render()` depends on the Bela buffer size (which can be changed on the settings menu in the IDE or with the `- p` command line argument). By default, the buffer size is 8 analog frames or 16 audio frames. Valid frame numbers will range from 0 to `(context->analogFrames - 1)` for analog, `(context->digitalFrames - 1)` for digital and `(context->audioFrames - 1)` for audio.
 
 Remember when calling `analogWrite()` or `digitalWrite()` that the value will not be updated immediately upon returning from the function. Instead, the output will be buffered and will change when the designated frame arrives.
 
