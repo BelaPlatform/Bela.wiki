@@ -23,9 +23,11 @@ There are two main ways of building projects with Bela:
 
 * [[ Running Puredata patches on Bela]] (recommended)
 
+* [[ Interact with Bela using the Bela scripts ]] (for power users)
+
 Plus a handful of more experimental ways for the adventurous:
 
-* [[ Interact with Bela using the Bela scripts ]] (for power users)
+* [[ Puredata and C++ ]]
 
 * [[ Compiling Bela projects in Eclipse]]
 
