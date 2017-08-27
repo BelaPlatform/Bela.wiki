@@ -10,4 +10,5 @@ You are welcome to contribute to this repository. If you decide to, please follo
 ````
 * space between comment symbol and beginning of text: `// Like this`
 * comments aligned to same indentation as the code
+* `#ifdef` at the beginning of line, except when you have nested indentation.
 * documentation in the .h files using Doxygen syntax
