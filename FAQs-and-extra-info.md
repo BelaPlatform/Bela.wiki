@@ -8,9 +8,7 @@
 
 * [[ Timing and IO in Bela ]]
 
-* [[ Wiring instructions]]
-
-* [[ Command-line arguments ]]
+* [[ Bela command line arguments ]]
 
 * [[ Nerdy notes ]]
 
