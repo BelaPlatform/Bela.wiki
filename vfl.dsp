@@ -1,81 +1,75 @@
-process = vgroup("Flute",environment{declare name "Flute";
+declare name "flute";
 declare description "Nonlinear WaveGuide Flute";
 declare author "Romain Michon (rmichon@ccrma.stanford.edu)";
 declare copyright "Romain Michon";
 declare version "1.0";
 declare licence "STK-4.3"; // Synthesis Tool Kit 4.3 (MIT style license);
-declare description "A simple flute based on Smith algorythm: https://ccrma.stanford.edu/~jos/pasp/Flutes_Recorders_Pipe_Organs.html";
+declare description "A simple flute based on Smith algorythm: https://ccrma.stanford.edu/~jos/pasp/Flutes_Recorders_Pipe_Organs.html"; 
 
-//Modifications GRAME July 2015
-
-/* =========== DESCRITPION ===========
-
-- Flute
-- Turn ON flute (0=OFF, 1=ON)
-- Head = High frequencies/ Reverberation/ Silence
-- Bottom = Low frequencies
-- Left = No vibrato
-- Right = Fast vibrato
-- Front = Full sound
-- Back = Breathy sound
-
-*/
-
-import("music.lib");
-import("instrument.lib");
-import("effect.lib");
-
-//==================== INSTRUMENT =======================
-
-flute = (_ <: (flow + *(feedBack1) : embouchureDelay: poly) + *(feedBack2) : reflexionFilter)~(boreDelay) : NLFM : *(env2)*gain;
-
-process = flute  <:instrReverbFlute;
+import("instruments.lib");
 
 //==================== GUI SPECIFICATION ================
 
-freq = hslider("[1]Frequency[BELA:ANALOG_0]", 440,460,1500,1):smooth(0.999);
-pressure = hslider("[2]Pressure[style:knob][BELA:ANALOG_4]", 0.96, 0.2, 2.0, 0.01):smooth(0.999):min(0.99):max(0.2);
-breathAmp = hslider("[3]Breath Noise[style:knob][acc:2 0 -10 0 10]", 0.02, 0.01, 0.2, 0.01):smooth(0.999):min(0.2):max(0.01);
+freq = nentry("h:Basic_Parameters/freq [1][unit:Hz] [tooltip:Tone frequency][BELA:ANALOG_0]",440,20,20000,1);
+gain = nentry("h:Basic_Parameters/gain [1][tooltip:Gain (value between 0 and 1)]",1,0,1,0.01);
+gate = button("h:Basic_Parameters/gate [1][tooltip:noteOn = 1, noteOff = 0][BELA:DIGITAL_0]") : int;
 
-gate = hslider("[0]ON/OFF (ASR Envelope)[BELA:DIGITAL_0]",0,0,1,1);
-vibratoFreq = hslider("[4]Vibrato Freq (Vibrato Envelope)[style:knob][unit:Hz][acc:0 0 -10 0 10]", 4,0.5,8,0.1);
-env1Attack = 0.1;//hslider("h:Parameters/Press_Env_Attack[unit:s][style:knob][acc:1 1 -10 0 10][tooltip:Pressure envelope attack duration]",0.05,0.05,0.2,0.01);
+pressure = hslider("h:Physical_and_Nonlinearity/v:Physical_Parameters/Pressure 
+[2][tooltip:Breath pressure (value bewteen 0 and 1)][BELA:ANALOG_4]",0.9,0,1.5,0.01) : si.smoo;
+breathAmp = hslider("h:Physical_and_Nonlinearity/v:Physical_Parameters/Noise Gain 
+[2][tooltip:Breath noise gain (value between 0 and 1)]",0.1,0,1,0.01)/10;
 
+typeModulation = nentry("h:Physical_and_Nonlinearity/v:Nonlinear_Filter_Parameters/Modulation_Type 
+[3][tooltip: 0=theta is modulated by the incoming signal; 1=theta is modulated by the averaged incoming signal;
+2=theta is modulated by the squared incoming signal; 3=theta is modulated by a sine wave of frequency freqMod;
+4=theta is modulated by a sine wave of frequency freq;]",0,0,4,1);
+nonLinearity = hslider("h:Physical_and_Nonlinearity/v:Nonlinear_Filter_Parameters/Nonlinearity 
+[3][tooltip:Nonlinearity factor (value between 0 and 1)]",0,0,1,0.01);
+frequencyMod = hslider("h:Physical_and_Nonlinearity/v:Nonlinear_Filter_Parameters/Modulation_Frequency 
+[3][unit:Hz][tooltip:Frequency of the sine wave for the modulation of theta (works if Modulation Type=3)]",220,20,1000,0.1);
+nonLinAttack = hslider("h:Physical_and_Nonlinearity/v:Nonlinear_Filter_Parameters/Nonlinearity Attack
+[3][unit:s][Attack duration of the nonlinearity]",0.1,0,2,0.01);
 
+vibratoFreq = hslider("h:Envelopes_and_Vibrato/v:Vibrato_Parameters/Vibrato_Freq 
+[4][unit:Hz]",5,1,15,0.1);
+vibratoGain = hslider("h:Envelopes_and_Vibrato/v:Vibrato_Parameters/Vibrato_Gain
+[4][tooltip:A value between 0 and 1]",0.1,0,1,0.01);
+vibratoBegin = hslider("h:Envelopes_and_Vibrato/v:Vibrato_Parameters/Vibrato_Begin
+[4][unit:s][tooltip:Vibrato silence duration before attack]",0.1,0,2,0.01);
+vibratoAttack = hslider("h:Envelopes_and_Vibrato/v:Vibrato_Parameters/Vibrato_Attack 
+[4][unit:s][tooltip:Vibrato attack duration]",0.5,0,2,0.01);
+vibratoRelease = hslider("h:Envelopes_and_Vibrato/v:Vibrato_Parameters/Vibrato_Release 
+[4][unit:s][tooltip:Vibrato release duration]",0.2,0,2,0.01);
 
-//-------------------- Non-Variable Parameters -----------
+pressureEnvelope = checkbox("h:Envelopes_and_Vibrato/v:Pressure_Envelope_Parameters/Pressure_Env 
+[5][unit:s][tooltip:Activate Pressure envelope]") : int;
+env1Attack = hslider("h:Envelopes_and_Vibrato/v:Pressure_Envelope_Parameters/Press_Env_Attack 
+[5][unit:s][tooltip:Pressure envelope attack duration]",0.05,0,2,0.01);
+env1Decay = hslider("h:Envelopes_and_Vibrato/v:Pressure_Envelope_Parameters/Press_Env_Decay 
+[5][unit:s][tooltip:Pressure envelope decay duration]",0.2,0,2,0.01);
+env1Release = hslider("h:Envelopes_and_Vibrato/v:Pressure_Envelope_Parameters/Press_Env_Release 
+[5][unit:s][tooltip:Pressure envelope release duration]",1,0,2,0.01);
 
-gain = 1;
-typeModulation = 0;
-nonLinearity = 0;
-frequencyMod = 220;
-nonLinAttack = 0.1;
-vibratoGain = 0.05;
-vibratoBegin = 0.1;
-vibratoAttack = 0.5;
-vibratoRelease = 0.2;
-pressureEnvelope = 0;
-env1Decay = 0.2;
-env2Attack = 0.1;
-env2Release = 0.1;
-env1Release = 0.5;
-
+env2Attack = hslider("h:Envelopes_and_Vibrato/v:Global_Envelope_Parameters/Glob_Env_Attack 
+[6][unit:s][tooltip:Global envelope attack duration]",0.1,0,2,0.01);
+env2Release = hslider("h:Envelopes_and_Vibrato/v:Global_Envelope_Parameters/Glob_Env_Release 
+[6][unit:s][tooltip:Global envelope release duration]",0.1,0,2,0.01);
 
 //==================== SIGNAL PROCESSING ================
 
 //----------------------- Nonlinear filter ----------------------------
-//nonlinearities are created by the nonlinear passive allpass ladder filter declared in filter.lib
+//nonlinearities are created by the nonlinear passive allpass ladder filter declared in miscfilter.lib
 
 //nonlinear filter order
-nlfOrder = 6;
+nlfOrder = 6; 
 
-//attack - sustain - release envelope for nonlinearity (declared in instrument.lib)
-envelopeMod = asr(nonLinAttack,100,0.1,gate);
+//attack - sustain - release envelope for nonlinearity (declared in instruments.lib)
+envelopeMod = en.asr(nonLinAttack,100,0.1,gate);
 
-//nonLinearModultor is declared in instrument.lib, it adapts allpassnn from filter.lib
+//nonLinearModultor is declared in instruments.lib, it adapts allpassnn from miscfilter.lib 
 //for using it with waveguide instruments
-NLFM =  nonLinearModulator((nonLinearity : smooth(0.999)),envelopeMod,freq,
-     typeModulation,(frequencyMod : smooth(0.999)),nlfOrder);
+NLFM =  nonLinearModulator((nonLinearity : si.smoo),envelopeMod,freq,
+     typeModulation,(frequencyMod : si.smoo),nlfOrder);
 
 //----------------------- Synthesis parameters computing and functions declaration ----------------------------
 
@@ -84,47 +78,39 @@ feedBack1 = 0.4;
 feedBack2 = 0.4;
 
 //Delay Lines
-embouchureDelayLength = (SR/freq)/2-2;
-boreDelayLength = SR/freq-2;
-embouchureDelay = fdelay(4096,embouchureDelayLength);
-boreDelay = fdelay(4096,boreDelayLength);
+embouchureDelayLength = (ma.SR/freq)/2-2;
+boreDelayLength = ma.SR/freq-2;
+embouchureDelay = de.fdelay(4096,embouchureDelayLength);
+boreDelay = de.fdelay(4096,boreDelayLength);
 
 //Polinomial
 poly = _ <: _ - _*_*_;
 
-//jet filter is a lowwpass filter (declared in filter.lib)
-reflexionFilter = lowpass(1,2000);
+//jet filter is a lowpass filter (declared in miscfilter.lib)
+reflexionFilter = fi.lowpass(1,2000);
 
+//stereoizer is declared in instruments.lib and implement a stereo spacialisation in function of 
+//the frequency period in number of samples 
+stereo = stereoizer(ma.SR/freq);
 
 //----------------------- Algorithm implementation ----------------------------
 
 //Pressure envelope
-env1 = adsr(env1Attack,env1Decay,90,env1Release,(gate | pressureEnvelope))*pressure*1.1;
+env1 = en.adsr(env1Attack,env1Decay,90,env1Release,(gate | pressureEnvelope))*pressure*1.1; 
 
 //Global envelope
-env2 = asr(env2Attack,100,env2Release,gate)*0.5;
+env2 = en.asr(env2Attack,100,env2Release,gate)*0.5;
 
 //Vibrato Envelope
-vibratoEnvelope = envVibrato(vibratoBegin,vibratoAttack,100,vibratoRelease,gate)*vibratoGain;
+vibratoEnvelope = envVibrato(vibratoBegin,vibratoAttack,100,vibratoRelease,gate)*vibratoGain; 
 
-vibrato = osc(vibratoFreq)*vibratoEnvelope;
+vibrato = os.osc(vibratoFreq)*vibratoEnvelope;
 
-breath = noise*env1;
+breath = no.noise*env1;
 
 flow = env1 + breath*breathAmp + vibrato;
 
-//------------------------ InstrReverb ----------------------------------------
+//instrReverb is declared in instruments.lib
+process = (_ <: (flow + *(feedBack1) : embouchureDelay : poly) + *(feedBack2) : reflexionFilter)~(boreDelay : NLFM) : *(env2)*gain : 
+stereo : instrReverb;
 
-instrReverbFlute = _,_ <: *(reverbGain),*(reverbGain),*(1 - reverbGain),*(1 - reverbGain) :
-zita_rev1_stereo(rdel,f1,f2,t60dc,t60m,fsmax),_,_ <: _,!,_,!,!,_,!,_ : +,+
-       with{
-       reverbGain = hslider("h:[5]Reverb/[1]Reverberation Volume (InstrReverb)[style:knob][acc:1 0 -30 0 13]", 0.2,0.05,1,0.01) : smooth(0.999):min(1):max(0.05);
-       roomSize = hslider("h:[5]Reverb/[2]Reverberation Room Size (InstrReverb)[style:knob][acc:1 0 -30 0 13]", 0.72,0.05,1.7,0.01):min(1.7):max(0.05);
-       rdel = 20;
-       f1 = 200;
-       f2 = 6000;
-       t60dc = roomSize*3;
-       t60m = roomSize*2;
-       fsmax = 48000;
-       };
-}.process);
