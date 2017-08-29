@@ -1,6 +1,8 @@
 ### [[FAQs and extra info]]
 
-* [[ Flashing or backing up your SD card ]]
+* [[ Manage your SD card ]] Flash/back up your SD card
+
+* [[ Pins used by the Bela cape ]]
 
 * [[ Running Bela projects automatically on boot ]]
 
