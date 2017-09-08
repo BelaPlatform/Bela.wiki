@@ -1,5 +1,5 @@
 The BeagleBone provides two expander headers: [P8](
-https://github.com/derekmolloy/boneDeviceTree/blob/master/docs/BeagleboneBlackP8HeaderTable.pdf) and [P9](https://github.com/derekmolloy/boneDeviceTree/blob/master/docs/BeagleboneBlackP8HeaderTable.pdf).
+BeagleboneBlackBelaP8HeaderTable.pdf) and [P9](BeagleboneBlackBelaP9HeaderTable.pdf).
 
 The Bela cape uses pin `24` on header `P8` and pins `10-15-17-18-19-20-21-22-23-24-25-26-28-29-30-31` on header `P9`, plus power and ground.
 Additionally, a number of pins are used for the digital I/O: pins `7-8-9-10-11-12-15-16-18-27-28-29-30` on header `P8` and pins `12-14-16` on `P9`. These can be disabled in software if they are needed for other uses.
