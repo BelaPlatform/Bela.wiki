@@ -1,6 +1,6 @@
 # Getting started
 
-* Update the SuperCollider code on your Bela board with the latest version (available [here](https://github.com/giuliomoro/supercollider/releases/)). Note: Bela image v0.2.0c ships with SuperCollider 3.9dev-Bela-build_20170805.
+* Update the SuperCollider code on your Bela board with the latest version (available [here](https://github.com/giuliomoro/supercollider/releases/)). Note: Bela image v0.2.0c or higher ships with SuperCollider 3.9dev-Bela-build_20170805.
 
 * Get the code from the `bela_hackery_v02` branch over at [https://github.com/sensestage/supercollider/](https://github.com/sensestage/supercollider/)
     + as we work on improving SuperCollider on Bela, occasionally we may change the branch. We will make sure that the current stable branch for bela is always the default one at [https://github.com/sensestage/supercollider/](https://github.com/sensestage/supercollider/)
