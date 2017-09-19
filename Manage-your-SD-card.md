@@ -290,6 +290,7 @@ The  `p1` partitions are about 3.5G large by default and will contain most files
 Typically you may want to access the "big" partition on the other device, that is `/dev/mmcblk1p1`.
 In order to access those files you need to `mount` it somewhere in your filesystem. For instance, let's mount it in `/root/other/`:
 
+(run these commands after you `ssh` into the BBB from a terminal, or directly in the console at the bottom of the IDE)
 1. create the destination folder if it does not exist:  
 `mkdir -p /root/other`
 2. mount the partition:  
