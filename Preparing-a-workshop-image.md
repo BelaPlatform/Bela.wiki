@@ -4,6 +4,8 @@ Prepare it:
 * run `ssh root@192.168.7.2 make -C Bela lib`
 * `zip -r workshop.zip resources scripts examples`
 * copy the `workshop.zip` to BELABOOT
+* safely eject BELABOOT from the host
+* gracefully shutdown the board (e.g.: hold press the Bela button)
 * clone the SD card
 
 Test it out / use it:
