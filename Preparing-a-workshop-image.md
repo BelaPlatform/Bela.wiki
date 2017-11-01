@@ -9,7 +9,7 @@ Prepare it:
 * clone the SD card
 
 Test it out / use it:
-* open the IDE page (refresh it if it was already open)
+* open the IDE page (IMPORTANT: refresh it if it was already open)
 * copy `workshop.zip` to your computer
 * unzip it
 * navigate to `scripts/` and double click on `workshop_watcher`. Leave the terminal window open.
