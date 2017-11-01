@@ -2,6 +2,7 @@ Prepare it:
 * get your preferred `workshop` branch (e.g.: `topic/xenomai-3-topic`)
 * run `scripts/update_board`
 * run `ssh root@192.168.7.2 make -C Bela lib`
+* run `ldconfig` in the IDE
 * `zip -r workshop.zip resources scripts examples`
 * copy the `workshop.zip` to BELABOOT
 * safely eject BELABOOT from the host
