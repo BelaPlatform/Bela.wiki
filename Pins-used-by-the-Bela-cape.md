@@ -76,7 +76,7 @@ Uses both McASP channel 0 and I2C bus 2
 "P8.30", 0xec 0x27 /* MODE7 | INPUT | GPIO */
 ```
 
-## I2C1 header (unused)
+## I2C1 header (broken out to the molex connector on the Bela cape but unused)
 
 ```
 "P9.26", 0x180 0x73 /* i2c1_sda, MODE3 | INPUT_PULLUP | SLEWCTRL_SLOW */
