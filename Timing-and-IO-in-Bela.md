@@ -16,15 +16,15 @@ Every Bela project must declare three functions: `setup()`, `render()` and `clea
 
 All audio processing, as well as all analog and digital I/O, should be handled from `render()`. Every call to `render()` represents a small slice of time:
 
-(image to go here)
+![I/O Frames](https://github.com/BelaPlatform/bela/wiki/Images/CORE/io_frames.png)
 
-On Bela, analog and digital I/Os are sampled at a constant rate, _regardless of whether you use the samples or not_. All I/O is held within the `context` data structure. For example, if the buffer size is 8 audio samples and you are using 8 analog channels, then the structure will contain:
+On Bela, analog and digital I/Os are sampled at a constant rate, _regardless of whether you use the samples or not_. All I/O is held within the `context` data structure. For example, if the buffer size is 4 audio frames and you are using 8 analog channels, then the structure will contain:
 
-* `context->audioIn` is an array of 8 frames * 2 channels = 16 audio input samples. These samples were read by the hardware before `render()` began.
-* `context->audioOut` is an array of 8 frames * 2 channels = 16 audio output samples which your program should write. They will be sent to the hardware after `render()` has finished.
-* `context->analogIn` is an array of 4 frames * 8 channels = 32 analog input samples. (4 frames because analog I/O runs at half the sample rate of audio I/O.) These samples were read by the hardware before `render()` began.
-* `context->analogOut` is an array of 4 frames * 8 channels = 32 analog output samples which your program should write.
-* `context->digital` is an array of 8 frames. Digital frames are encoded as 32bit words where bits 31-16 are the input or output value and bits 15-0 set the direction. While these can be set directly using bitwise operators, it is recommended that you use I/O functions below.
+* `context->audioIn` is an array of 4 frames * 2 channels = 8 audio input samples. These samples were read by the hardware before `render()` began.
+* `context->audioOut` is an array of 4 frames * 2 channels = 8 audio output samples which your program should write. They will be sent to the hardware after `render()` has finished.
+* `context->analogIn` is an array of 2 frames * 8 channels = 16 analog input samples. (2 frames because analog I/O runs at half the sample rate of audio I/O.) These samples were read by the hardware before `render()` began.
+* `context->analogOut` is an array of 2 frames * 8 channels = 16 analog output samples which your program should write.
+* `context->digital` is an array of 4 frames. Digital frames are encoded as 32-bit words where bits 31-16 are the input or output value and bits 15-0 set the direction. While these can be set directly using bitwise operators, it is recommended that you use I/O functions below.
 
 This is a contrast to Arduino and similar environments. For example, calling `analogRead()` on Arduino would cause the analog pin to be read at the moment the function runs. The rest of the code will stop until the analog to digital conversion has finished and `analogRead()` returns. On Bela, the analog input data is _already present in the buffer_. Calling `analogRead()` will retrieve the sample from the buffer. Your code does not need to wait for the conversion to happen.
 
