@@ -56,8 +56,9 @@ The 3.3V supply has much better noise performance than the 5V supply. Therefore,
 
 ## Unpopulated pads
 
-On the board there are a number of unpopulated through-hole pads. An advanced user may want to solder headers or pins or components to enable some advanced features:
+On the board there are a number of unpopulated through-hole pads. An advanced user may want to solder headers or pins or components to enable the advanced features listed below. Refer to the [board diagram](https://github.com/belaplatform/bela-hardware/tree/master/cape) for further details.
 
-* balanced line outs (with optional effect loop between audio DAC and speakers)
-* Vref from the analog ADC. This is a high-impedance low-noise reference voltage used by the analog ADC. If you were to use this as a voltage reference in your circuit, you should provide a high-impedance buffer.
-* MicBias (Bela cape rev B2 onwards only): this provides plug-in power from the TLV320AIC3104. The user may want to solder a 1k resistor from MicBias to one of the inputs in order to provide 2V or 2.5V (selectable via software) plug-in power to an electret capsule. See e.g.: section 11.2.1 of the [datasheet](http://www.ti.com/lit/ds/symlink/tlv320aic3104.pdf).
+* 5V power supply input on J1. This can be used to power the BeagleBone and the Bela cape (the 5V pin is the same as P9_05/P9_06 and the barrel jack).
+* DC-coupled, balanced line outs on J9/J10 (with optional effect loop between audio DAC and speakers).
+* Vref on TP1. This is a high-impedance low-noise reference voltage used internally by the analog ADC. If you were to use this as a voltage reference in your circuit, you should provide a high-impedance buffer.
+* MicBias on TP2 (Bela cape rev B2 onwards only): this provides plug-in power from the TLV320AIC3104. The user may want to solder a 1k resistor from MicBias to one of the inputs in order to provide 2V or 2.5V (selectable via software) plug-in power to an electret capsule. See e.g.: section 11.2.1 of the [datasheet](http://www.ti.com/lit/ds/symlink/tlv320aic3104.pdf).
