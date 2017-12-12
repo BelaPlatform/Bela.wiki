@@ -53,3 +53,11 @@ There are several places to get power supply voltages on the BeagleBone Black an
 * **P9** pins **5** and **6**. This is the *VDD_5V* supply on the BeagleBone Black, which is **only** available when the BeagleBone Black is powered from the DC barrel connector. It is not available on the BeagleBone Green, which does not have the DC connector. Given a suitable power supply, these pins can supply up to 1A of current. These are the pins used to power the audio amplifiers on the Bela cape.
 
 The 3.3V supply has much better noise performance than the 5V supply. Therefore, if you are using one of these supply voltages as a reference in a sensitive analog circuit, we recommend you use the 3.3V supply, or a separate low-noise voltage reference.
+
+## Unpopulated pads
+
+On the board there are a number of unpopulated through-hole pads. An advanced user may want to solder headers or pins or components to enable some advanced features:
+
+* balanced line outs (with optional effect loop between audio DAC and speakers)
+* Vref from the analog ADC. This is a high-impedance low-noise reference voltage used by the analog ADC. If you were to use this as a voltage reference in your circuit, you should provide a high-impedance buffer.
+* MicBias (Bela cape rev B2 onwards only): this provides plug-in power from the TLV320AIC3104. The user may want to solder a 1k resistor from MicBias to one of the inputs in order to provide 2V or 2.5V (selectable via software) plug-in power to an electret capsule. See e.g.: section 11.2.1 of the [datasheet](http://www.ti.com/lit/ds/symlink/tlv320aic3104.pdf).
