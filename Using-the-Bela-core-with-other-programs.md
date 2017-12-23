@@ -111,5 +111,7 @@ In order to control digital I/O channels at message rate, you may find useful th
 ## Examples
 
 [Audio backend for Pd](https://github.com/giuliomoro/pure-data/blob/Bela-master/src/s_audio_bela.c) note: this is NOT the way Pd is currently run on Bela.
+
 [Audio backend for jalv](https://github.com/giuliomoro/jalv/blob/Bela/src/bela.c)
+
 [Audio backend for Supercollider](https://github.com/giuliomoro/supercollider/blob/bela/releases/server/scsynth/SC_Bela.cpp)
