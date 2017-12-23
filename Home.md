@@ -91,6 +91,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ The Bela Makefile ]]
 
+* [[ Using the Bela core with other programs ]]
+
 * [[ Nerdy notes ]]
 
 * [[ Style guide ]]
