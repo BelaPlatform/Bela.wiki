@@ -10,7 +10,7 @@ If your image is smaller than the size of the eMMC, you can later copy your SD t
 
 ### Preparing a disk image for flashing
 
-Once you have downloaded the desired image file from the [official releases page](https://github.com/BelaPlatform/bela-image/releases), you will need to uncompress it. The size of the _xz_-compressed file is about 550MB. Once uncompressed it will be just below 4GB. Various GUI tools for uncompressing _xz_-compressed files are readily available for [Linux](http://xarchiver.sourceforge.net/), [Mac](http://www.kekaosx.com/en/) and [Windows](http://www.7-zip.org/download.html).
+Once you have downloaded the desired image file from the [official releases page](https://github.com/BelaPlatform/bela-image-builder/releases/), you will need to uncompress it. The size of the _xz_-compressed file is about 550MB. Once uncompressed it will be just below 4GB. Various GUI tools for uncompressing _xz_-compressed files are readily available for [Linux](http://xarchiver.sourceforge.net/), [Mac](http://www.kekaosx.com/en/) and [Windows](http://www.7-zip.org/download.html).
 
 If, instead, you are using xz from the command line, you would run:
 ```bash
