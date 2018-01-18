@@ -58,13 +58,20 @@ Communication between the BBB and the host pc takes place through the Ethernet o
 ### MacOS users
 
 If you are running OS X 10.10 or earlier:
-* install network drivers for the BBB from http://joshuawise.com/downloads/HoRNDIS-rel7.pkg  
+* install network drivers for the BBB from http://joshuawise.com/downloads/HoRNDIS-rel7.pkg
+* reboot
 
 If you are running OS X 10.11 or later:
 * make sure you upgrade to 10.11.4 or later. NOTE: earlier versions of *El Capitan* may have troubles with the Beaglebone Black over USB.
-* install HoRNDIS-rel8.pkg instead  (from http://beagleboard.org/static/beaglebone/latest/Drivers/MacOSX/RNDIS/HoRNDIS.pkg).  
+* install HoRNDIS-rel8.pkg instead  (from http://beagleboard.org/static/beaglebone/latest/Drivers/MacOSX/RNDIS/HoRNDIS.pkg).
+* reboot
 
-NOTE: after installing the drivers you will have to reboot.
+If you are running OS X 10.13 or later:
+* install HoRNDIS-rel8.pkg (from http://beagleboard.org/static/beaglebone/latest/Drivers/MacOSX/RNDIS/HoRNDIS.pkg).  
+* reboot
+* after reboot, go to System Preferences -> Security & Privacy and you should see a message `System software from developer "Joshua Wise" was blocked from loading.`. Click on "Allow" to allow the driver to load. This is only needed once.
+
+![macos security and privacy](https://github.com/BelaPlatform/bela/wiki/Images/macos10.13-security-and-privacy.png)
 
 Now you should be ready to go:
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
@@ -140,6 +147,7 @@ sudo kextunload /Library/Extensions/HoRNDIS.kext
 sudo kextload /Library/Extensions/HoRNDIS.kext
 ```
 note that you may be prompted to enter your computer's password. If that happens, type it in and press enter. Note that there will be no characters or * will be displayed in the terminal window as you type the password in.
+* if you are on 10.13 or above and getting `System policy prevents loading the kernel extension.`, then you should go to System Preferences -> Security & Privacy as explained above.
 * if none of the above works, go to the [Test the ssh connection](#test-the-ssh-connection) section below to troubleshoot even further.
 
 ##### Troubleshooting - Linux
