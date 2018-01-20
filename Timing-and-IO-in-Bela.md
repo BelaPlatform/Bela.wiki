@@ -60,7 +60,7 @@ Analog input and output pins are provided on dedicated headers, labelled "IN" an
 Digital input/output pins are available on P8 and P9 connectors. The correspondency between physical pins and the digital pin numbers used in the software is outlined below.
 
 Refer to the interactive diagram to find your way around the available pins on the cape: http://bela.io/belaDiagram/ .
-
+```
  Pin     Digital in/out number
  P8_07    0
  P8_08    1
@@ -78,3 +78,4 @@ Refer to the interactive diagram to find your way around the available pins on t
  P8_28   13
  P8_29   14
  P8_30   15
+```
