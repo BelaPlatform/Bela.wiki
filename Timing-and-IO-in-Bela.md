@@ -56,8 +56,6 @@ This function works like `digitalRead()` on Arduino, but it takes two extra argu
 ### Input/output pins
 
 Analog input and output pins are provided on dedicated headers, labelled "IN" and "OUT" respectively.
-The 8 analog inputs are ordered sequentially from 0 to 7 starting from the one closer to P9 and moving towards P8.
-The 8 analog outputs are not sequential but their numbers are silkscreened on the PCB.
 
 Digital input/output pins are available on P8 and P9 connectors. The correspondency between physical pins and the digital pin numbers used in the software is outlined below.
 
