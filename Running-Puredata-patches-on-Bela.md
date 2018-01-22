@@ -105,7 +105,7 @@ sudo python get-pip.py #install pip packet manager for python
 sudo pip install request
 ```
 
-* Download the project archive from https://github.com/BelaPlatform/Bela/archive/master.zip
+* Download the Bela code from https://github.com/BelaPlatform/Bela/archive/master.zip
 
   * Extract the archive (and remember where you extracted it to)
 
@@ -125,7 +125,7 @@ sudo pip install request
 
   * Make sure the Beaglebone is plugged in and open a terminal window:*
 
-  * Navigate to the _scripts_ folder `cd /path/to/Bela/scripts`
+  * Navigate to the _scripts_ folder on your computer (where you extracted it earlier) `cd /path/to/Bela/scripts`
 
   * If running for the first time, make sure you update your board to the same revision of Bela that you downloaded by executing: `./update_board`
 
