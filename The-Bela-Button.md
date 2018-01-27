@@ -1,13 +1,13 @@
 The button on the Bela cape can be used to trigger actions without needing external components or controllers.
 
-### Default behaviour
+### Default behaviour
 
 By default, the button can respond to a short tap ("click"), when pressed for less than 2 seconds, or a "hold", when pressed for more than 2 seconds.
 
 * click: while the Bela program is running, this stops it immediately. While the Bela program is not running, this does nothing.
 * hold: initiates a graceful shutdown of the board, which takes a few seconds to complete.
 
-### Custom behaviour
+### Custom behaviour
 
 Sometimes you may want to disable or customize the behaviour of the Bela button, e.g.: you want to trigger customized actions, you are using that pin for other purposes, one `dtb` overlay you are loading causes the pin to trigger unexpected shutdowns ... 
 
@@ -35,7 +35,6 @@ You can customize these actions by editing this line, e.g.: to run `/root/custom
 ```
 ExecStart=/usr/bin/stdbuf -oL -eL /usr/local/bin/bela-cape-btn --pin 115 --hold /root/customHold --delay 20 --click /root/customClick
 ```
-use `/usr/local/bin/bela-cape-btn --help` to see more options.
 
 #### Bela image v0.2.1 and below:
 
