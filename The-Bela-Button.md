@@ -38,7 +38,7 @@ ExecStart=/usr/bin/stdbuf -oL -eL /usr/local/bin/bela-cape-btn --pin 115 --hold 
 
 #### Bela image v0.2.1 and below:
 
-The Bela Button service is handled by an `initd` script: `/etd/initd/bela_shutdown_switch`, which in turn runs `/root/shutdown_switch.sh`. These line in that file dictate the default behaviour:
+The Bela Button service is handled by an `initd` script: `/etd/initd/bela_shutdown_switch`, which in turn runs `/root/shutdown_switch.sh`. These lines in that file dictate the default behaviour:
 ```
 MONITOR_COMMAND=/usr/local/bin/bela-cape-btn
 BUTTON_PIN=115
