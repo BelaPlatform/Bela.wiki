@@ -110,10 +110,17 @@ $ sudo dd conv=sparse count=3743144 if=/dev/mydisk of=outputFile.img
 
 If you want to get rid of the SD card and use only the internal storage, then you can copy the content of the SD card to the eMMC.
 
-When you are ready to copy the SD card to the eMMC, first thing you should [backup your SD card](#backing-up-your-sd-card), then boot the BeagleBone from the SD card, and run the following command in the console at the bottom or the IDE (or from an `ssh` shell):
-
+When you are ready to copy the SD card to the eMMC, first thing you should [backup your SD card](#backing-up-your-sd-card), then boot the BeagleBone from the SD card, and run a command in the console at the bottom or the IDE (or from an `ssh` shell). Which command you run depends on the version of the Bela image you have. To find out what version you have, run:
+```
+grep "Bela image" /etc/motd
+```
+then, to initiate the copy process, if you are on a v0.2.1 or earlier image, run:
 ```
 /boot/uboot/tools/scripts/beaglebone-black-copy-microSD-to-eMMC.sh
+```
+otherwise, if you are on a v0.3 or later image, run:
+```
+/opt/Bela/bela_flash_emmc.sh
 ```
 
 This will take a few minutes to complete and then quit once it's done.
