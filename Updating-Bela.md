@@ -20,3 +20,14 @@ Choose the .zip file on your computer and click **Upload**. This will automatica
 In the development of the Bela platform, we keep a stable branch (the _master_ branch) which contains the improvements that have undergone some testing and are safe for everyone to use. We also maintain many unstable development branches which contain the latest features but are not yet 100% tested. In case you want to download the archive for a branch different from the default one, you can go through the procedure above selecting a different branch before hitting the download button:
 <img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_dev.png" width="100%">
 
+### Troubleshooting
+
+Boards running Bela images earlier than v0.2.0a may issue the following error when building a project after updating to the latest Bela code:
+```
+Building pru_rtaudio.p
+/bin/sh: 1:
+pasm: not found
+make: *** [include/pru_rtaudio_bin.h] Error 127
+```
+
+if that is the case, you need to install `pasm`, following the instructions [here](https://github.com/giuliomoro/am335x_pru_package/releases/tag/v0.0.0.0). 
