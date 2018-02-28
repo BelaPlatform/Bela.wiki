@@ -1,7 +1,7 @@
 While the [[browser-based IDE|Building Bela projects with the IDE]] is the recommended method to run your code on Bela, you can alternatively use the available shell scripts in order to interact with the board via the command line (cli).
 These scripts allow to access all the functions provided by the IDE and also a few extra ones.
 
-**Why would I want to use shell scripts and why should I keep reading this lengthy page?**  
+#### Why would I want to use shell scripts and why should I keep reading this lengthy page?
 
 The shell scripts are needed/help to
 
@@ -16,7 +16,7 @@ The shell scripts are needed/help to
 
 * a terminal emulator
 
-**What is a _terminal emulator_?**
+#### What is a _terminal emulator_?
 
 The answer is [[too long|http://www.linusakesson.net/programming/tty/]] for this text.
 Suffices to say: if you are on Mac or Linux you are ok, just "open a terminal". On Mac invoke spotlight (`cmd-<space>`), type `terminal`, and hit `<enter>`. If you are on Linux, then you are not reading this paragraph anyhow.
@@ -24,7 +24,7 @@ Suffices to say: if you are on Mac or Linux you are ok, just "open a terminal". 
 If you are on **Windows** then you are in trouble, despite Satya is actively [[trying to help you|https://www.linux.com/news/bash-windows-what-does-it-mean]]. So, unless you are on Windows 10 Anniversary Update, you will need to install a terminal emulator and a toolkit that allows you to use ssh and some other basic shell tools. 
 The shell scripts in this project have been tested with [[mingw|http://sourceforge.net/projects/mingw/]]. Other options are `cygwin` or Windows 10 Anniversary Update's `bash`. If you decide to install `mingw`, make sure you select the optional component `rsync` with it. Useful note, in case you need to paste code into the `mingw` terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
 
-**What else do I need?**
+#### What else do I need?
 
 A copy of the Bela source code. You can get the latest version downloading this [[archive|https://github.com/BelaPlatform/Bela/archive/master.zip]]. Before proceeding, download it and unzip it on your desktop.
 
