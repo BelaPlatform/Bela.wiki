@@ -38,7 +38,7 @@ Url = {http://www.nime.org/proceedings/2016/nime2016_paper0005.pdf}
 }
 ```
 
-- Bela community: https://dl.acm.org/citation.cfm?id=3026056
+- Bela community: https://qmro.qmul.ac.uk/xmlui/handle/123456789/19132
 ```
 @inproceedings{morreale2017building,
   title={Building a maker community around an open hardware platform},
