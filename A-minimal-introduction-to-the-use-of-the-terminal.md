@@ -107,4 +107,4 @@ $ update_board
 bash: update_board: command not found
 ```
 
-You are now ready to learn [[how to use the Bela scripts|Compiling-Bela-projects-on-the-board#the-bela-scripts]].
+You are now ready to learn [[how to use the Bela scripts|https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts#the-bela-scripts]].
