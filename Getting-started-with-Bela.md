@@ -36,7 +36,7 @@ Stack the audio cape on top of the Beaglebone Black (BBB). Make sure all the pin
 ## Bela SD card image
 
 You will need an SD card with the Bela image on it before continuing.
-You can download a copy of the image from [here](https://github.com/BelaPlatform/bela-image/releases)
+You can download a copy of the image from [here](https://github.com/BelaPlatform/bela-image-builder/releases/)
 
 In case you did not get a Bela SD card with your kit, you will need to follow the instructions to [flash the Bela image](Manage-your-sd-card#flashing-the-bela-image).
 
@@ -74,8 +74,9 @@ If you are running OS X 10.13 or later:
 ![macos security and privacy](https://github.com/BelaPlatform/bela/wiki/Images/macos10.13-security-and-privacy.png)
 
 Now you should be ready to go:
-* make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).
-* open a browser and go to [192.168.7.2](http://192.168.7.2) . If the IDE shows up, then **you are all set** and you can jump to [Build your first project](#build-your-first-project).
+* make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).  You should see blinking blue lights on the Bela.
+* if you don't see blinking blue lights, see [the release notes](https://github.com/BelaPlatform/bela-image-builder/releases/) for tips on booting older versions of the Bela board from SD.
+* if you do see blinking lights, open a browser and go to [192.168.7.2](http://192.168.7.2) . If the IDE shows up, then **you are all set** and you can jump to [Build your first project](#build-your-first-project).
 
 If you cannot see the IDE in the browser visit [Troubleshooting - Mac OS](#troubleshooting---mac-os).
 
