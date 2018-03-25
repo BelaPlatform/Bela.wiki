@@ -43,7 +43,8 @@ Uses both McASP channel 0 and I2C bus 2
 ### McSPI0
 
 ```
-"P9.15", 0x040 0x27 /* MODE7 | INPUT | GPIO we are using this for CS instead of the SPI peripheral's own */
+"P9.15", 0x040 0x27 /* MODE7 | INPUT | GPIO used for CS of the ADC (Bela only) */
+"P9.17", 0x015c 0x27 /* MODE7 | INPUT | GPIO used for CS of the DAC (ADC on Bela Mini) */
 "P9.18", 0x158 0x10 /* spi0_d1, MODE0 | OUTPUT_PULLUP */
 "P9.21", 0x154 0x30 /* spi0_d0, MODE0 | INPUT_PULLUP */
 "P9.22", 0x150 0x30 /* spi0_sclk, MODE0 | INPUT_PULLUP */
