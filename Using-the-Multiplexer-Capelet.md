@@ -4,6 +4,7 @@ Examples for using the multiplexer capelet are provided for C++ ([`examples//09-
 
 The multiplexer capelet pins are labelled using a `x.y` notation, where `x` is the analog input channel and `y` is the multiplexed input on that channel.
 You will always use the eight analog input channels (so `x` always goes from 0 to 7).
+
 When using 16 inputs (multiplexing 2x), `y` will be 0 or 1, e.g.:
 ```
 0.0
