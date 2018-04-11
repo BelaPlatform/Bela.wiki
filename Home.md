@@ -55,6 +55,10 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
   * [ Copying the SD card to the eMMC ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#copying-the-sd-card-to-the-emmc)
 
+* [[ Using the Audio Expander Capelet ]]
+
+* [[ Using the Multiplexer Capelet ]]
+
 * [[ Powering off the board ]]
 
 * [[ Performance monitor ]]
@@ -68,8 +72,6 @@ Here you'll find documentation for the built-in examples that will guide you thr
 * [[ Connecting Bela to wifi ]]
 
 * [[ Powering Bela with an external power source]]
-
-* [[ Using the Audio Expander Capelet ]]
 
 * [[ Editing the core code ]]
 
