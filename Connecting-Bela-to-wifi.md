@@ -17,7 +17,7 @@ If you have an old Bela image (before v0.1) and want to use the NETGEAR A6100-10
 ### Network setup
 * Get the name of your wifi device:
  ```
- ifconfig -a
+ip a
  ```
 One of the devices should be called `wlanX`, where X is a number, that is the name of your network device. In the following we use `wlan1` as the name of the interface. You should replace it with the device name you found in this step.
 
