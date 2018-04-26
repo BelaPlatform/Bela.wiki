@@ -37,9 +37,9 @@ $ /etc/init.d/networking restart
 
 * Verify your settings are correct by running:
  ````
-$ ifconfig wlan1
+$ ip a
  ````
-This checks that your device is working and has an IP address.
+and check that your device is working and has an IP address.
 
 ### Driver setup 
 Note: These steps are not required if you have a Bela image v0.1 or above. We are maintaining it here for reference. 
