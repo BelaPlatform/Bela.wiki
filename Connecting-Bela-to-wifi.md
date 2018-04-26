@@ -35,21 +35,10 @@ $ ip a
 and check that your device is working and has an IP address.
 
 ### Driver setup 
-Note: These steps are not required if you have a Bela image v0.1 or above. We are maintaining it here for reference. 
-**Be careful with these steps - if not done correctly, you will not be able to ssh into the board.**
+Note: These steps are only required for a Bela image v0.3.x if you are using the NETGEAR A6100 dongle.
 
-* Download the pre-compiled archive containing the drivers and uncompress it on your BeagleBone:
-````
-$ tar -xvf rtl8812AU-bela.tar && cd rtl8812AU-bela && make install
-````
-* Enable the driver module:
-````
-$ modprobe 8812au
-````
-* Add the following line at the bottom of the `/etc/ssh/sshd_config` file:
-````
-UseDNS no
-````
+Clone this repo on the board: https://github.com/abperiasamy/rtl8812AU_8821AU_linux,
+`cd` into it and run `make && make install`.
 
 ## Router
 
