@@ -19,7 +19,9 @@ If you have an old Bela image (before v0.1) and want to use the NETGEAR A6100-10
  ```
 ip a
  ```
-One of the devices should be called `wlanX`, where X is a number, that is the name of your network device. In the following we use `wlan1` as the name of the interface. You should replace it with the device name you found in this step.
+One of the devices should be called `wlanX`, where X is a number, that is the name of your network device. If no `wlan` device shows up, then maybe you need to install drivers for it.
+
+In the following we use `wlan1` as the name of the interface. You should replace it with the device name you found in this step.
 
 * Edit the `/etc/network/interfaces` file following the instructions in there:
 
@@ -38,7 +40,7 @@ and check that your device is working and has an IP address.
 Note: These steps are only required for a Bela image v0.3.x if you are using the NETGEAR A6100 dongle.
 
 Clone this repo on the board: https://github.com/abperiasamy/rtl8812AU_8821AU_linux,
-`cd` into it and run `make && make install`.
+`cd` into it and run `make ARCH=arm && make ARCH=arm install`.
 
 ## Router
 
