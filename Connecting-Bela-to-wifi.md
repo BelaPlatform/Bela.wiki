@@ -21,18 +21,11 @@ ip a
  ```
 One of the devices should be called `wlanX`, where X is a number, that is the name of your network device. In the following we use `wlan1` as the name of the interface. You should replace it with the device name you found in this step.
 
-* Edit the `/etc/network/interfaces` file:
-```
-# WiFi Example
-auto wlan1
-iface wlan1 inet dhcp
-  wpa-ssid "yourNetworkName"
-  wpa-psk  "yourNetworkPassword"
-```
+* Edit the `/etc/network/interfaces` file following the instructions in there:
 
 * Run the following: 
  ````
-$ /etc/init.d/networking restart
+$ ifdown wlan1; ifup wlan1;
  ````
 
 * Verify your settings are correct by running:
@@ -60,4 +53,4 @@ UseDNS no
 
 ## Router
 
-If you are searching for a battery-driven wireless router, try the USB-powered [TPlink tl-wr902ac](http://www.tp-link.com/us/products/details/cat-5506_TL-WR902AC.html). Among other things, it allows to reserve IP addresses for specific MAC addresses, which ensures your BELA to always show up at a defined IP.
+If you are searching for a battery-driven wireless router, try the USB-powered [TPlink tl-wr902ac](http://www.tp-link.com/us/products/details/cat-5506_TL-WR902AC.html). Among other things, it allows to reserve IP addresses for specific MAC addresses, which ensures your BELA to always show up at a pre-defined IP.
