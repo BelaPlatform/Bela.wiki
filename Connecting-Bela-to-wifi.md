@@ -1,4 +1,4 @@
-We tested Bela with a few wifi dongles. Many more dongles which are compatible with Linux will work out of the box if their drivers are included in the 4.4.87 kernel. Newer devices may require to compile the drivers for this kernel.
+We tested Bela with a few wifi dongles. Many more dongles which are compatible with Linux will work out of the box if their drivers are included in the 4.4.113 kernel. Newer devices may require to compile the drivers for this kernel.
 Tested devices:
 
 * NETGEAR A6100-100PES AC600 802.11AC (more expensive, but better performing)
