@@ -1,8 +1,8 @@
 Salt is a Eurorack module based on Bela. To learn more about Salt's features, visit [bela.io/salt](https://bela.io/salt); to buy Salt, visit [shop.bela.io/salt](https://shop.bela.io/salt).
 
-Salt is mostly compatible with the regular Bela environment, however there are a number of things that you may want to keep in mind,
+Salt is mostly compatible with the regular Bela environment, however there are a number of things that you may want to keep in mind.
 
-## Pre-loaded patches
+## Pre-loaded patches
 
 Salt comes with a number of pre-loaded patches, so the moment it arrives to you, you can just plug it in your Eurorack power supply (red strip down!), wait a few seconds and you will hear some inharmonic oscillators (DuoWave). Hold press the left-most button for one second or so and you will start the next patch, a wavetable-based drum machine (LilMonsta). Keep going and you will find a power Chorus effect (MadChorus), a vocal tract simulator (PinkTrombone!), a TapeDelay simulator.
 
