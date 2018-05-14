@@ -1,4 +1,4 @@
-Salt is a Eurorack module based on Bela. To learn more about Salt's features, visit bela.io/salt; to buy Salt, visit shop.bela.io/salt.
+Salt is a Eurorack module based on Bela. To learn more about Salt's features, visit [bela.io/salt](https://bela.io/salt); to buy Salt, visit [shop.bela.io/salt](https://shop.bela.io/salt).
 
 Salt is mostly compatible with the regular Bela environment, however a number of special cases apply:
 
