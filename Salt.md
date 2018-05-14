@@ -6,13 +6,13 @@ Salt is mostly compatible with the regular Bela environment, however there are a
 
 Salt comes with a number of pre-loaded patches, so the moment it arrives to you, you can just plug it in your Eurorack power supply (red strip down!), wait a few seconds and you will hear some inharmonic oscillators (`DuoWave`). Hold press the left-most button for one second or so and you will start the next patch, a wavetable-based drum machine (`LilMonsta`). Keep going and you will find a power Chorus effect (`MadChorus`), a vocal tract simulator (`PinkTrombone`!), a `TapeDelay` simulator.
 
-## Programming
+## Programming
 
 Salt can be programmed just like any other Bela board. Just connect it to your computer and follow the instructions [here](Getting-started-with-Bela) to get started.
 
-## Loading your own patches
+## Loading your own patches
 
-Once you are done developing one or more patches, you may want to be able to run that (or those) patches without having to use your computer. If it is just a single patch you want to run, just select it from the "Run project on boot" menu in the Preferences 
+Once you are done developing one or more patches, you may want to be able to run that (or those) patches without having to use your computer. If it is just a single patch you want to run, just select it from the "Run project on boot" menu in the ![Preferences](./Images/preferences.png)
 
 ## Updating Salt
 
