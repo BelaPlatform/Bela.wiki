@@ -18,6 +18,8 @@ Once you are done developing one or more patches, you may want to be able to run
 
 Once this is done, you can restart the board and you will be able to cycle through these patches (in alphabetical order) by hold-pressing the left-most switch for 1 second.
 
+In fact, the procedure above is the one used to pre-load the factory patches: those are the patches available in the examples tab under `13-Salt` (or [here](https://github.com/BelaPlatform/Bela/tree/dev-modular/examples/13-Salt)), copied to the `projects/` folder for your convenience. You can safely edit/remove them from the `projects` tab: they will be left untouched in the `examples`. 
+
 ## Updating Salt
 
 Support for Salt is currently provided only on the `dev-modular` branch of the Bela core code. In case you want to update your board, make sure you use the code from the `dev-modular` branch, following the instructions [here](https://github.com/BelaPlatform/Bela/wiki/Updating-Bela#getting-the-experimental-release).
