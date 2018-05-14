@@ -2,9 +2,17 @@ Salt is a Eurorack module based on Bela. To learn more about Salt's features, vi
 
 Salt is mostly compatible with the regular Bela environment, however there are a number of things that you may want to keep in mind.
 
-## Pre-loaded patches
+## Factory-loaded patches
 
-Salt comes with a number of pre-loaded patches, so the moment it arrives to you, you can just plug it in your Eurorack power supply (red strip down!), wait a few seconds and you will hear some inharmonic oscillators (DuoWave). Hold press the left-most button for one second or so and you will start the next patch, a wavetable-based drum machine (LilMonsta). Keep going and you will find a power Chorus effect (MadChorus), a vocal tract simulator (PinkTrombone!), a TapeDelay simulator.
+Salt comes with a number of pre-loaded patches, so the moment it arrives to you, you can just plug it in your Eurorack power supply (red strip down!), wait a few seconds and you will hear some inharmonic oscillators (`DuoWave`). Hold press the left-most button for one second or so and you will start the next patch, a wavetable-based drum machine (`LilMonsta`). Keep going and you will find a power Chorus effect (`MadChorus`), a vocal tract simulator (`PinkTrombone`!), a `TapeDelay` simulator.
+
+## Programming
+
+Salt can be programmed just like any other Bela board. Just connect it to your computer and follow the instructions [here](Getting-started-with-Bela) to get started.
+
+## Loading your own patches
+
+Once you are done developing one or more patches, you may want to be able to run that (or those) patches without having to use your computer. If it is just a single patch you want to run, just select it from the "Run project on boot" menu in the Preferences 
 
 ## Updating Salt
 
@@ -12,7 +20,7 @@ Support for Salt is currently provided only on the `dev-modular` branch of the B
 
 ### Advanced: build a Salt image
 
-If you want to build a Salt image from scratch, you will have to: from scratch, you will have to:
+If you want to build a Salt image from scratch, you will have to:
 - grab an image release (v0.3.3 or above) from https://github.com/BelaPlatform/bela-image-builder/releases
 - flash it on an SD card (see [here](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#flashing-an-sd-card))
 - boot the board with that image
