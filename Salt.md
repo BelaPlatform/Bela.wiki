@@ -12,7 +12,11 @@ Salt can be programmed just like any other Bela board. Just connect it to your c
 
 ## Loading your own patches
 
-Once you are done developing one or more patches, you may want to be able to run that (or those) patches without having to use your computer. If it is just a single patch you want to run, just select it from the "Run project on boot" menu in the ![Preferences](./Images/preferences.png)
+Once you are done developing one or more patches, you may want to be able to run that (or those) patches without having to use your computer. If it is just a single patch you want to run, just select it from the "Run project on boot" menu in the ![Preferences](./Images/preferences.png) tab of the IDE. If you have multiple projects that you would like to cycle through, then you have to go through a two-step process:
+- in the Project tab, rename those projects that you want to cycle through so that their name starts with `loop_`
+- in the Preferences tab, from the "Run project on boot" dropdown menu, select `•loop_*•`.
+
+Once this is done, you can restart the board and you will be able to cycle through these patches (in alphabetical order) by hold-pressing the left-most switch for 1 second.
 
 ## Updating Salt
 
