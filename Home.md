@@ -43,6 +43,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 ### Guides and troubleshooting
 
+* [[ Salt ]]
+
 * [[ Updating Bela]]
 
 * [[ Manage your SD card ]]
