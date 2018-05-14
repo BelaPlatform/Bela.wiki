@@ -44,4 +44,4 @@ Clone this repo on the board: https://github.com/abperiasamy/rtl8812AU_8821AU_li
 
 ## Router
 
-If you are searching for a battery-driven wireless router, try the USB-powered [TPlink tl-wr902ac](http://www.tp-link.com/us/products/details/cat-5506_TL-WR902AC.html). Among other things, it allows to reserve IP addresses for specific MAC addresses, which ensures your BELA to always show up at a pre-defined IP.
+If you are searching for a battery-friendly wireless router, try the USB-powered [TPlink tl-wr902ac](http://www.tp-link.com/us/products/details/cat-5506_TL-WR902AC.html). Among other things, it allows to reserve IP addresses for specific MAC addresses, which ensures your BELA to always show up at a pre-defined IP.
