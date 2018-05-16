@@ -6,6 +6,10 @@ Salt is mostly compatible with the regular Bela environment, however there are a
 
 Salt comes with a number of pre-loaded patches, so the moment it arrives to you, you can just plug it in your Eurorack power supply (red strip down!), wait a few seconds and you will hear some inharmonic oscillators (`DuoWave`). Hold press the left-most button for one second or so and you will start the next patch, a wavetable-based drum machine (`LilMonsta`). Keep going and you will find a power Chorus effect (`MadChorus`), a vocal tract simulator (`PinkTrombone`!), a `TapeDelay` simulator.
 
+## Restarting
+
+In the scenario where both the Eurorack and the USB are connected and you tell Salt to stop (e.g.: using the Shutdown button in the IDE), in order to power it back on you will have to remove power from both the USB and the Eurorack power supply (e.g.: switch it off) and then re-apply either. If you only remove one of the two sources, and then reconnect the other one, the unit will not restart. This is because the BeagleBone that is inside it needs to be completely powered down before it can be restarted.
+
 ## Programming
 
 Salt can be programmed just like any other Bela board. Just connect it to your computer and follow the instructions [here](Getting-started-with-Bela) to get started.
@@ -20,7 +24,7 @@ Once this is done, you can restart the board and you will be able to cycle throu
 
 In fact, the procedure above is the one used to pre-load the factory patches: those are the patches available in the examples tab under `13-Salt` (or [here](https://github.com/BelaPlatform/Bela/tree/dev-modular/examples/13-Salt)), copied to the `projects/` folder for your convenience (as explained [below](#advanced-build-a-salt-image). You can safely edit/remove them from the `projects` tab: they will be left untouched in the `examples`. 
 
-## Custom faceplates
+## Custom faceplates
 
 Salt comes with a white aluminium face plate pre-installed and two spare clear acrylic faceplates, to be used for your own custom designs. We will provide design files for these soon.
 
