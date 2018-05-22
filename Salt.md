@@ -36,7 +36,7 @@ Support for Salt is currently provided only on the `dev-modular` branch of the B
 
 If you want to build a Salt image from scratch, or if you update your image and want to make it salty again, you will have to:
 - grab an image release (v0.3.3 or above) from https://github.com/BelaPlatform/bela-image-builder/releases
-- flash it on an SD card (see [here](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#flashing-an-sd-card))
+- flash it on an SD card (see [here](Manage-your-SD-card#flashing-the-bela-image))
 - boot the board with that image
 - clone the Bela git project on your computer, checkout the `dev-modular` repo and update the board:
 ```
