@@ -71,7 +71,7 @@ mkdir <your working directory>
 cd <your working directory>
 git clone https://github.com/BelaPlatform/Bela.git
 cd Bela
-git checkout dev-modular
+git checkout dev
 ```
 
 ***
