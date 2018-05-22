@@ -46,9 +46,10 @@ git checkout dev-modular
 ./scripts/update_board -y
 ```
 - optionally:
-  - copy the Salt examples to the `projects/` folder and make them runnable in a loop at startup:
+  - copy the Salt examples to the `projects/` folder and make them runnable in a loop at startup. Run on the board:
 ```
 ssh root@192.168.7.2
 cd Bela
 ./scripts/make_examples_loop.sh
 ```
+then reboot and make sure it works. You should be able to cycle through them by hold-pressing switch 1 for one second at a time.
