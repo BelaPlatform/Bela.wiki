@@ -97,6 +97,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Using the Bela core with other programs ]]
 
+* [[ Developing for the IDE ]]
+
 * [[ Nerdy notes ]]
 
 * [[ Style guide ]]
