@@ -14,6 +14,45 @@ In the scenario where both the Eurorack and the USB are connected and you tell S
 
 Salt can be programmed just like any other Bela board. Just connect it to your computer and follow the instructions [here](Getting-started-with-Bela) to get started.
 
+## Salt I/O
+
+Salt uses the analog, digital and audio I/O of Bela, as follows:
+
+```
+Audio I/O L: audio channel 0
+Audio I/O R: audio channel 1
+CV I/O 1-8: analog channel 0-7
+SWITCH1 in: digital channel 6
+T1 in: digital channel 15
+T2/SWITCH2 in: digital channel 14
+T3/SWITCH3 in: digital channel 1
+T4/SWITCH4 in: digital channel 3
+T1 out: digital channel 0
+T2 out: digital channel 5
+T3 out: digital channel 12
+T4 out: digital channel 13
+LED 1 out: digital channel 2
+LED 2 out: digital channel 4
+LED 3 out: digital channel 8
+LED 4 out: digital channel 9
+PWM out (for LEDs): digital channel 7
+```
+
+### Digital inputs
+
+Note that SWITCH1 and T1 are wired on two different pins, while the other T inputs are hardwired to the corresponding switches.
+
+### LED and PWM
+
+The LEDs on Salt are bi-color LED, similar to the ones described [here](https://github.com/BelaPlatform/Bela/blob/master/examples/02-Digital/bicolor-LEDs/render.cpp). The state of the PWM pi AND the LED pin both concur to the color. Normally you would have a PWM signal running on the PWM pin. This can be a soft-PWM rectangle wave with a frequency of `samplingRate/32`, whose duty cycle you can adjust to balance the brightness of the two colors, see [this Pd patch](https://github.com/BelaPlatform/Bela/blob/dev-modular/examples/13-Salt/salt-demo/bela_enableLeds.pd) for instance). Alternatively, you could use the PWM peripheral on that pin.
+Then in order to drive each LED you have the following option:
+- set the LED pin as an INPUT: LED off
+- set the LED pin as an OUTPUT, value 0: LED ON, red
+- set the LED pin as an OUTPUT, value 1: LED ON, blue
+
+To dim/fade the LEDs, you would have to alternate states of INPUT and OUTPUT (with the desired value): the longer the pin spends in INPUT mode, the lower the brightness.
+The full explanation behind how bicolor LEDs work can be found [here](https://github.com/BelaPlatform/Bela/blob/master/examples/02-Digital/bicolor-LEDs/render.cpp).
+
 ## Loading your own patches
 
 Once you are done developing one or more patches, you may want to be able to run that (or those) patches without having to use your computer. If it is just a single patch you want to run, just select it from the "Run project on boot" menu in the ![Preferences](./Images/preferences.png) tab of the IDE. If you have multiple projects that you would like to cycle through, then you have to go through a two-step process:
