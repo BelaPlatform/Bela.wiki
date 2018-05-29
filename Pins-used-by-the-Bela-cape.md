@@ -98,6 +98,13 @@ On the PocketBeagle:
 "P1.30", 0x174 0x27 /* MODE7 | INPUT | GPIO1[11] */
 ```
 
+## BelaMini LEDs
+
+```
+"P1.02", 0xe4 0x27 /* MODE7 | INPUT | GPIO2[23], blue LED*/
+"P1.04", 0xec 0x27 /* MODE7 | INPUT | GPIO2[25], red LED */
+```
+
 ## I2C1 header (broken out to the molex connector on the Bela cape but unused)
 
 ```
