@@ -58,6 +58,7 @@ Uses both McASP channel 0 and I2C bus 2
 
 ## Bela digital I/O
 
+On the BeagleBone:
 ```
 "P8.07", 0x90 0x27 /* MODE7 | INPUT | GPIO */
 "P8.08", 0x94 0x27 /* MODE7 | INPUT | GPIO */
@@ -75,6 +76,26 @@ Uses both McASP channel 0 and I2C bus 2
 "P8.28", 0xe8 0x27 /* MODE7 | INPUT | GPIO */
 "P8.29", 0xe4 0x27 /* MODE7 | INPUT | GPIO */
 "P8.30", 0xec 0x27 /* MODE7 | INPUT | GPIO */
+```
+
+On the PocketBeagle:
+```
+"P2.01", 0x48 0x27 /* MODE7 | INPUT | GPIO1[18] */
+"P2.02", 0x6c 0x27 /* MODE7 | INPUT | GPIO1[27] */
+"P2.04", 0x68 0x27 /* MODE7 | INPUT | GPIO1[26] */
+"P2.06", 0x64 0x27 /* MODE7 | INPUT | GPIO1[25] */
+"P2.08", 0x78 0x27 /* MODE7 | INPUT | GPIO1[28] */
+"P2.10", 0x50 0x27 /* MODE7 | INPUT | GPIO1[20] */
+"P2.18", 0x3c 0x27 /* MODE7 | INPUT | GPIO1[15] */
+"P2.20", 0x88 0x27 /* MODE7 | INPUT | GPIO2[0] */
+"P2.22", 0x38 0x27 /* MODE7 | INPUT | GPIO1[14] */
+"P2.24", 0x30 0x27 /* MODE7 | INPUT | GPIO1[12] */
+"P2.25", 0x16c 0x27 /* MODE7 | INPUT | GPIO1[9] */
+"P2.27", 0x168 0x27 /* MODE7 | INPUT | GPIO1[8] */
+"P2.35", 0xe0 0x27 /* MODE7 | INPUT | GPIO2[22] */
+"P1.35", 0xe8 0x27 /* MODE7 | INPUT | GPIO2[24] */
+"P1.32", 0x170 0x27 /* MODE7 | INPUT | GPIO1[10] */
+"P1.30", 0x174 0x27 /* MODE7 | INPUT | GPIO1[11] */
 ```
 
 ## I2C1 header (broken out to the molex connector on the Bela cape but unused)
