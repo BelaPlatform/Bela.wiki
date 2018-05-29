@@ -42,7 +42,7 @@ PWM out (for LEDs): digital channel 7
 
 Note that SWITCH1 and T1 are wired on two different pins, while the other T inputs are hardwired to the corresponding switches.
 
-### LED and PWM
+### LED and PWM
 
 The LEDs on Salt are bi-color LED, similar to the ones described [here](https://github.com/BelaPlatform/Bela/blob/master/examples/02-Digital/bicolor-LEDs/render.cpp). The state of the PWM pi AND the LED pin both concur to the color. Normally you would have a PWM signal running on the PWM pin. This can be a soft-PWM rectangle wave with a frequency of `samplingRate/32`, whose duty cycle you can adjust to balance the brightness of the two colors, see [this Pd patch](https://github.com/BelaPlatform/Bela/blob/dev-modular/examples/13-Salt/salt-demo/bela_enableLeds.pd) for instance). Alternatively, you could use the PWM peripheral on that pin.
 Then in order to drive each LED you have the following option:
