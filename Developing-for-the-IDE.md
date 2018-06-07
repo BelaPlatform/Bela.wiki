@@ -2,7 +2,7 @@ In order to contribute to the development of the Bela IDE please follow these in
 
 Node.js version 6 or greater is required on the host computer.
 
-After cloning this repository, navigate to the `dev` directory and run `npm install` from a terminal. You may also need to run `sudo npm install -g gulp` and input your password. 
+After cloning this repository, navigate to the `Bela/dev` directory and run `npm install` from a terminal. You may also need to run `sudo npm install -g gulp` and input your password. 
 
 With your Bela board connected via USB and booted up, run `gulp` from the `dev` directory. `gulp` automatically looks for changes in the source code of the IDE, compiling and transpiling it using `browserify`, `babel` and other tools and uploading it to the board. If you are using the `livereload` chrome plugin it will automatically refresh your browser page so you can see any changes you have made as soon as possible. `gulp` will output any errors in the compilation process to the terminal, and will also display the stdout & stderr log of the `node.js` IDE application running on the board.
 
