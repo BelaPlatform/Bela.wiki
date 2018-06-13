@@ -49,3 +49,18 @@ Url = {http://www.nime.org/proceedings/2016/nime2016_paper0005.pdf}
   organization={ACM}
 }
 ```
+- Bela and diversity: https://dl.acm.org/citation.cfm?id=3196716
+```
+@inproceedings{Stewart:2018:MGN:3196709.3196716,
+ author = {Stewart, Rebecca and Skach, Sophie and Bin, Astrid},
+ title = {Making Grooves with Needles: Using e-Textiles to Encourage Gender Diversity in Embedded Audio Systems Design},
+ booktitle = {Proceedings of the 2018 Designing Interactive Systems Conference},
+ series = {DIS '18},
+ year = {2018},
+ isbn = {978-1-4503-5198-0},
+ location = {Hong Kong, China},
+ pages = {163--172},
+ doi = {10.1145/3196709.3196716},
+ publisher = {ACM}
+} 
+```
