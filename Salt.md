@@ -14,7 +14,7 @@ In the scenario where both the Eurorack and the USB are connected and you tell S
 
 Salt can be programmed just like any other Bela board. Just connect it to your computer and follow the instructions [here](Getting-started-with-Bela) to get started.
 
-## Salt I/O
+## Salt I/O
 
 Salt uses the analog, digital and audio I/O of Bela, as follows:
 
