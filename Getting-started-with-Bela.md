@@ -15,17 +15,23 @@
 ## What you'll need
 
 Before starting, make sure you have:
-* Beaglebone Black
-* Bela cape
-* standard-A to mini-B USB cable
+* Beaglebone (Black, Green or Black Wireless) and Bela cape
+  OR
+* PocketBeagle and BelaMini
+* USB cable
 * 4GB or larger micro-SD card
 * two audio adapter cables for audio in/out
 
+#### Bela 
 ![Cape and BBB](https://github.com/BelaPlatform/bela/wiki/Images/cape_n_bela.jpg)
 
-Stack the audio cape on top of the Beaglebone Black (BBB). Make sure all the pins from the cape fit into the socket header of the BBB and that no pin gets bent in the process.
+Stack the Bela cape on top of the Beaglebone. Make sure all the pins from the cape fit into the socket header of the BBB and that no pin gets bent in the process.
 
 ![Sideview](https://github.com/BelaPlatform/bela/wiki/Images/sideview.jpg)
+
+#### Bela Mini
+
+If you ordered a starter kit from us, the BelaMini is already soldered to the PocketBeagle. If you ordered only a BelaMini cape, follow the enclosed instructions to connect it to the PocketBeagle.
 
 ------------------------------
 ------------------------------
@@ -44,7 +50,7 @@ Once you have your SD card, Insert it into the BBB and plug it into your compute
 
 ## Installing network drivers
 
-Communication between the BBB and the host pc takes place through the Ethernet over USB network connection. In order to log into the BBB you need an ssh client and you may need some network drivers according to your operating system, as detailed below.
+Communication between Bela and the host pc takes place through the Ethernet over USB network connection. You may need some network drivers depending on your operating system, as detailed below. In order to log into Bela for advanced use you need an `ssh` client (optional).
 
 [MacOS users](#macos-users)
 
@@ -95,7 +101,17 @@ If you cannot see the IDE in the browser visit [Troubleshooting - Linux](#troubl
 
 ### Windows users
 
-If you're using Windows you'll need to install the following network drivers:
+If you're using Windows with a recent Bela image, then your board should not require any drivers.
+
+* Open a browser and go to [192.168.7.2](http://192.168.7.2) , if the IDE show ups then **you are all set** and you can go to [Build your first project](#build-your-first-project).
+
+If you cannot see the IDE in the browser visit [Troubleshooting - Windows](#troubleshooting---windows).
+
+##### **** LEGACY DOCUMENTATION ****
+
+**These notes are for users with legacy versions of Windows or of the Bela image**
+
+You'll need to install the following network drivers:
 * http://beagleboard.org/static/Drivers/Windows/BONE_D64.exe (Windows 64 bit) or 
 * http://beagleboard.org/static/Drivers/Windows/BONE_DRV.exe (Windows 32bit)
    * **Note**: Windows Driver Certification warning may pop up two or three times. Click "Ignore", "Install" or "Run"
