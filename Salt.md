@@ -44,7 +44,7 @@ Note that SWITCH1 and T1 are wired on two different pins, while the other T inpu
 
 ### LED and PWM
 
-The LEDs on Salt are bi-color LED, similar to the ones described [here](https://github.com/BelaPlatform/Bela/blob/master/examples/02-Digital/bicolor-LEDs/render.cpp). The state of the PWM pi AND the LED pin both concur to the color. Normally you would have a PWM signal running on the PWM pin. This can be a soft-PWM rectangle wave with a frequency of `samplingRate/32`, whose duty cycle you can adjust to balance the brightness of the two colors, see [this Pd patch](https://github.com/BelaPlatform/Bela/blob/dev-modular/examples/13-Salt/salt-demo/bela_enableLeds.pd) for instance). Alternatively, you could use the PWM peripheral on that pin.
+The LEDs on Salt are bi-color LED, similar to the ones described [here](https://github.com/BelaPlatform/Bela/blob/master/examples/02-Digital/bicolor-LEDs/render.cpp). The state of the PWM pi AND the LED pin both concur to the color. Normally you would have a PWM signal running on the PWM pin. This can be a soft-PWM rectangle wave with a frequency of `samplingRate/32`, whose duty cycle you can adjust to balance the brightness of the two colors, see [this Pd patch](https://github.com/BelaPlatform/Bela/blob/master/examples/13-Salt/salt-demo/bela_enableLeds.pd) for instance). Alternatively, you could use the PWM peripheral on that pin.
 Then in order to drive each LED you have the following option:
 - set the LED pin as an INPUT: LED off
 - set the LED pin as an OUTPUT, value 0: LED ON, red
@@ -61,7 +61,7 @@ Once you are done developing one or more patches, you may want to be able to run
 
 Once this is done, you can restart the board and you will be able to cycle through these patches (in alphabetical order) by hold-pressing the left-most switch for 1 second.
 
-In fact, the procedure above is the one used to pre-load the factory patches: those are the patches available in the examples tab under `13-Salt` (or [here](https://github.com/BelaPlatform/Bela/tree/dev-modular/examples/13-Salt)), copied to the `projects/` folder for your convenience (as explained [below](#advanced-build-a-salt-image). You can safely edit/remove them from the `projects` tab: they will be left untouched in the `examples`. 
+In fact, the procedure above is the one used to pre-load the factory patches: those are the patches available in the examples tab under `13-Salt` (or [here](https://github.com/BelaPlatform/Bela/tree/master/examples/13-Salt)), copied to the `projects/` folder for your convenience (as explained [below](#advanced-build-a-salt-image)). You can safely edit/remove them from the `projects` tab: they will be left untouched in the `examples`. 
 
 ## Custom faceplates
 
