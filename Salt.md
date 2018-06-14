@@ -69,26 +69,18 @@ Salt comes with a white aluminium face plate pre-installed and two spare clear a
 
 ## Updating Salt
 
-Support for Salt is currently provided only on the `dev-modular` branch of the Bela core code. In case you want to update your board, make sure you use the code from the `dev-modular` branch, following the instructions [here](https://github.com/BelaPlatform/Bela/wiki/Updating-Bela#getting-the-experimental-release).
+If you want to update your Salt, follow the instructions [here](https://github.com/BelaPlatform/Bela/wiki/Updating-Bela) to update your board.
 
 ### Advanced: build a Salt image
 
 If you want to build a Salt image from scratch, or if you update your image and want to make it salty again, you will have to:
 - grab an image release (v0.3.3 or above) from https://github.com/BelaPlatform/bela-image-builder/releases
 - flash it on an SD card (see [here](Manage-your-SD-card#flashing-the-bela-image))
-- boot the board with that image
-- clone the Bela git project on your computer, checkout the `dev-modular` repo and update the board:
-```
-git clone https://github.com/BelaPlatform/Bela
-cd Bela
-git checkout dev-modular
-./scripts/update_board -y
-```
+- update the code on your board as explained in the previous sectoin
+- boot the board with that image and the new code and run `/root/Bela/scripts/make_salt.sh`. This will change a configuration file in `/root/.bela/belaconfig` so that the board is recognized as "Salt".
 - optionally:
-  - copy the Salt examples to the `projects/` folder and make them runnable in a loop at startup. Run on the board:
+  - in order to copy the Salt examples to the `projects/` folder and make them runnable in a loop at startup, run on the board:
 ```
-ssh root@192.168.7.2
-cd Bela
-./scripts/make_examples_loop.sh
+/root/Bela/scripts/make_salt.sh --examples
 ```
 then reboot and make sure it works. You should be able to cycle through them by hold-pressing switch 1 for one second at a time.
