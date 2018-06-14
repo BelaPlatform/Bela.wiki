@@ -76,7 +76,7 @@ If you want to update your Salt, follow the instructions [here](https://github.c
 If you want to build a Salt image from scratch, or if you update your image and want to make it salty again, you will have to:
 - grab an image release (v0.3.3 or above) from https://github.com/BelaPlatform/bela-image-builder/releases
 - flash it on an SD card (see [here](Manage-your-SD-card#flashing-the-bela-image))
-- update the code on your board as explained in the previous sectoin
+- update the code on your board as explained in the previous section
 - boot the board with that image and the new code and run `/root/Bela/scripts/make_salt.sh`. This will change a configuration file in `/root/.bela/belaconfig` so that the board is recognized as "Salt".
 - optionally:
   - in order to copy the Salt examples to the `projects/` folder and make them runnable in a loop at startup, run on the board:
