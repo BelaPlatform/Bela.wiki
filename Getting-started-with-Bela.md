@@ -22,14 +22,15 @@ Before starting, make sure you have:
 * 4GB or larger micro-SD card
 * two audio adapter cables for audio in/out
 
-#### Bela 
+#### Bela
+
 ![Cape and BBB](https://github.com/BelaPlatform/bela/wiki/Images/cape_n_bela.jpg)
 
 Stack the Bela cape on top of the Beaglebone. Make sure all the pins from the cape fit into the socket header of the BBB and that no pin gets bent in the process.
 
 ![Sideview](https://github.com/BelaPlatform/bela/wiki/Images/sideview.jpg)
 
-#### Bela Mini
+#### Bela Mini
 
 If you ordered a starter kit from us, the BelaMini is already soldered to the PocketBeagle. If you ordered only a BelaMini cape, follow the enclosed instructions to connect it to the PocketBeagle.
 
@@ -107,7 +108,7 @@ If you're using Windows with a recent Bela image, then your board should not req
 
 If you cannot see the IDE in the browser visit [Troubleshooting - Windows](#troubleshooting---windows).
 
-##### **** LEGACY DOCUMENTATION ****
+##### **** LEGACY DOCUMENTATION ****
 
 **These notes are for users with legacy versions of Windows or of the Bela image**
 
