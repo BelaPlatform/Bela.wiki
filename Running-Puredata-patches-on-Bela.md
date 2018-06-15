@@ -47,6 +47,15 @@ In both cases, you need to have a file called `_main.pd` in your project folder,
 
 Most class-compliant USB MIDI devices are compatible with Bela. You can use the `[notein]` and `[ctlin]` objects to receive midinote and CC messages from the device. See the `hello-midi` example inside the Puredata examples folder for more information.
 
+### Using an externals folder
+
+If you want to use abstractions or externals with your Pd patch then the easiest way to do this is to simply include the abstractions in the project folder. If you want abstractions to be accessible from all Pd patches that you create (like setting the path for externals in regular Pd) then this can be done by creating a folder that contains your externals here: ```/root/Bela/projects/pd-externals```. 
+
+The default search path for a project is the one you find in [https://github.com/BelaPlatform/Bela/blob/master/core/default_libpd_render.cpp#L384-L385](https://github.com/BelaPlatform/Bela/blob/master/core/default_libpd_render.cpp#L384-L385): "." (current folder) and "../pd-externals/", which is the folder ```/root/Bela/projects/pd-externals```. This means that if you put something in either of those folders, your program will be able to open it. 
+The pd-externals folder does not exist by default, so you will need to create it if you want globally available externals.
+
+
+
 ## Libpd
 
 Libpd on Bela is a port of the original libpd with a few minor modifications to make it run smoothly in Bela's Xenomai environment. Libpd patches can be compiled from the IDE or from the command line using the supplied [build scripts](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts).
