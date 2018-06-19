@@ -69,7 +69,7 @@ Salt comes with a white aluminium face plate pre-installed and two spare clear a
 
 ## Updating Salt
 
-If you want to update your Salt, follow the instructions [here](https://github.com/BelaPlatform/Bela/wiki/Updating-Bela) to update your board.
+If you want to update your Salt, follow the instructions [here](https://github.com/BelaPlatform/Bela/wiki/Updating-Bela) to update your board, just like a regular Bela.
 
 ### Advanced: build a Salt image
 
