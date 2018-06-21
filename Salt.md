@@ -65,7 +65,7 @@ In fact, the procedure above is the one used to pre-load the factory patches: th
 
 ## Custom faceplates
 
-Salt comes with a white aluminium face plate pre-installed and one spare clear acrylic faceplates, to be used for your own custom designs. We will provide design files for these soon.
+Salt comes with a white aluminium face plate pre-installed and one spare clear acrylic faceplate, to be used for your own custom designs. We will provide design files for these soon.
 
 ## Updating Salt
 
