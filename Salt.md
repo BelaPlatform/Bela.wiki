@@ -38,9 +38,24 @@ LED 4 out: digital channel 9
 PWM out (for LEDs): digital channel 7
 ```
 
-### Digital inputs
+### Voltage ranges and corresponding digital ranges
 
-Note that SWITCH1 and T1 are wired on two different pins, while the other T inputs are hardwired to the corresponding switches.
+| Name        | Coupling | Voltage range  | Digital range | Notes                                                 |
+|-------------|----------|----------------|---------------|-------------------------------------------------------|
+| Audio Out   | DC       | -5.3V:5.3V     | -1:1          |                                                       |
+| Audio In    | AC       | 11.3v pk-to-pk | -1:1          | adjustable with the PGA gain                          |
+| CV Out      | DC       | -5V:5V         | 0:1           |                                                       |
+| CV In       | DC       | 10v pk-to-pl   | 0:1           | range is adjustable with the corresponding pot        |
+| Trigger Out | DC       | 0:5V           | 0:1           |                                                       |
+| Trigger In  | DC       | 0:5V           | 0:1           | T in 2/3/4 are OR-wired with the corresponding switch |
+
+### CV inputs
+
+The potentiometers act as an offset for the corresponding CV input. This allows to accommodate input ranges from -10V:0V to 0V:10V. When no signal is present at the CV input, the pot can cover the whole range.
+
+### Trigger inputs
+
+Note that SWITCH1 and T1 are wired on two different Bela input pins, while the other T inputs are hardwired to the corresponding switches.
 
 ### LED and PWM
 
