@@ -51,7 +51,7 @@ PWM out (for LEDs): digital channel 7
 
 ### CV inputs
 
-The potentiometers act as an offset for the corresponding CV input. This allows to accommodate input ranges from -10V:0V to 0V:10V. When no signal is present at the CV input, the pot can cover the whole range.
+The potentiometers act as an offset for the corresponding CV input. This allows to accommodate input ranges from -10V:0V to 0V:10V. When no signal is present at the CV input, the pot covers the whole digital range.
 
 ### Trigger inputs
 
