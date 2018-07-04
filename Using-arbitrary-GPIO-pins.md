@@ -15,7 +15,7 @@ Pick a pin that is not in use by Bela and look up the GPIO number in the corresp
 
 #### BelaMini (PocketBeagle)
 
-The PocketBeagle does not have a nice and exhaustive list as the BeagleBone. You will first have to look at the [BelaMini pinout](../Images/BelaMiniPinout.png) and identify an available pin that can work as a GPIO. Once you identify your desired pin, search for the pin name(e.g.: P1.31) in [this (hard to parse) page](https://github.com/beagleboard/capes/blob/master/README.mediawiki). From the column containing the pin name, look for the value of the "Control register" and "Mux mode 7" lines.
+The PocketBeagle does not have a nice and exhaustive list as the BeagleBone. You will first have to look at the [BelaMini pinout](Images/BelaMiniPinout.png) and identify an available pin that can work as a GPIO. Once you identify your desired pin, search for the pin name(e.g.: P1.31) in [this (hard to parse) page](https://github.com/beagleboard/capes/blob/master/README.mediawiki). From the column containing the pin name, look for the value of the "Control register" and "Mux mode 7" lines.
 We will call the "Control register" value "ADDR" from now on. The "Mux mode 7" line should look something like `gpio x.yy`. 
 To find out the GPIO number(in order to access it with your code), you will need to get the value of the expression `x * 32 + yy`. For instance, `P1.31` has ADDR = `9A0` and the Mux mode 7 value is `gpio 3.18`, therefore the gpio number is `3 * 32 + 18`, that is 114 (this should match the number in the BelaMini pinout).
 
