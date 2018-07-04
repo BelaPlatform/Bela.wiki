@@ -9,9 +9,7 @@ The Bela audio expander capelet does not use any additional pins from `P8` or `P
 
 The pin diagram for the I/O and power is available on the on-board IDE and online [here](http://bela.io/belaDiagram/).
 
-An up-to-date list of the pins an pinmuxer settings can be found in the [Bela device trees and overlays](https://github.com/BelaPlatform/Bela/tree/master/resources).
-
-
+An up-to-date list of the pins an pinmuxer settings can be found in the [Bela device trees and overlays](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/BB-BELA-B2.dts).
 
 Below is a summary of the pins used on Bela:
 
@@ -58,7 +56,7 @@ Uses both McASP channel 0 and I2C bus 2
 
 ## Bela digital I/O
 
-On the BeagleBone:
+On the BeagleBone (Bela):
 ```
 "P8.07", 0x90 0x27 /* MODE7 | INPUT | GPIO */
 "P8.08", 0x94 0x27 /* MODE7 | INPUT | GPIO */
@@ -78,7 +76,7 @@ On the BeagleBone:
 "P8.30", 0xec 0x27 /* MODE7 | INPUT | GPIO */
 ```
 
-On the PocketBeagle:
+On the PocketBeagle (BelaMini):
 ```
 "P2.01", 0x48 0x27 /* MODE7 | INPUT | GPIO1[18] */
 "P2.02", 0x6c 0x27 /* MODE7 | INPUT | GPIO1[27] */
