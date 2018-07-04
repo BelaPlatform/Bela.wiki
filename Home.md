@@ -83,6 +83,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 ### Learn more
 
+* [[ Using arbitrary GPIO pins ]]
+
 * [[ Learn about the BeagleBone Black ]]
 
 * [[ Fast math functions ]]
