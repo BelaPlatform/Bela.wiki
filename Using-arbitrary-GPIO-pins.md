@@ -8,18 +8,18 @@ Most pins of the BeagleBone or the PocketBeagle can perform different functions.
 Whatever you do, make sure you do not use any of the pins used by Bela (these are highlighted in the documents below).
 In order to proceed, you will need the pinmuxer address (ADDR) and the GPIO number. How to retrieve these varies depending on the board you have.
 
-#### Bela (BeagleBone)
+#### Bela (BeagleBone)
 
 Here is a list of the pins on the BeagleBone and the pins used by Bela. diagram ([P8](https://github.com/BelaPlatform/Bela/wiki/BeagleboneBlackBelaP8HeaderTable.pdf), [P9](https://github.com/BelaPlatform/Bela/wiki/BeagleboneBlackBelaP9HeaderTable.pdf)).
 Pick a pin that is not in use by Bela and look up the GPIO number in the corresponding column and the pinmuxer address in the ADDR/OFFSET column. The ADDR value starts with 8 or 9 (remove the leading `0x` when using this value below).
 
-#### BelaMini (PocketBeagle)
+#### BelaMini (PocketBeagle)
 
 The PocketBeagle does not have a nice and exhaustive list as the BeagleBone. You will first have to look at the [BelaMini pinout](Images/BelaMiniPinout.png) and identify an available pin that can work as a GPIO. Once you identify your desired pin, search for the pin name(e.g.: P1.31) in [this (hard to parse) page](https://github.com/beagleboard/capes/blob/master/README.mediawiki). From the column containing the pin name, look for the value of the "Control register" and "Mux mode 7" lines.
 We will call the "Control register" value "ADDR" from now on. The "Mux mode 7" line should look something like `gpio x.yy`. 
 To find out the GPIO number(in order to access it with your code), you will need to get the value of the expression `x * 32 + yy`. For instance, `P1.31` has ADDR = `9A0` and the Mux mode 7 value is `gpio 3.18`, therefore the gpio number is `3 * 32 + 18`, that is 114 (this should match the number in the BelaMini pinout).
 
-### Pinmuxer setting
+### Pinmuxer setting
 
 Once you have the `ADDR` value you can check what is the current pinmuxer setting for that pin (e.g.: for `P9_11` on the BeagleBone, it is `0x870`) and then running on the board:
 ```
@@ -32,7 +32,7 @@ pin 28 (44e10870.0) 00000027 pinctrl-single
 which denotes that the pin is in mode `27`, which corresponds to GPIO, receiver enabled, pulldown (see notes at the bottom of the pin diagram files above), so you are good to go.
 If the pin is not set as a GPIO (and it is not used by Bela), then you can set it to GPIO by using the [`config-pin` utility](https://github.com/cdsteinkuehler/beaglebone-universal-io/blob/master/config-pin) or loading an appropriate device tree overlay.
 
-### Accessing a pin
+### Accessing a pin
 
 #### From the command line
 
