@@ -85,6 +85,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Using arbitrary GPIO pins ]]
 
+* [[ Load a device tree overlay ]]
+
 * [[ Learn about the BeagleBone Black ]]
 
 * [[ Fast math functions ]]
