@@ -51,7 +51,7 @@ Uses both McASP channel 0 and I2C bus 2
 ## Bela button
 
 ```
-"P9.27", 0x1a4 0x37  /* gpio3[19] | MODE7 | INPUT | pullup */
+"P9.27" (Bela) or P2.34 (BelaMini), 0x1a4 0x37  /* gpio3[19] | MODE7 | INPUT | pullup*/ 
 ```
 
 ## Bela digital I/O
