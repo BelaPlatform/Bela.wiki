@@ -118,7 +118,7 @@ Options passed to `make` have to be semicolon-separated in the text box and shou
 make <default arguments> AT= COMPILER=gcc CFLAGS="-I./myincludes -I./myotherincludes"
 ```
 you should then write the following into the `Makefile parameters` textbox:
-AT=;COMPILER=gcc;CFLAGS=-I./myincludes -I./myotherincludes;
+`AT=;COMPILER=gcc;CFLAGS=-I./myincludes -I./myotherincludes;`
 
 Note that you will have to manually [clean the project](#managing-projects) in order for the objects to be recompiled with the new flags.
 
