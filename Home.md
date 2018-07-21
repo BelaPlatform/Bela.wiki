@@ -49,13 +49,15 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Manage your SD card ]]
 
- * [ Flashing a disk image to an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#flashing-an-sd-card)
+    * [ Flashing a disk image to an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#flashing-an-sd-card)
 
- * [ Backing up an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#backing-up-your-sd-card)
+    * [ Backing up an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#backing-up-your-sd-card)
 
- * [ Resizing a file system on an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#resizing-filesystems-on-an-existing-sd-card)
+    * [ Resizing a file system on an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#resizing-filesystems-on-an-existing-sd-card)
 
-  * [ Copying the SD card to the eMMC ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#copying-the-sd-card-to-the-emmc)
+    * [ Copying the SD card to the eMMC ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#copying-the-sd-card-to-the-emmc)
+
+* [[ Recover from stuck in reboot loop ]]
 
 * [[ Using the Audio Expander Capelet ]]
 
