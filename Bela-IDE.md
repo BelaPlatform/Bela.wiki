@@ -122,6 +122,10 @@ you should then write the following into the `Makefile parameters` textbox:
 
 Note that you will have to manually [clean the project](#managing-projects) in order for the objects to be recompiled with the new flags.
 
+### Passing custom command-line arguments to the running program
+
+Some of the command line arguments for the running program are automatically generated from the project settings. However, you can specify some additional arguments in the "User command line arguments" textbox. See [here](https://github.com/BelaPlatform/Bela/wiki/Bela-command-line-arguments) for some of the default options available, or run the program with `--help` once to see all those available for your specific program.
+
 ## Loading examples
 
 In the examples tab you will find many examples that cover most aspects of what's possible with Bela. Examples are arranged into topics to make them easy to navigate and can be loaded by clicking on the project name. These examples are good foundations to start building your own projects and we recommend saving a copy with a different name and experimenting with parameters and growing projects from there. 
