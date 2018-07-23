@@ -64,7 +64,18 @@ Make sure that the SD card is inserted and it is unmounted (as explained in the 
 ```bash
 $ sudo dd if=/path/to/inputFile.img of=/dev/mydisk bs=1024k
 ```
-Again, using `of=/dev/rmydisk` when on a Mac will perform the write faster.
+Again, using `of=/dev/rmydisk` (add an `r` just after `/dev/`) when on a Mac will perform the write faster.
+
+### Verifying the image
+
+Once the `dd` command above returns, remove the SD card and re-insert it in your computer. It should come up on your system as an external driver "BELABOOT". If it does, then you are probably good to go. Put the SD card in your Bela and fire it up.
+If it doesn't, then check the steps above; in particular: did you run the `unxz` line?
+
+### Booting problems
+
+If you are on Bela Mini, a correctly flashed SD card will boot properly straight away. On Bela, whether a correctly flashed SD card the image will boot or not will depend on the content of the built-in memory. For instance, if you have a v0.3.4 or newer image on the SD card and a v0.3.3 or earlier image on the eMMC, the board will not boot 
+
+In such a case, in order to boot from the SD card, you will have to jumper pin `P8_43` to `P8_01` (GND) before you power on the board, to force the board to boot from the SD card. This is equivalent to pressing and holding the "USER" button on the BeagleBone (at the back just above the SD card slot), however the button tends to be fiddly, so jumpering is often preferred (but the button is a good alternative if you don't have jumper wires at hand, it may just require more than one attempt). Once the board boots successfully, you should run `/opt/Bela/bela_bootloader.sh` once in order to copy the new bootloader to the eMMC so that next time it will boot without the jumpering/USER button.
 
 ***
 
