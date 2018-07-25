@@ -73,7 +73,7 @@ If it doesn't, then check the steps above; in particular: did you run the `unxz`
 
 ### Booting problems
 
-If you are on Bela Mini, a correctly flashed SD card will boot properly straight away. On Bela, whether a correctly flashed SD card the image will boot or not will depend on the content of the built-in memory. For instance, if you have a v0.3.4 or newer image on the SD card and a v0.3.3 or earlier image on the eMMC, the board will not boot 
+If you are on Bela Mini, a correctly flashed SD card will boot properly straight away. On Bela, whether a correctly flashed SD card the image will boot or not will depend on the content of the built-in memory. For instance, if you have a Bela v0.3.4 or newer image on the SD card and a Bela v0.3.3 or earlier (or any beagleboard.org) image on the eMMC, the board will not boot from the SD card.
 
 In such a case, in order to boot from the SD card, you will have to jumper pin `P8_43` to `P8_01` (GND) before you power on the board, to force the board to boot from the SD card. This is equivalent to pressing and holding the "USER" button on the BeagleBone (at the back just above the SD card slot), however the button tends to be fiddly, so jumpering is often preferred (but the button is a good alternative if you don't have jumper wires at hand, it may just require more than one attempt). Once the board boots successfully, you should run `/opt/Bela/bela_bootloader.sh` once in order to copy the new bootloader to the eMMC so that next time it will boot without the jumpering/USER button.
 
