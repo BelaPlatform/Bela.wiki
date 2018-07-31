@@ -104,7 +104,7 @@ If you cannot see the IDE in the browser visit [Troubleshooting - Linux](#troubl
 
 If you're using Windows with a recent Bela image, then your board should not require any drivers.
 
-* Open a browser and go to [192.168.7.2](http://192.168.7.2) , if the IDE show ups then **you are all set** and you can go to [Build your first project](#build-your-first-project).
+* Open a browser and go to [192.168.6.2](http://192.168.6.2), if the IDE shows up then **you are all set** and you can go to [Build your first project](#build-your-first-project).
 
 If you cannot see the IDE in the browser visit [Troubleshooting - Windows](#troubleshooting---windows).
 
@@ -243,6 +243,14 @@ In case none of the above works and you have the possibility to connect the Beag
 ```bash
 $ ssh 1.2.3.4
 ```
+
+You could also try to log in over serial: when connected to the host, Bela will show up also as a serial device, you should find it under `/dev/tty.usbmodem__bela_*` where `*` will be one or more digits. You should therefore be able to do 
+
+```
+screen /dev/tty.usbmodem__bela_* 115200
+```
+
+and then insert the user `root` when prompted. Once logged in, you may be able to inspect the behaviour of the board and possibly troubleshoot it from the inside.
 
 If not even this works, then you may have a faulty unit or a faulty SD card. Try first to re-flash the SD card or use a different SD card. If that fails, please get in touch with us at info [at] bela.io.
 
