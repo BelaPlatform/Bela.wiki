@@ -113,7 +113,7 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 ### Resources
 
-* [[ Pins used by the Bela cape ]]
+* [[ Pins used by Bela ]]
 
 * [[ Fritzing file]]
 
