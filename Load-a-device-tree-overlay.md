@@ -35,15 +35,15 @@ Then reboot and it should work.
 
 ### Image v0.3.3 or earlier
 
-You have to run the following from a terminal to load the overlay at runtime:
+On earlier images, you have to run the following from a terminal to load the overlay at runtime:
 ```
 echo BB-UART4 > $SLOTS
 ```
-note that in this case we are not using the full path to the overlay file, but only the filename without the laste 10 characters (`-XXXX.dtbo`).
+note that in this case we are not using the full path to the overlay file, but only the filename without the last 10 characters (`-XXXX.dtbo`). This method also works on any Bela board (not BelaMini).
 
 The variable `$SLOTS` is defined in `/root/.bashrc`, and it evaluates to `/sys/devices/platform/bone_capemgr/slots` for images starting from `v0.3.0`, or `/sys/devices/bone_capemgr.?/slots` for earlier images.
 
-### `config-pin`
+### `config-pin`
 
 `config-pin` is a utility (available starting from Bela image `v0.3.0`) to set the function of individual pins at runtime. This is particularly useful when you simply want to use a pin as a GPIO, as opposed to toggling multiple pins at once or enabling a peripheral, but it can also be used as a full replacement for a device tree overlay, although you will have to configure each pin individually. On BelaMini, you can use `config-pin` out of the box. On Bela, you have to load the `/lib/firmware/cape-universala-00A0.dtbo` overlay (using one of the techniques above) first in order for `config-pin` to work.
 
