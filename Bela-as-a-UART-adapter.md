@@ -54,7 +54,7 @@ Note that this will temporarily prevent the Bela programs from running, and you 
 #### Wiring
 
 * Identify the pins corresponding to UART4 on the Bela1.
-  * see [above](#Picking-a-UART-port) for the UART4 pins.
+  * see [above](#picking-a-uart-port) for the UART4 pins.
   * additionally, you will need a `GND` pin (e.g.: `P9_01` on the BeagleBone/Bela and `P1_16` on PocketBeagle/BelaMini.
 
 * Identify the pins corresponding to UART0 on the Bela2.
