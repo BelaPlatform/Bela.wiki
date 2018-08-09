@@ -105,6 +105,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Developing for the IDE ]]
 
+* [[ Bela as a UART adapter ]]
+
 * [[ Nerdy notes ]]
 
 * [[ Style guide ]]
