@@ -29,7 +29,7 @@ You can then use the regular Linux interface to connect to the port, for instanc
 
 ### A practical example: using Bela to connect via UART to another Bela board
 
-Once you have a Bela properly configured as above (let's call it Bela1), you can for instance try to connect into another Bela board (Bela2). This can be useful for troubleshooting Bela2, especially in the case when it does not show up as a network interface on the host. Each Bela board by default uses the UART0 port to spit out the system log and to provide remote access over UART.
+Once you have a Bela properly configured as above (let's call it Bela1), you can for instance try to connect into another Bela board (Bela2). This can be useful for troubleshooting Bela2, especially in the case when it does not boot properly, or it does not show up as a network interface on the host. Each Bela board by default uses the UART0 port to spit out the system log and to provide remote access over UART.
 
 #### Preparing Bela2
 
@@ -86,9 +86,8 @@ screen /dev/ttyG4 115200
 (or use `/dev/ttyS4` if you are on Bela image earlier than `v0.3.0`).
 * turn on Bela2
 
-* You will see first the u-boot log and then - if Linux starts successfully - the Linux log, until you get prompted with a login screen.
+* You will see first the u-boot log. If there is a problem with starting Linux, you will see an error and the log will stop. If Linux starts successfully, you will see the Linux log, until you get prompted with a login screen.
 * Enter `root` as the user, no password is needed.
-* You are now logged into Bela2!
-
-
+* You are now logged into Bela2.
+* If you are here to troubleshoot the network connection over the USB port to the host, start off with `ip a`: do the `usb0` and `usb1` devices show up and have an IP address? Then check with `lsmod` that modules `libcomposite`, `usb_f_ecm`, `usb_f_rndis` are loaded. If they are not there, Check the system log `dmesg` for any errors regarding these modules.
 
