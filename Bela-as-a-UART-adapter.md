@@ -11,7 +11,7 @@ A number of UART ports are available on the BeagleBone (Bela) and Pocket Beagle 
   * UART4_RXD: `P2_05`
   * UART4_TXD: `P2_07`
 
-### Enabling the UART port
+### Enabling the UART port
 
 In order to enable the UART port, you have to load a device tree overlay that takes care of enabling the peripheral and multiplexing the pins. This is explained in detail [here](https://github.com/BelaPlatform/Bela/wiki/Load-a-device-tree-overlay), using the very UART4 port as an example.
 
@@ -27,11 +27,11 @@ The UART ports are showing up as device files on the Bela board:
 
 You can then use the regular Linux interface to connect to the port, for instance with `open()`, `read()` and `write()`, `close()` operations on the device file from a C program, or directly from the terminal, for instance using the `screen` command. The approach you chose depends on the device you are connecting to and the operations you need to perform.
 
-### A practical example: using Bela to connect via UART to another Bela board
+### A practical example: using Bela to connect via UART to another Bela board
 
 Once you have a Bela properly configured as above (let's call it Bela1), you can for instance try to connect into another Bela board (Bela2). This can be useful for troubleshooting Bela2, especially in the case when it does not show up as a network interface on the host. Each Bela board by default uses the UART0 port to spit out the system log and to provide remote access over UART.
 
-#### Preparing Bela2
+#### Preparing Bela2
 
 If Bela2 is a Bela board on a BeagleBone, there is no software preparation needed. However, you will need to [remove the Bela cape](https://www.youtube.com/watch?v=NM_Ax4K84r8) in order to access the UART0 pins, which are on a header on the BeagleBone itself. You will then need socket-to-pin jumper wires.
 
@@ -51,7 +51,7 @@ so that it becomes
 
 Note that this will temporarily prevent the Bela programs from running, and you will have to reverse the change and reboot the board in order for the Bela programs to work again.
 
-#### Wiring
+#### Wiring
 
 * Identify the pins corresponding to UART4 on the Bela1.
   * see [above](#Picking-a-UART-port) for the UART4 pins.
