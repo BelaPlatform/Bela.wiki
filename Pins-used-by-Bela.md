@@ -1,11 +1,14 @@
 The BeagleBone provides two expander headers: [P8](
-BeagleboneBlackBelaP8HeaderTable.pdf) and [P9](BeagleboneBlackBelaP9HeaderTable.pdf).
+BeagleboneBlackBelaP8HeaderTable.pdf) and [P9](BeagleboneBlackBelaP9HeaderTable.pdf), while the PocketBeagle has ([P1 and P2](https://raw.githubusercontent.com/wiki/BelaPlatform/Bela/Images/BelaMiniPinout.png)). Details for the functions of all the pins are available in [this somewhat hard-to-parse document](https://github.com/beagleboard/capes/blob/master/README.mediawiki).
 
 The Bela cape uses pin `24` on header `P8` and pins `10-15-17-18-19-20-21-22-23-24-25-26-28-29-30-31` on header `P9`, plus power and ground.
 Additionally, a number of pins are used for the digital I/O: pins `7-8-9-10-11-12-15-16-18-27-28-29-30` on header `P8` and pins `12-14-16` on `P9`. These can be disabled in software if they are needed for other uses.
 
 The Bela multiplexer capelet additionally uses pins `41-42-43-44-45-46` on `P8`.
 The Bela audio expander capelet does not use any additional pins from `P8` or `P9`.
+
+The BelaMini pocket cape uses pins `5-6-8-9-10-11-12-26-28-29-33-36` on `P1` and pins `26-30-32-34` on `P2`, plus power and ground.
+Additionally, a number of pins are used for the digital I/O: pins `1-2-4-6-8-10--18-20-22-24-25-27-35` on header `P2` and pins `30-32-35` on `P1` and pins `P1_02` and `P1_04` are used for the on-board LED. These can be disabled in software if they are needed for other uses.
 
 The pin diagram for the I/O and power is available on the on-board IDE and online [here](http://bela.io/belaDiagram/).
 
@@ -14,6 +17,8 @@ An up-to-date list of the pins an pinmuxer settings can be found in the [Bela de
 Below is a summary of the pins used on Bela:
 
 # Bela cape
+
+These are the details for the Bela cape. Where not specified, corresponding pins are used on BelaMini. Refer to the complete pin diagram above for more details.
 
 ## Audio codec
 
@@ -103,7 +108,7 @@ On the PocketBeagle (BelaMini):
 "P1.04", 0xec 0x27 /* MODE7 | INPUT | GPIO2[25], red LED */
 ```
 
-## I2C1 header (broken out to the molex connector on the Bela cape but unused)
+## I2C1 header (broken out to the molex connector on the Bela cape but unused on the board)
 
 ```
 "P9.26", 0x180 0x73 /* i2c1_sda, MODE3 | INPUT_PULLUP | SLEWCTRL_SLOW */
