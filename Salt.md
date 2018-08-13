@@ -53,9 +53,10 @@ PWM out (for LEDs): digital channel 7
 
 The potentiometers act as an offset for the corresponding CV input. This allows to accommodate input ranges from -10V:0V to 0V:10V. When no signal is present at the CV input, the pot covers the whole digital range.
 
-### Trigger inputs
+### Trigger inputs and buttons
 
-Note that SWITCH1 and T1 are wired on two different Bela input pins, while the other T inputs are hardwired to the corresponding switches.
+Trigger inputs T2, T3, T4 are hardwired to the corresponding buttons: pressing the button corresponds to pressing the button.
+SWITCH1 and T1 are wired on two different Bela input pins, but they can be `OR'ed` together in software. The Pd abstractions `[bela_trigIn]` and `[bela_trigIn~]`, for instance, virtually connect together SWITCH1 and T1, making the behaviour of these the same as that of the other buttons. However, be aware that hold-pressing SWITCH1 for more than 2 seconds may trigger the system action associated with it (typically: stop the current program).
 
 ### LED and PWM
 
