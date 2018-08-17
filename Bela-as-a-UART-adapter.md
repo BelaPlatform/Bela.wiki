@@ -81,9 +81,9 @@ Once all the above preparation steps are done, you can then use UART4 on Bela1 t
 * turn off Bela2
 * Run the following command on Bela1:
 ```
-screen /dev/ttyG4 115200
+screen /dev/ttyS4 115200
 ```
-(or use `/dev/ttyS4` if you are on Bela image earlier than `v0.3.0`).
+(or use `/dev/ttyG4` if you are on Bela image earlier than `v0.3.0`).
 * turn on Bela2
 
 * You will see first the u-boot log. If there is a problem with starting Linux, you will see an error and the log will stop. If Linux starts successfully, you will see the Linux log, until you get prompted with a login screen.
