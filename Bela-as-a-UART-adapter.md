@@ -90,4 +90,4 @@ screen /dev/ttyS4 115200
 * Enter `root` as the user, no password is needed.
 * You are now logged into Bela2.
 * If you are here to troubleshoot the network connection over the USB port to the host, start off with `ip a`: do the `usb0` and `usb1` devices show up and have an IP address? Then check with `lsmod` that modules `libcomposite`, `usb_f_ecm`, `usb_f_rndis` are loaded. If they are not there, Check the system log `dmesg` for any errors regarding these modules.
-
+* Once you are done, to exit from the `screen`, do `ctrl-a`(to switch to command mode) and :quit. 
