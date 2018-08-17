@@ -20,10 +20,10 @@ In order to enable the UART port, you have to load a device tree overlay that ta
 The UART ports are showing up as device files on the Bela board:
 
 * On Bela image older than v0.3.0
-  * the UART ports can be found at `/dev/ttySx`, where `x` is the number of the UART port. Port 4, for instance, would be `/dev/ttyS4`.
+  * the UART ports can be found at `/dev/ttyGx`, where `x` is the number of the UART port. Port 4, for instance, would be `/dev/ttyG4`.
 
 * On Bela v0.3.0 or newer
-  * the UART ports can be found at `/dev/ttyGx`, where `x` is the number of the UART port. Port 4, for instance, would be `/dev/ttyG4`.
+  * the UART ports can be found at `/dev/ttySx`, where `x` is the number of the UART port. Port 4, for instance, would be `/dev/ttyS4`.
 
 You can then use the regular Linux interface to connect to the port, for instance with `open()`, `read()` and `write()`, `close()` operations on the device file from a C program, or directly from the terminal, for instance using the `screen` command. The approach you chose depends on the device you are connecting to and the operations you need to perform.
 
