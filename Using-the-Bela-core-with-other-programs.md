@@ -90,7 +90,7 @@ main()
 }
 ```
 
-## Testing
+## Testing
 
 Run your program, inspect the values of the `BelaContext*` passed to `setup()` and make sure they match those you request through `Bela_defaultSettings()`: if you request some invalid settings, they will be fixed by the time `setup()` is called.
 While the program is running, check `cat /proc/xenomai/sched/stat` (or `cat /proc/xenomai/stat` on older images) to make sure your audio thread does not have an increasing number of mode switches.
