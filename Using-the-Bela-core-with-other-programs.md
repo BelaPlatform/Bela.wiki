@@ -22,7 +22,7 @@ note  that the two `.wrappers` files are used to tell the linker to replace the 
 I seem to remember that using C++ threads or mutexes makes the wrappers unusable (because these would require the `libstdc++` shared library to be re-linked with the wrappers or something similar).
 Follow instructions [here](http://xenomai.org/2014/08/porting-a-linux-application-to-xenomai-dual-kernel/#Chasing_the_unwanted_mode_switches) to debug mode switches.
 
-## Usage
+## Usage
 
 Your program will have to make the calls to the Bela API, pretty much similarly to how `Bela/core/default_main.cpp` does, here is a stripped-down version of it:
 ```
