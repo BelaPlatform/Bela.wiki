@@ -49,7 +49,7 @@ We assume for the rest of this document that your SD card is `/dev/mydisk`. Othe
 * select a disk (e.g.: sdc, disk3, mmcblk0) and _not_ a partition (e.g.: sdc1, disk3s1, mmcblk0p0)
 * select the correct disk (you could delete the entire content of your computer if you were to write to the wrong disk).
 
-## Unmount the SD card partitions
+#### Unmount the SD card partitions
 Always start by unmounting the SD card. 
 ```bash
 # on Linux:
@@ -58,7 +58,7 @@ $ sudo umount /dev/mydisk
 $ sudo diskutil unmountDisk /dev/mydisk
 ```
 
-### Writing the image to the SD card
+#### Writing the image to the SD card
 
 Make sure that the SD card is inserted and it is unmounted (as explained in the previous step) and:
 ```bash
