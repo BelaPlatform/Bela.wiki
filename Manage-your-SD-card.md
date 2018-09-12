@@ -68,8 +68,8 @@ Again, using `of=/dev/rmydisk` (add an `r` just after `/dev/`) when on a Mac wil
 
 ### Verifying the image
 
-Once the `dd` command above returns, remove the SD card and re-insert it in your computer. It should come up on your system as an external driver "BELABOOT". If it does, then you are probably good to go. Put the SD card in your Bela and fire it up.
-If it doesn't, then check the steps above; in particular: did you run the `unxz` line?
+Once the `dd` command above returns (or Win32 Disk Imager has finished), remove the SD card and re-insert it in your computer. It should come up on your system as an external driver "BELABOOT". If it does, then you are probably good to go. Put the SD card in your Bela and fire it up.
+If it doesn't, then check the steps above; in particular: did you run the `unxz` line / did you uncompress the image file before flashing?
 
 ### Booting problems
 
