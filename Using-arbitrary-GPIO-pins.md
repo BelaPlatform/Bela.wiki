@@ -6,8 +6,8 @@ Bela provides 16 digital I/O channels, which are sampled synchronously to the au
 ### Finding an available pin
 
 Most pins of the BeagleBone or the PocketBeagle can perform different functions. The one function that is currently enabled depends on the pinmuxer (pin-multiplexer) controller. In order for a pin to work as a GPIO, you will have to make sure that the pinmuxer settings for the corresponding pin are in mode 7 (GPIO). Note that any of the pins normally used by Bela for digital I/O are already correctly configured as GPIO, but you will not be able to use them with the method below while Bela is running with digital enabled. However, you can disable the digital I/O in Bela and safely access those pins for your own use while a Bela program is running (so you can skip the steps below and jump to "Using a GPIO pin" below).
-Whatever you do, make sure you do not use any of the pins used by Bela (these are highlighted in the documents below).
-In order to proceed, you will need the pinmuxer address (ADDR) and the GPIO number. How to retrieve these varies depending on the board you have.
+Whatever you do, make sure you do not use any of the other pins used by Bela (these are highlighted in the documents below).
+In order to proceed, you will need the pinmuxer address (ADDR) and the GPIO number. How to retrieve these varies depending on the board you have:
 
 #### Bela (BeagleBone)
 
