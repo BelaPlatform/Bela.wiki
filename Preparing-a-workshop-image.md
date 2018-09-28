@@ -24,3 +24,5 @@ Sometimes you deal with older BeagleBones with smaller eMMCs. If that is the cas
 ```
 rm -rf /opt/xenomai-3/ /opt/seasocks/ /opt/dtb-rebuilder/ /opt/bb.org-dtc /opt/bb.org-overlays /opt/am335x_pru_package/ /opt/checkinstall /opt/rtdm_pruss_irq/ /var/lib/apt/lists/
 ```
+
+Please DO NOT use such an image for production: use it only for the workshop board with smaller eMMC.
