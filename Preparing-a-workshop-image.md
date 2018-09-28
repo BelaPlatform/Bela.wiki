@@ -16,3 +16,11 @@ Test it out / use it:
 * Open a file in `examples/13-workshop/your-favourite-subfolder`, edit it, hit save and that project should start building in the IDE window.
 
 NOTE: the IDE must be open for the `workshop_watcher` to work. When running the workshop it is convenient to make them do a live tour of the IDE, so you make sure they have the tab open before you open the `workshop_watcher`.
+
+### Resize image for smaller eMMCs
+
+Sometimes you deal with older BeagleBones with smaller eMMCs. If that is the case, you shall run the following on the SD card, before flashing the eMMCS, in order to delete ~200MB of unnecessary files:
+
+```
+rm -rf /opt/xenomai-3/ /opt/seasocks/ /opt/dtb-rebuilder/ /opt/bb.org-dtc /opt/bb.org-overlays /opt/am335x_pru_package/ /opt/checkinstall /opt/rtdm_pruss_irq/ /var/lib/apt/lists/
+```
