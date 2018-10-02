@@ -13,6 +13,6 @@ J1 provides a way to power the speaker amplifiers on the BeagleBone Green, which
 
 The PocketBeagle comes with support for LiPo batteries. On P2 header Pin 14 is the positive input for a single cell lithium (lion/lipo) battery. P2 Pin 15 is the battery ground.
 
-In order to switch on the Bela it is necessary to connect P2 Pin 12 to GND and then to disconnect it, like a switch. This is acting as the main button on the PocketBeagle and is a good place to attach a master power switch if you are embedding your project. 
+In order to switch on Bela it is necessary to connect P2 Pin 12 to GND and then to disconnect it, like a switch. This is acting as the main button on the PocketBeagle and is a good place to attach a master power switch if you are embedding your project. 
 
 The data sheet lists a max input of 7V but this is the Absolute Max voltage so you should operate below this level or risk damaging the chip. Lower voltages are recommended like the common 3.7V.
