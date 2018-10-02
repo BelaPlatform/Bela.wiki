@@ -9,7 +9,7 @@ J1 provides a way to power the speaker amplifiers on the BeagleBone Green, which
 
 **Important:** only 5V power supplies of the correct polarity should be used with the barrel connector or J1. Connecting more than 5V to the barrel connector, or connecting the supply backwards, may destroy the BeagleBone Black and the Bela cape.
 
-## Using LiPo batteries with the Bela Mini
+## Using LiPo batteries with Bela Mini
 
 The PocketBeagle comes with support for LiPo batteries. On P2 header Pin 14 is the positive input for a single cell lithium (lion/lipo) battery. P2 Pin 15 is the battery ground.
 
