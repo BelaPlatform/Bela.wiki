@@ -16,3 +16,6 @@ The PocketBeagle comes with support for LiPo batteries. On P2 header Pin 14 is t
 In order to switch on Bela it is necessary to connect P2 Pin 12 to GND and then to disconnect it, like a switch. This is acting as the main button on the PocketBeagle and is a good place to attach a master power switch if you are embedding your project. 
 
 The data sheet lists a max input of 7V but this is the Absolute Max voltage so you should operate below this level or risk damaging the chip. Lower voltages are recommended like the common 3.7V.
+
+![Bela](https://github.com/BelaPlatform/bela/wiki/Images/BATTERY/lipo-powered.jpg)
+
