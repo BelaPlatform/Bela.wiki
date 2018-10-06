@@ -20,7 +20,7 @@ This setup is all tested on Eclipse Oxygen 3a.
 
 You can install this from here : http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/oxygen3a
 
-
+You also need to have done a build from the Bela Web Interface, this is required to generate some of the files we will copy from the Bela.
 ***
 
 
