@@ -10,4 +10,4 @@ The CTAG capes are fully compatible with Bela, and can take advantage of Bela’
 
 All you need to start working with Ctag is your FACE or BEAST cape, a BeagleBone Black a USB to microUSB cable and an SD card with the latest Bela image (support for Ctag has been added on v0.3.6 of the custom Bela image).
 
-More information on how to get set up with the Bela environment can be found on [Getting started with Bela][https://github.com/BelaPlatform/Bela/wiki/Getting-started-with-Bela]
+More information on how to get set up with the Bela environment can be found on [Getting started with Bela](https://github.com/BelaPlatform/Bela/wiki/Getting-started-with-Bela).
