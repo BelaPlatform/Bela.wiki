@@ -6,4 +6,3 @@ Developed by Henrik Langer and Robert Manzke of CTAG Audio in collaboration with
 
 The CTAG capes are fully compatible with Bela, and can take advantage of Bela’s sub-millisecond latency, along with Bela’s streamlined workflow and development tools. They can even be used together with a Bela cape to gain access to Bela’s 8 DC coupled analog inputs and outputs. They can also be used with ALSA drivers for compatibility with standard linux applications.
 
-## Using a CTAG FACE
