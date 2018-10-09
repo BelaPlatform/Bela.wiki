@@ -19,3 +19,9 @@ If you are looking into building more standard Linux applications using ALSA, we
 Ctag FACE and BEAST come with a set of pins that can be jumpered into different configuration to change the behaviour of the cape.
 
 **INCOMPLETE**
+
+### Power Supply
+
+### Master (Face)
+
+### Master & Slave (Beast) 
