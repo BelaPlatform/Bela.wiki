@@ -10,9 +10,11 @@ The CTAG capes are fully compatible with Bela, and can take advantage of Bela’
 
 All you need to start working with Ctag is your [FACE](https://shop.bela.io/ctag/ctag-face) or [BEAST](https://shop.bela.io/ctag/ctag-beast) cape, a BeagleBone Black a USB to microUSB cable and an SD card with the latest [Bela image](https://github.com/BelaPlatform/bela-image-builder/releases) (support for Ctag has been added on [v0.3.6](https://github.com/BelaPlatform/bela-image-builder/releases/tag/v0.3.6) of the custom Bela image).
 
-* **Getting started with Ctag on Bela**
+* **Getting started with Ctag and Bela**
 
 More information on how to get set up with the Bela environment can be found on the section: [Getting started with Bela](https://github.com/BelaPlatform/Bela/wiki/Getting-started-with-Bela).
+
+* **Getting started with Ctag and ALSA**
 
 If you are looking into building more standard Linux applications using ALSA, we would recommend to take a look at the information provided by Henrik on this wiki page: <https://github.com/ctag-fh-kiel/bela-ctag/wiki>
 
