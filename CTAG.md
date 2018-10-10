@@ -12,7 +12,9 @@ All you need to start working with CTAG is your [FACE](https://shop.bela.io/ctag
 
 * **Getting started with CTAG and Bela**
 
-CTAG boards are fully compatible with Bela and therefore follow the same workflow than the rest of our capes. More information on how to get set up with the Bela environment can be found on the section: [Getting started with Bela](https://github.com/BelaPlatform/Bela/wiki/Getting-started-with-Bela).
+CTAG boards are fully compatible with Bela and therefore follow the same workflow than the rest of our capes. 
+
+More information on how to get set up with the Bela environment can be found on the section: [Getting started with Bela](https://github.com/BelaPlatform/Bela/wiki/Getting-started-with-Bela).
 
 * **Getting started with CTAG and ALSA**
 
@@ -26,6 +28,25 @@ CTAG FACE and BEAST come with a set of pins that can be jumpered into different 
 
 ### Power Supply
 
+CTAG can be powered from either USB power or the 5V barrel connector on the BeagleBone Black. A jumper should be used to bridge either pins 2+3 for USB power or 1+2 for external power.
+
+[IMAGE]
+
 ### Master (FACE)
 
+In order to use one CTAG cape as a 4 input and 8 output master (FACE configuration), jumpers should be set as shown below.
+
+[IMAGE]
+
 ### Master & Slave (BEAST) 
+
+However, two capes can be stacked together to achieve 8 input and 16 output (BEAST configuration). In order for this to work, one of the boards needs to be configured as a **master** (see image above) and the other one as a **slave**. It does not matter which board is on top, but the Bela IDE will show the **slave** as if this was the cape on top.
+
+In order for the BEAST configuration to work, it is important that the stacking header called _Beast_ is connecting both boards whilst stacking as shown in the following picture.
+
+[IMAGE]
+
+The jumper configuration for the **slave** cape should be set as depicted below.
+
+[IMAGE]
+
