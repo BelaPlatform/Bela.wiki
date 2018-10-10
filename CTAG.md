@@ -40,7 +40,9 @@ In order to use one CTAG cape as a 4 input and 8 output master (FACE configurati
 
 ### Master & Slave (BEAST) 
 
-However, two capes can be stacked together to achieve 8 input and 16 output (BEAST configuration). In order for this to work, one of the boards needs to be configured as a **master** (see image above) and the other one as a **slave**. It does not matter which board is on top, but the Bela IDE will show the **slave** as if this was the cape on top.
+However, two capes can be stacked together to achieve 8 input and 16 output (BEAST configuration). In order for this to work, one of the boards needs to be configured as a **master** (see image above) and the other one as a **slave**. 
+
+It does not matter which board is on top, but the Bela IDE will show the **slave** as if this was the cape on top.
 
 In order for the BEAST configuration to work, it is important that the stacking header called _Beast_ is connecting both boards whilst stacking as shown in the following picture.
 
