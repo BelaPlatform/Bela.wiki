@@ -12,7 +12,7 @@ All you need to start working with Ctag is your [FACE](https://shop.bela.io/ctag
 
 * **Getting started with Ctag and Bela**
 
-Ctag boards are fully compatible with Bela and therefore follows the same workflow than the rest of our capes. More information on how to get set up with the Bela environment can be found on the section: [Getting started with Bela](https://github.com/BelaPlatform/Bela/wiki/Getting-started-with-Bela).
+Ctag boards are fully compatible with Bela and therefore follow the same workflow than the rest of our capes. More information on how to get set up with the Bela environment can be found on the section: [Getting started with Bela](https://github.com/BelaPlatform/Bela/wiki/Getting-started-with-Bela).
 
 * **Getting started with Ctag and ALSA**
 
