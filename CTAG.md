@@ -24,13 +24,11 @@ If you are looking into building more standard Linux applications using ALSA, we
 
 CTAG FACE and BEAST come with a set of pins that can be jumpered into different configuration to change the behaviour of the cape.
 
-**INCOMPLETE**
-
 ### Power Supply
 
 CTAG can be powered from either USB power or the 5V barrel connector on the BeagleBone Black. A jumper should be used to bridge either pins 2+3 for USB power or 1+2 for external power.
 
-[IMAGE]
+![CtagPowerJumper](https://github.com/BelaPlatform/bela/wiki/Images/CTAG/Ctag_power_jumper.png)
 
 ### Master (FACE)
 
