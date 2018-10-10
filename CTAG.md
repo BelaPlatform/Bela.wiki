@@ -34,7 +34,8 @@ CTAG can be powered from either USB power or the 5V barrel connector on the Beag
 
 In order to use one CTAG cape as a 4 input and 8 output master (FACE configuration), jumpers should be set as shown below.
 
-[IMAGE]
+![CtagMasterJumpers](https://github.com/adanlbenito/bela/wiki/Images/CTAG/Ctag_master_jumper.png)
+
 
 ### Master & Slave (BEAST) 
 
