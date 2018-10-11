@@ -44,9 +44,8 @@ It does not matter which board is on top, but the Bela IDE will show the **slave
 
 In order for the BEAST configuration to work, it is important that the stacking header called _Beast_ is connecting both boards whilst stacking as shown in the following picture.
 
-![CtagSlaveJumpers](https://github.com/adanlbenito/bela/wiki/Images/CTAG/Ctag_slave_jumper.png)
+![CtagStackingJumper](https://github.com/adanlbenito/bela/wiki/Images/CTAG/Ctag_stacking_jumper.png)
 
 The jumper configuration for the **slave** cape should be set as depicted below.
 
-![CtagStackingJumper](https://github.com/adanlbenito/bela/wiki/Images/CTAG/Ctag_stacking_jumper.png)
-
+![CtagSlaveJumpers](https://github.com/adanlbenito/bela/wiki/Images/CTAG/Ctag_slave_jumper.png)
