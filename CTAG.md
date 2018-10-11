@@ -3,7 +3,7 @@
 
 Developed by Henrik Langer and Robert Manzke of [CTAG](https://hackaday.io/project/9634-ctag-face-and-beast-multichannel-audio-systems) Audio in collaboration with Bela, the [FACE](https://shop.bela.io/ctag/ctag-face) is a cape for the BeagleBone Black with 4 audio input channels and 8 audio output channels. The [BEAST](https://shop.bela.io/ctag/ctag-beast), created by stacking two FACE capes on top of each other, doubles the amount of available audio I/O to 8 input channels and 16 output channels.
 
-The CTAG capes are fully compatible with Bela, and can take advantage of Bela’s sub-millisecond latency, along with Bela’s streamlined workflow and development tools. They can even be used together with a Bela cape to gain access to Bela’s 8 DC coupled analog inputs and outputs. They can also be used with ALSA drivers for compatibility with standard linux applications.
+The CTAG capes are fully compatible with Bela, and can take advantage of Bela’s sub-millisecond latency, along with Bela’s streamlined workflow and development tools. They can even be used together with a Bela cape to gain access to Bela’s 8 DC coupled analog inputs and outputs. They can also be used with ALSA drivers for compatibility with standard linux applications (although this will require a different image).
 
 ## Setting up
 
@@ -17,7 +17,9 @@ More information on how to get set up with the Bela environment can be found on 
 
 * **Getting started with CTAG and ALSA**
 
-If you are looking into building more standard Linux applications using ALSA, we would recommend to take a look at the information provided by Henrik on this wiki page: <https://github.com/ctag-fh-kiel/bela-ctag/wiki>
+If you are looking into building more standard Linux applications using ALSA, we would recommend to take a look at the information provided by Henrik on this wiki page: <https://github.com/ctag-fh-kiel/bela-ctag/wiki>.
+
+**Warning!** In order to develop ALSA applications, you will need a different image to the default Bela image. A link to this image can be found [here](https://github.com/ctag-fh-kiel/bela-ctag/wiki#sd-card-image).
 
 ## Jumper configurations
 
