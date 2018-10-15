@@ -2,7 +2,11 @@
 
 # Introducing Bela
 
-[Bela](http://www.bela.io) is an open-source embedded system for real-time audio processing with ultra-low latency. Based on the [BeagleBone Black](http://beagleboard.org/bone) single-board computer and featuring a custom hardware and software environment, Bela integrates audio processing and sensor connectivity in a single high-performance package. Bela has been designed to be a flexible platform for musicians, instrument designers, audio enthusiasts and interactive artists. On this Wiki you'll find all the information you'll need to get started making projects with Bela. To find out more about Bela and how and why it was built visit [[ What is Bela?]].
+[Bela](http://www.bela.io) is an open-source embedded computing platform for creating responsive, real-time interactive systems with audio and sensors. It features ultra-low action-sound latency, high-resolution audio-rate sampling of sensors, a convenient and powerful browser-based IDE with oscilloscope, and a fully open-source toolchain that includes support for both low-level languages like C/C++ and popular computer music programming languages like Pure Data, SuperCollider and Csound.
+
+Bela come in two sizes, [Original](https://shop.bela.io/bela) and [Mini](https://shop.bela.io/bela-mini), and is built on open-source hardware. Based on the single-board computers the [Beaglebone Black](http://beagleboard.org/bone) and [Pocket Beagle](https://beagleboard.org/pocket), Bela extends their functionality by integrating audio processing and sensor connectivity in a single high-performance package. On this Wiki you'll find all the information you'll need to get started making projects with Bela. To find out more about Bela and how and why it was built visit [[ What is Bela?]].
+
+
 
 ### [[Getting started with Bela]]
 
@@ -13,7 +17,7 @@ Here you'll find a step-by-step guide to setting up the hardware and installing 
 - To understand the hardware available on Bela visit [[Hardware Explained]]
 - For a guide on how to build some basic projects look at the [Experimenter's Guide](http://bela.io/archive/BelaBook.pdf)
 
-But, first of all, make sure you setup your hardware and software appropriately and you can build a basic project, by  [[getting started with Bela]].
+But, first of all, make sure you setup your hardware and software appropriately and you can build a basic project, by [[getting started with Bela]].
 
 ### Building projects with Bela
 
