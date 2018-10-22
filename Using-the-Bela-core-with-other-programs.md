@@ -11,7 +11,7 @@ Pass to your linker these:
 -L/root/Bela/lib -lbela
 ```
 
-Additionally, *if you want to use the Xenomai interface directly from the host program*, you will need to link in a number of extra libraries, needed by Xenomai, which you will find with
+Additionally, **if only** you want to use the Xenomai interface directly from the host program, you will need to link in a number of extra libraries, needed by Xenomai, which you will find with
 ```
     /usr/xenomai/bin/xeno-config --ldflags --skin=posix --no-auto-init
 ```
