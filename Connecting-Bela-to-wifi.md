@@ -23,11 +23,11 @@ One of the devices should be called `wlanX`, where X is a number, that is the na
 
 In the following we use `wlan1` as the name of the interface. You should replace it with the device name you found in this step.
 
-* Edit the `/etc/network/interfaces` file following the instructions in there as follows:
+* You now need to edit the `/etc/network/interfaces` file following the instructions in there:
 
-  * `nano /etc/network/interfaces` to edit the file. At the bottom of the file make sure the interface name is the same as your device. Save the file and exit.
+  * You can edit the file with the following command `nano /etc/network/interfaces`. At the bottom of the file make sure the interface name is the same as your device. Save the file and exit.
 
-* Run the following: 
+* Run the following making sure to enter your network name and password in place of the YourNetworkName and YourNetworkPassword: 
  ````
  $ wpa_passphrase YourNetworkName YourNetworkPassword >>/etc/wpa_supplicant/wpa_supplicant.conf
  ````
