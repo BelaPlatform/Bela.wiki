@@ -32,6 +32,7 @@ In the following we use `wlan1` as the name of the interface. You should replace
  $ wpa_passphrase YourNetworkName YourNetworkPassword >>/etc/wpa_supplicant/wpa_supplicant.conf
  ````
 
+* Then run:
  ````
 $ ifdown wlan1; ifup wlan1;
  ````
