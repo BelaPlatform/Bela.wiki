@@ -75,9 +75,31 @@ If it doesn't, then check the steps above; in particular: did you run the `unxz`
 
 If you are on Bela Mini, a correctly flashed SD card will boot properly straight away. On Bela, whether a correctly flashed SD card the image will boot or not will depend on the content of the built-in memory. For instance, if you have a Bela v0.3.4 or newer image on the SD card and a Bela v0.3.3 or earlier (or any beagleboard.org) image on the eMMC, the board will not boot from the SD card.
 
-In such a case, in order to boot from the SD card, you should [remove the Bela cape](https://studio.youtube.com/video/NM_Ax4K84r8/edit) press the "USER" button on the BeagleBone (at the back just above the SD card slot) and hold it while powering up the Beaglebone. Once the board boots successfully, in order to copy the new bootloader to the eMMC so that next time it will boot without the USER button, you should run, either:
-- if you have a Bela image on the eMMC: `/opt/Bela/bela_bootloader.sh`
-- if you have a beagleboard.org image on the eMMC: `/opt/Bela/bela_flash_emmc.sh`. This will delete all the data from the eMMC.
+In such a case, in order to boot from the SD card, you can use one of the following options. If there is a beagleboard.org image on the eMMC, the eMMC will need to be re-flashed with a Bela image in oder to become usable again. 
+
+#### Option 1
+
+This is the easiest solution, which may make the eMMC stop working, so only use it if you are ok with it:
+
+- remove SD card
+- plug the board into the host over USB. It will boot from the eMMC.
+- `ssh` to the board, i.e.:
+  - if the eMMC contains a beagleboard.org image, do `ssh debian@beaglebone.local`, password `temppwd`
+  - if the eMMC contains a Bela image, do `ssh root@192.168.7.2`
+- run on the board `sudo dd if=/dev/zero of=/dev/mmcblk1p1 bs=1024k count=50`
+- insert SD card and reboot. It will boot from the SD card
+- if the eMMC contains a Bela image, after reboot you can run on the board `/opt/Bela/bela_bootloader.sh` in order to restore functionality of the eMMC.
+
+#### Option 2
+
+- remove the Bela cape ([see here](https://www.youtube.com/watch?v=NM_Ax4K84r8))
+- insert the SD card in the slot
+- press the "USER" button on the BeagleBone (at the back just above the SD card slot) and hold it while powering up the Beaglebone.
+- Once the board boots successfully, in order to copy the new bootloader to the eMMC so that next time it will boot without the USER button, you should run, one of the following:
+  - if you have a Bela image on the eMMC: `/opt/Bela/bela_bootloader.sh`
+  - if you have a beagleboard.org image on the eMMC: `/opt/Bela/bela_flash_emmc.sh`. This will delete all the data from the eMMC.
+- power off the board and put the Bela cape back on
+- power on the board. It should now successfully boot from the SD card without need to press the USER button.
 
 ***
 
