@@ -7,7 +7,7 @@ The CTAG capes are fully compatible with Bela, and can take advantage of Bela’
 
 ## Setting up
 
-All you need to start working with CTAG is your [FACE](https://shop.bela.io/ctag/ctag-face) or [BEAST](https://shop.bela.io/ctag/ctag-beast) cape, a BeagleBone Black a USB to microUSB cable and an SD card with the latest [Bela image](https://github.com/BelaPlatform/bela-image-builder/releases) (support for CTAG has been added on [v0.3.6](https://github.com/BelaPlatform/bela-image-builder/releases/tag/v0.3.6) of the custom Bela image).
+All you need to start working with CTAG is your [FACE](https://shop.bela.io/ctag/ctag-face) or [BEAST](https://shop.bela.io/ctag/ctag-beast) cape, a BeagleBone Black a USB to microUSB cable and an SD card with the latest [Bela image](https://github.com/BelaPlatform/bela-image-builder/releases) (support for CTAG has been added on [v0.3.6](https://github.com/BelaPlatform/bela-image-builder/releases/) of the custom Bela image).
 
 * **Getting started with CTAG and Bela**
 
