@@ -42,14 +42,22 @@ If you ordered a starter kit from us, the BelaMini is already soldered to the Po
 
 ## Bela SD card image
 
-You will need an SD card with the Bela image on it before continuing.
+If you bought a Bela Starter Kit then the latest Bela image is already flashed on the onboard storage and there is no need to use an SD card.
+
+If you have a Bela Mini or just bought a Bela cape then you will need an SD card with the Bela image on it before continuing.
 You can download a copy of the image from [here](https://github.com/BelaPlatform/bela-image-builder/releases/)
 
-In case you did not get a Bela SD card with your kit, you will need to follow the instructions to [flash the Bela image](Manage-your-sd-card#flashing-the-bela-image).
+If you did not get a Bela SD card with your kit, you will need to follow the instructions to [flash the Bela image](Manage-your-sd-card#flashing-the-bela-image).
 
-Once you have your SD card, Insert it into the BBB and plug it into your computer with the USB cable. The BBB will boot up after around 40 seconds and advertise itself to your computer as a network interface.
+Once you have your SD card, Insert it into the BBB or PocketBeagle and plug that into your computer with the USB cable. The board will boot up after around 40 seconds and advertise itself to your computer as a network interface.
+
+If you are on a recent operating system then you can open a browser and go to [http://bela.local/](http://bela.local/) and then IDE will load up.
 
 ## Installing network drivers
+
+If you are on Mac Yosemite and above, Windows Vista and above, or all Linux then no drivers are required.
+
+For older operating systems please follow the instructions below.
 
 Communication between Bela and the host pc takes place through the Ethernet over USB network connection. You may need some network drivers depending on your operating system, as detailed below. In order to log into Bela for advanced use you need an `ssh` client (optional).
 
