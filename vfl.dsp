@@ -10,12 +10,12 @@ import("instruments.lib");
 
 //==================== GUI SPECIFICATION ================
 
-freq = nentry("h:Basic_Parameters/freq [1][unit:Hz] [tooltip:Tone frequency][BELA:ANALOG_0]",440,20,20000,1);
-gain = nentry("h:Basic_Parameters/gain [1][tooltip:Gain (value between 0 and 1)]",1,0,1,0.01);
-gate = button("h:Basic_Parameters/gate [1][tooltip:noteOn = 1, noteOff = 0][BELA:DIGITAL_0]") : int;
+freq = nentry("h:Basic_Parameters/freq [1][unit:Hz] [tooltip:Tone frequency][BELA:ANALOG_0]",440,200,1000,1);
+gain = nentry("h:Basic_Parameters/gain [1][tooltip:Gain (value between 0 and 1)]",0.2,0,1,0.01);
+gate = hslider("h:Basic_Parameters/gate [1][tooltip:noteOn = 1, noteOff = 0][BELA:DIGITAL_0]",1,0,1,1);
 
 pressure = hslider("h:Physical_and_Nonlinearity/v:Physical_Parameters/Pressure 
-[2][tooltip:Breath pressure (value bewteen 0 and 1)][BELA:ANALOG_4]",0.9,0,1.5,0.01) : si.smoo;
+[2][tooltip:Breath pressure (value bewteen 0 and 1)][BELA:ANALOG_1]",0.9,0,1.5,0.01) : si.smoo;
 breathAmp = hslider("h:Physical_and_Nonlinearity/v:Physical_Parameters/Noise Gain 
 [2][tooltip:Breath noise gain (value between 0 and 1)]",0.1,0,1,0.01)/10;
 
@@ -64,7 +64,7 @@ env2Release = hslider("h:Envelopes_and_Vibrato/v:Global_Envelope_Parameters/Glob
 nlfOrder = 6; 
 
 //attack - sustain - release envelope for nonlinearity (declared in instruments.lib)
-envelopeMod = en.asr(nonLinAttack,100,0.1,gate);
+envelopeMod = en.asr(nonLinAttack,1,0.1,gate);
 
 //nonLinearModultor is declared in instruments.lib, it adapts allpassnn from miscfilter.lib 
 //for using it with waveguide instruments
@@ -96,10 +96,10 @@ stereo = stereoizer(ma.SR/freq);
 //----------------------- Algorithm implementation ----------------------------
 
 //Pressure envelope
-env1 = en.adsr(env1Attack,env1Decay,90,env1Release,(gate | pressureEnvelope))*pressure*1.1; 
+env1 = en.adsr(env1Attack,env1Decay,0.9,env1Release,(gate | pressureEnvelope))*pressure*1.1;
 
 //Global envelope
-env2 = en.asr(env2Attack,100,env2Release,gate)*0.5;
+env2 = en.asr(env2Attack,1,env2Release,gate)*0.5;
 
 //Vibrato Envelope
 vibratoEnvelope = envVibrato(vibratoBegin,vibratoAttack,100,vibratoRelease,gate)*vibratoGain; 
