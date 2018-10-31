@@ -79,8 +79,6 @@ In such a case, in order to boot from the SD card, you can use one of the follow
 
 #### Option 1
 
-This is the easiest solution, which may make the eMMC stop working, so only use it if you are ok with it:
-
 - remove SD card
 - plug the board into the host over USB. It will boot from the eMMC.
 - `ssh` to the board, i.e.:
