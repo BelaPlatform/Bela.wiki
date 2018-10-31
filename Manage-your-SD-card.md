@@ -79,10 +79,11 @@ In such a case, in order to boot from the SD card, you can use one of the follow
 
 #### Option 1
 
+Use this if you have `ssh` access to the image on the eMMC.
 - remove SD card
 - plug the board into the host over USB. It will boot from the eMMC.
-- `ssh` to the board, i.e.:
-  - if the eMMC contains a beagleboard.org image, do `ssh debian@beaglebone.local`, password `temppwd`
+- `ssh` to the board, e.g.:
+  - if the eMMC contains a beagleboard.org image, do `ssh debian@beaglebone.local`, password `temppwd`, or anything else needed to log into it (there have been many versions over time, some of them may require a domain/user/password to access them)
   - if the eMMC contains a Bela image, do `ssh root@192.168.7.2`
 - run on the board `sudo dd if=/dev/zero of=/dev/mmcblk1p1 bs=1024k count=50`
 - insert SD card and reboot. It will boot from the SD card
@@ -92,6 +93,7 @@ In such a case, in order to boot from the SD card, you can use one of the follow
 
 #### Option 2
 
+Use this option if you **do not** have `ssh` access to the image on the eMMC.
 - remove the Bela cape ([see here](https://www.youtube.com/watch?v=NM_Ax4K84r8))
 - insert the SD card in the slot
 - press the "USER" button on the BeagleBone (at the back just above the SD card slot) and hold it while powering up the Beaglebone.
