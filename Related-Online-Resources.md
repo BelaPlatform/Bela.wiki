@@ -1,5 +1,7 @@
 ### Pure Data
 
+[Pure Data Reference Card](https://puredata.info/docs/tutorials/pd-refcard)
+
 [Programming Electronic Music in Pd by Johannes Kreidler](http://pd-tutorial.com/english/index.html)
 
 [Excerpt from Designing Sound by Andy Farnell](http://dm.ncl.ac.uk/courseblog/files/2011/02/pd_intro.pdf)
