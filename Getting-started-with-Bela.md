@@ -72,12 +72,13 @@ Communication between Bela and the host pc takes place through the Ethernet over
 
 ### MacOS users
 
-If you are running OS X 10.10 or earlier:
+If you are running OS X 10.9 or earlier:
 * install network drivers for the BBB from http://joshuawise.com/downloads/HoRNDIS-rel7.pkg
 * reboot
 
-If you are running OS X 10.11 or later:
-* make sure you upgrade to 10.11.4 or later. NOTE: earlier versions of *El Capitan* may have troubles with the Beaglebone Black over USB.
+If you are running OS X 10.10 or later, you don't need any drivers for the latest version of the Bela image (from v0.3.4 onwards).
+If you have an older version of the image, you will need to install drivers:
+* (if on 10.11, make sure you upgrade to 10.11.4 or later). NOTE: earlier versions of *El Capitan* may have troubles with the Beaglebone Black over USB.
 * install HoRNDIS-rel8.pkg instead  (from http://beagleboard.org/static/beaglebone/latest/Drivers/MacOSX/RNDIS/HoRNDIS.pkg).
 * reboot
 
@@ -110,7 +111,7 @@ If you cannot see the IDE in the browser visit [Troubleshooting - Linux](#troubl
 
 ### Windows users
 
-If you're using Windows with a recent Bela image, then your board should not require any drivers.
+If you're using Windows with a recent Bela image ( > v0.3.3), then your board should not require any drivers.
 
 * Open a browser and go to [192.168.6.2](http://192.168.6.2), if the IDE shows up then **you are all set** and you can go to [Build your first project](#build-your-first-project).
 
@@ -118,7 +119,7 @@ If you cannot see the IDE in the browser visit [Troubleshooting - Windows](#trou
 
 ##### **** LEGACY DOCUMENTATION ****
 
-**These notes are for users with legacy versions of Windows or of the Bela image**
+**These notes are for users with legacy versions of Windows (Windows XP?) or of the Bela image (<= v0.3.3)**
 
 You'll need to install the following network drivers:
 * http://beagleboard.org/static/Drivers/Windows/BONE_D64.exe (Windows 64 bit) or 
