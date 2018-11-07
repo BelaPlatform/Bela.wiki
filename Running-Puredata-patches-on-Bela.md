@@ -54,7 +54,7 @@ If you want to use abstractions or externals with your Pd patch then the easiest
 The default search path for a project is the one you find in [https://github.com/BelaPlatform/Bela/blob/master/core/default_libpd_render.cpp#L384-L385](https://github.com/BelaPlatform/Bela/blob/master/core/default_libpd_render.cpp#L384-L385): "." (current folder) and "../pd-externals/", which is the folder ```/root/Bela/projects/pd-externals```. This means that if you put something in either of those folders, your program will be able to open it. 
 The pd-externals folder does not exist by default, so you will need to create it if you want globally available externals.
 
-For a discussing of compiling pd-extended externals for Bela see [this discussion on the forum](https://forum.bela.io/d/101-compiling-puredata-externals).
+To learn more about compiling pd-extended externals for Bela see [this discussion on the forum](https://forum.bela.io/d/101-compiling-puredata-externals).
 
 ## Libpd
 
