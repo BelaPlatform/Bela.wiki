@@ -20,3 +20,4 @@ For the terminal + `ssh` approach you can just press the button often, the `ssh`
 
 ### Once you are in
 
+Run `make -C /root/Bela stop nostartup` to disable the program running at startup. You could also do this from the IDE if you manage to get it to show.
