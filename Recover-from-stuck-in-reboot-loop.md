@@ -19,4 +19,4 @@ Press The Button often, as often as you can (but DON'T hold press it). The Bela 
 ### Once you are in
 
 If you `ssh`'ed on the board, run `make -C /root/Bela stop nostartup` to disable the program running at startup.
-If you are on the IDE, press the stop button (again, this may take some time to be effective). Then go to the settings tab and disable the program at boot.
+If you are on the IDE, press the stop button (again, this may take some time to be effective). Then go to the settings tab and disable the program that runs at startup.
