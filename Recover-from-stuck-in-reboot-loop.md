@@ -12,12 +12,11 @@ If this fails, go for the following:
 - if you have a terminal emulator at hand, run the line `ssh -o StrictHostKeyChecking=no -o ConnectTimeout=1200 root@192.168.7.2 make -C Bela stop`
 - otherwise try to load the IDE page in a browser
 
-If the board is actually very busy, none of the above will succeed, but at least you got them started. The game now is to get back CPU time in small chunks, which eventually will be enough for us to stop the running process.
+If the board is actually very busy, none of the above will succeed, but at least you got them started. The game now is to get back CPU time in small chunks, which eventually will be enough for us to `ssh` to the board or access the IDE:
 
-For the terminal + `ssh` approach you can just press the button often, the `ssh` connection will (sooner or later) be established and the `make` command will stop the program. One possible failure here is if your `ssh` connection times out before you got enough chunks of CPU time. In this (unlikely) case, just increase the `ConnectTimeout` value at the command line 
-
-- press The Button often. The program will restart immediately, but this will give some breath to the rest of the operating system, so that you may be able to finally load the IDE or manage to `ssh` into the board.
+Press The Button often, as often as you can (but DON'T hold press it). The Bela program will restart immediately as you press the button, but this will give some breath to the rest of the operating system, so that you may be able to finally load the IDE or manage to `ssh` into the board. If the window trying to open the IDE times out, you will have to reload it again.
 
 ### Once you are in
 
-Run `make -C /root/Bela stop nostartup` to disable the program running at startup. You could also do this from the IDE if you manage to get it to show.
+If you `ssh`'ed on the board, run `make -C /root/Bela stop nostartup` to disable the program running at startup.
+If you are on the IDE, press the stop button (again, this may take some time to be effective). Then go to the settings tab and disable the program at boot.
