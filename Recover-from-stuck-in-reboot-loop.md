@@ -9,12 +9,12 @@ Quick try:
 
 If this fails, go for the following:
 
-- if you have a terminal emulator at hand, run the line `ssh -o StrictHostKeyChecking=no -o ConnectTimeout=120 root@192.168.7.2 make -C Bela stop`
+- if you have a terminal emulator at hand, run the line `ssh -o StrictHostKeyChecking=no -o ConnectTimeout=1200 root@192.168.7.2 make -C Bela stop`
 - otherwise try to load the IDE page in a browser
 
 If the board is actually very busy, none of the above will succeed, but at least you got them started. The game now is to get back CPU time in small chunks, which eventually will be enough for us to stop the running process.
 
-For the terminal + `ssh` approach you can just press the button often, the `ssh` connection will (sooner or later) be established and the `make` command will stop the program. Otherwise, you will be prompted One possible failure here is if your `ssh` connection times out before you got enough chunks of CPU time. In this (unlikely) case, just increase the `ConnectTimeout` value at the command line 
+For the terminal + `ssh` approach you can just press the button often, the `ssh` connection will (sooner or later) be established and the `make` command will stop the program. One possible failure here is if your `ssh` connection times out before you got enough chunks of CPU time. In this (unlikely) case, just increase the `ConnectTimeout` value at the command line 
 
 - press The Button often. The program will restart immediately, but this will give some breath to the rest of the operating system, so that you may be able to finally load the IDE or manage to `ssh` into the board.
 
