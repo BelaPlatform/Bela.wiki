@@ -51,7 +51,7 @@ If you did not get a Bela SD card with your kit, you will need to follow the ins
 
 Once you have your SD card, Insert it into the BBB or PocketBeagle and plug that into your computer with the USB cable. The board will boot up after around 40 seconds and advertise itself to your computer as a network interface.
 
-If you are on a recent operating system then you are ready to go. Open a browser and go to [http://bela.local/](http://bela.local/), or [http://192.168.6.2](http://192.168.6.2) if you're on a Windows machine, and the IDE will load up.
+If you are on a recent operating system then you are ready to go. Open a browser and go to [http://bela.local/](http://bela.local/), or [http://192.168.7.2](http://192.168.7.2) if you're on a Windows machine, and the IDE will load up.
 
 ## Installing network drivers
 
@@ -113,7 +113,7 @@ If you cannot see the IDE in the browser visit [Troubleshooting - Linux](#troubl
 
 If you're using Windows with a recent Bela image ( > v0.3.3), then your board should not require any drivers.
 
-* Open a browser and go to [192.168.6.2](http://192.168.6.2), if the IDE shows up then **you are all set** and you can go to [Build your first project](#build-your-first-project).
+* Open a browser and go to [192.168.7.2](http://192.168.7.2), if the IDE shows up then **you are all set** and you can go to [Build your first project](#build-your-first-project).
 
 If you cannot see the IDE in the browser visit [Troubleshooting - Windows](#troubleshooting---windows).
 
