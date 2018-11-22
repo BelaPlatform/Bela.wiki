@@ -1,6 +1,6 @@
 If you write a publication that uses Bela, we recommend that you include some of these papers as a reference, depending on the domain of interest:
 
-- hardware and implementation details, real-time: http://www.aes.org/e-lib/browse.cfm?elib=17755
+- hardware and implementation details, real-time: http://www.eecs.qmul.ac.uk/~andrewm/mcpherson_aes2015.pdf
 ```
 @inproceedings{mcpherson2015environment,
   title={An environment for submillisecond-latency audio and sensor processing on BeagleBone Black},
