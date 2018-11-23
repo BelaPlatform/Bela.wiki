@@ -62,9 +62,9 @@ Libpd on Bela is a port of the original libpd with a few minor modifications to 
 
 The original libpd implementation reads files and sockets at every audio callback from within the audio thread, which is bad practice in general, and particularly in the case of Bela, as this causes mode switches in the audio thread.
 The file and socket input has therefore been moved to a separate thread so that it does not interfere with the audio thread.
-Another thing that changed is the minimum block size, which is now 8 samples per block (vs the 64 of stock Pd/libpd).
+Another thing that changed is the minimum block size, which is now 16 samples per block (vs the 64 of stock Pd/libpd).
 Actual block size can be adjusted at runtime using the -C command line parameter.
-Accepted values are 8, 16, 32, 64, 128, default is 16.
+Accepted values are 16, 32, 64, 128, default is 16.
 
 ### Running libpd patches from the IDE
 
