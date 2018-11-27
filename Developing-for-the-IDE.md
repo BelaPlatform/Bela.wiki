@@ -9,3 +9,7 @@ With your Bela board connected via USB and booted up, run `gulp` from the `dev` 
 The source files for the client-side browser application live in `dev/src`. Please edit these files and not `IDE/public/js/bundle.js` which is generated automatically by `gulp`.
 
 The source files for the `node.js` application running on the board are located in `IDE/libs`. These can be edited directly.
+
+Due to the development Gulp application using `rsync` and physically uploading the file to your board if you have a previous SSH fingerprint in your known-hosts file you will have to remove it or you will only see MITM warnings in your console.
+
+In POSIX environments you can remove the fingerprint safely with `ssh-keygen -R 192.168.7.2`.
