@@ -133,4 +133,4 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Citing ]]
 
-* [[ Publication using Bela ]]
+* [[ Publications using Bela ]]
