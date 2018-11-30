@@ -3,6 +3,10 @@ This page contains a list of publications that have used Bela as a research tool
 ## 2018
 ***
 
+Weger, Marian, Thomas Herrmann, and Robert Höldrich. "Plausible auditory augmentation of physical interaction." International Conference on Auditory Displays, 2018.
+
+Liang, Beici, György Fazekas, and Mark Sandler. "Measurement, Recognition, and Visualization of Piano Pedaling Gestures and Techniques." Journal of the Audio Engineering Society 66, no. 6 (2018): 448-456.
+
 Skach, Sophie, Anna Xambó, Luca Turchet, Ariane Stolfi, Rebecca Stewart, and Mathieu Barthet. "Embodied interactions with e-textiles and the internet of sounds for performing arts." TEI, Stockholm, 2018.
 
 Turchet, Luca. "Smart Mandolin: autobiographical design, implementation, use cases, and lessons learned." In Proceedings of Audio Mostly Conference. 2018.
@@ -23,10 +27,13 @@ Gonzalez, Victor Evaristo, Agata Zelechowska, Charles P. Martin, Victoria Johnso
 
 Hayes, Lauren, and Julian Stein. "Desert and Sonic Ecosystems: Incorporating Environmental Factors within Site-Responsive Sonic Art." Applied Sciences 8.1 (2018): 111.
 
+Turchet, Luca, Andrew McPherson, and Mathieu Barthet. "Co-design of a Smart Cajón." Journal of the Audio Engineering Society 66, no. 4 (2018): 220-230.
+
 
 ## 2017
 ***
 
+Turchet, Luca, and Mathieu Barthet. "Envisioning Smart Musical Haptic Wearables to Enhance Performers’ Creative Communication." In Proceedings of International Symposium on Computer Music Multidisciplinary Research, pp. 538-549. 2017.
 
 Moro, Giulio, Andrew P. McPherson, and Mark B. Sandler. "Dynamic temporal behaviour of the keyboard action on the Hammond organ and its perceptual significance." The Journal of the Acoustical Society of America 142.5 (2017): 2808-2822.
 
