@@ -1,4 +1,4 @@
-This page contains a list of publications that have used Bela as a research tool.
+This page contains a list of publications that have used Bela as a research tool. For papers written specifically about Bela the platform please see [here](citing).
 
 ## 2018
 ***
