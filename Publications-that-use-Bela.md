@@ -3,6 +3,24 @@ This page contains a list of publications that have used Bela as a research tool
 ## 2018
 ***
 
+Skach, Sophie, Anna Xambó, Luca Turchet, Ariane Stolfi, Rebecca Stewart, and Mathieu Barthet. "Embodied interactions with e-textiles and the internet of sounds for performing arts." TEI, Stockholm, 2018.
+
+Turchet, Luca. "Smart Mandolin: autobiographical design, implementation, use cases, and lessons learned." In Proceedings of Audio Mostly Conference. 2018.
+
+Stephan, Marianne A., Carlotta Lega, and Virginia B. Penhune. "Auditory prediction cues motor preparation in the absence of movements." NeuroImage 174 (2018): 288-296.
+
+Jack, Robert H., Adib Mehrabi, Tony Stockman, and Andrew McPherson. "Action-sound Latency and the Perceived Quality of Digital Musical Instruments: Comparing Professional Percussionists and Amateur Musicians." Music Perception: An Interdisciplinary Journal 36, no. 1 (2018): 109-128.
+
+Armitage, Jack, and Andrew McPherson. "Crafting Digital Musical Instruments: An Exploratory Workshop Study." New Interfaces for Musical Expression, 2018.
+
+Harrison, Jacob, Robert H. Jack, Fabio Morreale, and Andrew McPherson. "When is a Guitar not a Guitar? Cultural Form, Input Modality and Expertise." New Interfaces for Musical Expression, 2018.
+
+Jack, Robert H., Jacob Harrison, Fabio Morreale, and Andrew McPherson. "Democratising DMIs: the relationship of expertise and control intimacy." NIME, 2018.
+
+Bin, SM Astrid, Nick Bryan-Kinns, and Andrew P. McPherson. "Risky business: Disfluency as a design strategy." New Interfaces for Musical Expression, 2018.
+
+Gonzalez, Victor Evaristo, Agata Zelechowska, Charles P. Martin, Victoria Johnson, Kari Anne Vadstensvik, and Alexander Refsum Jensenius. "Bela-Based Augmented Acoustic Guitars for Inverse Sonic Microinteraction." Proc. NIME, Virginia, USA, 2018.
+
 Hayes, Lauren, and Julian Stein. "Desert and Sonic Ecosystems: Incorporating Environmental Factors within Site-Responsive Sonic Art." Applied Sciences 8.1 (2018): 111.
 
 
