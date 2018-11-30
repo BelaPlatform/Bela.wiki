@@ -17,6 +17,8 @@ Jack, Robert H., Adib Mehrabi, Tony Stockman, and Andrew McPherson. "Action-soun
 
 Armitage, Jack, and Andrew McPherson. "Crafting Digital Musical Instruments: An Exploratory Workshop Study." New Interfaces for Musical Expression, 2018.
 
+Martin, Charles Patrick, Alexander Refsum Jensenius, and Jim Tørresen. "Composing an ensemble standstill work for Myo and Bela." In Proceedings of the International Conference on New Interfaces for Musical Expression, pp. 196-197. Virginia Tech, 2018.
+
 Harrison, Jacob, Robert H. Jack, Fabio Morreale, and Andrew McPherson. "When is a Guitar not a Guitar? Cultural Form, Input Modality and Expertise." New Interfaces for Musical Expression, 2018.
 
 Jack, Robert H., Jacob Harrison, Fabio Morreale, and Andrew McPherson. "Democratising DMIs: the relationship of expertise and control intimacy." NIME, 2018.
