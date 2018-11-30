@@ -132,3 +132,5 @@ Here you'll find documentation for the built-in examples that will guide you thr
 * [[ Preparing a workshop image ]]
 
 * [[ Citing ]]
+
+* [[ Publication using Bela ]]
