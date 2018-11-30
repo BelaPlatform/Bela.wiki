@@ -1,3 +1,5 @@
+This page contains a list of publications that have used Bela as a research tool.
+
 ## 2018
 ***
 
@@ -15,3 +17,44 @@ Harrison, Jacob, and Andrew P. McPherson. "Adapting the Bass Guitar for One-Hand
 Bin, SM Astrid, Nick Bryan-Kinns, and A. McPherson. "Hands where we can see them! Investigating the impact of gesture size on audience perception." International Computer Music Conference, 2017.
 
 Turchet, Luca, and Mathieu Barthet. "Envisioning Smart Musical Haptic Wearables to Enhance Performers’ Creative Communication." Proceedings of International Symposium on Computer Music Multidisciplinary Research. 2017.
+
+Milo, Alessia, Nick Bryan-Kinns, and Joshua D. Reiss. "Influences of a Key Map on Soundwalk Exploration with a Textile Sonic Map." Audio Engineering Society Convention 143. Audio Engineering Society, 2017.
+
+R. H. Jack and A. McPherson. Rich gesture, reduced control: the influence of constrained mappings on performance technique. 4th International Conference on Movement Computing, London, United Kingdom, 2017.
+
+Stewart, Rebecca, and Sophie Skach. "Initial Investigations into Characterizing DIY E-Textile Stretch Sensors." Proceedings of the 4th International Conference on Movement Computing. ACM, 2017.
+
+Langer, Henrik, and Robert Manzke. "Embedded Multichannel Linux Audiosystem for Musical Applications." Proceedings of the 12th International Audio Mostly Conference on Augmented and Participatory Sound and Music Experiences. ACM, 2017.
+
+Milo, Alessia, and Joshua D. Reiss. "Aural Fabric: an interactive textile sonic map." Proceedings of the 12th International Audio Mostly Conference on Augmented and Participatory Sound and Music Experiences. ACM, 2017.
+
+B. Liang, G. Fazekas, A. McPherson and M. Sandler. Piano Pedaller: A Measurement System for Classification and Visualisation of Piano Pedalling Techniques. Proc. NIME, Copenhagen, Denmark, 2017.
+
+H. E. Tez and N. Bryan-Kinns. Exploring the Effect of Interface Constraints on Live Collaborative Music Improvisation. Proc. NIME, Copenhagen, Denmark, 2017.
+
+Harrison, Jacob, and Andrew McPherson. "An Adapted Bass Guitar for One-Handed Playing." Proc. NIME, Copenhagen, Denmark, 2017.
+
+Ghilardi, Michele, James JC Busfield, and Federico Carpi. "Electrical breakdown detection system for dielectric elastomer actuators." Electroactive Polymer Actuators and Devices (EAPAD) 2017. Vol. 10163. International Society for Optics and Photonics, 2017.
+
+## 2016
+***
+
+R. H. Jack, A. McPherson and T. Stockman. Effect of latency on performer interaction and subjective quality assessment of a digital musical instrument Proc. Audio Mostly,Norrköping, Sweden, 2016.
+
+A. McPherson, A. Chamberlain, A. Hazzard, S. McGrath and S. Benford. Designing for exploratory play with a hackable digital musical instrument. Proc. DIS, Brisbane, Australia,2016.
+
+R. H. Jack, T. Stockman and A. McPherson. Navigation of pitch space on a digital musical instrument with dynamic tactile feedback. Proc. TEI, Eindhoven, Netherlands, 2016.
+
+## 2015
+***
+
+V. Zappi and A. McPherson. The D-Box: how to rethink a digital musical instrument. Proc. ISEA, Vancouver, BC, Canada, 2015.
+
+A. McPherson and V. Zappi. Exposing the scaffolding of digital instruments with hardware-software feedback loops. Proc. New Interfaces for Musical Expression, Baton Rouge, LA, USA, 2015.
+
+L. Donovan and A. McPherson. Active control of a string instrument bridge using the Posicast technique. Proc. AES 138th Convention, Warsaw, Poland, 2015.
+
+V. Zappi and A. McPherson. Design and use of a hackable digital instrument. Proc. Live Interfaces, Lisbon, Portugal, 2014.
+
+V. Zappi and A. McPherson. Dimensionality and appropriation in digital musical instrument design. Proc. New Interfaces for Musical Expression, London, UK, 2014.
+
