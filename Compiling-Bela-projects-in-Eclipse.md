@@ -1,5 +1,3 @@
-**NOTE: Preliminary version for new Eclipse project on dev branch**
-
 **Contributions to this page are welcome: any GitHub user can edit the wiki.**
 
 # Compiling Bela projects in Eclipse
