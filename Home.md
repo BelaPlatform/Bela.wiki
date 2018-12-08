@@ -56,7 +56,7 @@ Here you'll find documentation for the built-in examples that will guide you thr
 * [[ Manage your SD card ]]
 
     * [ Flashing a disk image to an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#flashing-an-sd-card)
-
+    * [ Booting problems ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#booting-problems)
     * [ Backing up an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#backing-up-your-sd-card)
 
     * [ Resizing a file system on an SD card ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#resizing-filesystems-on-an-existing-sd-card)
