@@ -85,7 +85,7 @@ Use this if you have `ssh` access to the image on the eMMC.
 - `ssh` to the board, e.g.:
   - if the eMMC contains a beagleboard.org image, do `ssh debian@beaglebone.local`, password `temppwd`, or anything else needed to log into it (there have been many versions over time, some of them may require a domain/user/password to access them)
   - if the eMMC contains a Bela image, do `ssh root@192.168.7.2`
-- run on the board `sudo dd if=/dev/zero of=/dev/mmcblk1p1 bs=1024k count=50`
+- run on the board `sudo dd if=/dev/zero of=/dev/mmcblk1 bs=1024k count=50`
 - insert SD card and reboot. It will boot from the SD card
 - Once the board boots successfully, check that you can load the Bela IDE: open a web browser and go to the address 192.168.7.2 (if you are on Mac or Linux) or 192.168.6.2 (if you are on Windows). You should then run one of the following commands on the board (either at the bottom of the Bela IDE, or after `ssh`ing into the board):
   - if you have a Bela image on the eMMC and you want to keep using it in its current state: `/opt/Bela/bela_bootloader.sh`. This should restore functionality of the image on the eMMC, but if there is an SD card inserted, it will boot from it.
