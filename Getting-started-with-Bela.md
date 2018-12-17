@@ -111,9 +111,9 @@ If you cannot see the IDE in the browser visit [Troubleshooting - Linux](#troubl
 
 ### Windows users
 
-If you're using Windows with a recent Bela image ( > v0.3.3), then your board should not require any drivers.
+If you're using Windows with a recent Bela image ( >= v0.3.5), then your board should not require any drivers.
 
-* Open a browser and go to [192.168.7.2](http://192.168.7.2), if the IDE shows up then **you are all set** and you can go to [Build your first project](#build-your-first-project).
+* Open a browser and go to [192.168.6.2](http://192.168.6.2), if the IDE shows up then **you are all set** and you can go to [Build your first project](#build-your-first-project) (older images would require drivers and use of the IP 192.168.7.2).
 
 If you cannot see the IDE in the browser visit [Troubleshooting - Windows](#troubleshooting---windows).
 
@@ -142,7 +142,7 @@ If you cannot see the IDE in the browser visit [Troubleshooting - Windows](#trou
 
 Before building your first project it's a good idea to acquaint yourself with Bela's hardware. An explanation of everything that you have at your disposal and how it works can be found in the [[ Hardware explained]] section.
 
-Building projects with the browser-based IDE couldn't be easier. Make sure your flashed SD card is inserted into the BeagleBone Black and connect the USB to the mini-USB port on the same side as the ethernet port. Then plug in your BBB to the computer and once it is up and running (under a minute the first time you run) open a browser and go to [192.168.7.2](http://192.168.7.2)
+Building projects with the browser-based IDE couldn't be easier. Make sure your flashed SD card is inserted into the BeagleBone Black and connect the USB to the mini-USB port on the same side as the ethernet port. Then plug in your BBB to the computer and once it is up and running (under a minute the first time you run) open a browser and go to [192.168.7.2](http://192.168.7.2) (or 192.168.6.2 on Windows)>
 
 You can edit the code in the browser window, click the button to compile and run it on the board. The IDE also allows you to manage projects in the *Project Explorer* tab, to edit project settings in the *Project Settings* tab, to explore many examples in the *Code Examples* tab and to browse the built-in documentation in the *Documentation* tab. Messages from the compiler will be displayed in the browser window. A full explanation of the IDE can be found at [[Bela IDE]].
 
@@ -215,15 +215,15 @@ If the IDE does NOT show up, then try the following:
 
 ![MacNetwork](https://github.com/BelaPlatform/bela/wiki/Images/win.png)
 
-Now try again to open a browser and go to [192.168.7.2](http://192.168.7.2), hopefully the IDE will show up now, so you can jump to [Build your first project](#build-your-first-project). In case it does not or if you plan to use ssh as well, jump to the [Test the ssh connection](#test-the-ssh-connection) section below to check that everything is working properly.
+Now try again to open a browser and go to [192.168.6.2](http://192.168.6.2), hopefully the IDE will show up now, so you can jump to [Build your first project](#build-your-first-project). In case it does not or if you plan to use ssh as well, jump to the [Test the ssh connection](#test-the-ssh-connection) section below to check that everything is working properly.
 
 NOTE: if you're using Windows you will need a toolkit that allows you to use ssh and some other basic shell tools. The shell scripts in this project have been tested with *mingw* http://sourceforge.net/projects/mingw/. Make sure you install the optional package `rsync` with it. You will want to note that in order to paste code into the mingw terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
  
 ### Test the ssh connection
 
-When using the USB network connection, the BBB has a self-assigned IP of 192.168.7.2, we will log in with username *root* and an empty password.
+When using the USB network connection, the BBB has a self-assigned IP of 192.168.7.2 (or 192.168.6.2 on Windows), we will log in with username *root* and an empty password.
 
-If you have gone through operating system-specific steps above, you should be able to connect to the BeagleBone Black by opening a terminal and entering the following:
+If you have gone through operating system-specific steps above, you should be able to connect to the BeagleBone Black by opening a terminal and entering the following (or adjust the IP accordingly for Windows):
 ```bash
 $ ssh root@192.168.7.2
 ```
