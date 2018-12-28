@@ -1,4 +1,4 @@
-While the [[browser-based IDE|Building Bela projects with the IDE]] is the recommended method to run your code on Bela, you can alternatively use the available shell scripts in order to interact with the board via the command line (cli).
+While the [[browser-based IDE|Building Bela projects with the IDE]] is the recommended method to run your code on Bela, you can alternatively use the available shell scripts in order to interact with the board via the command line interface.
 These scripts allow to access all the functions provided by the IDE and also a few extra ones.
 
 #### Why would I want to use shell scripts and why should I keep reading this lengthy page?
@@ -9,8 +9,8 @@ The shell scripts are needed/help to
 * use your favourite text editor instead of the one built into the IDE,
 * improve your confidence with the terminal,
 * be more efficient,
-* automatize the building process (e.g.: re-compile when a file changes).
-* beeing a plain nerd
+* automate the building process (e.g.: re-compile when a file changes),
+* becoming a nerd
 
 **What do I need?**
 
