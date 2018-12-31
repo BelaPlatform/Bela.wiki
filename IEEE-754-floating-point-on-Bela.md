@@ -2,7 +2,7 @@ On Bela, there are two floating point units.
 The VFP handles scalar operations on both single- and double- precision floats, while the NEON handles SIMD instructions (up to four elements per vector) in single precision only. 
 The VFP is fully IEEE754-compliant, but on the Cortex-A8 CPU is way slower than NEON, even for non-vectorial operations.
 The NEON unit, on the other hand, is not fully IEEE754-compliant in that [denormals](https://en.wikipedia.org/wiki/Denormal_number) are flushed to zero (FTZ).
-The VFP has a similar non-IEEE754-compliant mode that can be enabled via software which somehow [improves its performances](http://lists.bela.io/pipermail/dev-bela.io/2016/000007.html), though they will never be on par with the NEON.
+The VFP has a similar non-IEEE754-compliant mode that can be enabled via software which somehow improves its performances, though they will never be on par with the NEON.
 It is ultimately up to the compiler to decide whether it should generate VFP or NEON instructions.
 
 FTZ is common practice in many DSP programs (e.g.: PureData and Gen~ implement a software flush to zero, while Supercollider tries to enable hardware support for it) and most of the times it does not affect the numerical result to a noticeable extent, while surely [improving performance usage](https://lists.puredata.info/pipermail/pd-list/2016-09/116244.html).
