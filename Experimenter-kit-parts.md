@@ -1,6 +1,6 @@
 During our launch [Kickstarter campaign](https://www.kickstarter.com/projects/423153472/bela-an-embedded-platform-for-low-latency-interact/description) we sold experimenter kits which provided, beside the Bela cape and a BeagleBone Black, an assortment of sensors, hardware and electronic parts which would allow you to have lots of fun with Bela.
 
-The manual for the experimenter kit featuring a range of example projects to get started with can be found [here](http://bela.io/archive/BelaBook.pdf).
+The manual for the experimenter kit featuring a range of example projects to get started with can be found [here](BelaBook.pdf).
 
 Here is a list of parts we put in it, so that you can source them from your favourite electronic supplier and start playing around with your Bela:
 
