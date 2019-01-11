@@ -12,4 +12,4 @@ If you find issues with SuperCollider on Bela, please file them at [the SC/Bela 
 
 * Get the code from the `bela` branch over at [https://github.com/BelaPlatform/supercollider/]
     + as we work on improving SuperCollider on Bela, occasionally we may change the branch. We will make sure that the current stable branch for bela is always the default one at https://github.com/BelaPlatform/supercollider/
-* View the README_BELA.md [there]((https://github.com/BelaPlatform/supercollider/) for instructions on how to build.
+* View the README_BELA.md [there](https://github.com/BelaPlatform/supercollider/) for instructions on how to build.
