@@ -8,7 +8,7 @@
 
 If you find issues with SuperCollider on Bela, please file them at [the SC/Bela issue tracker](https://github.com/BelaPlatform/supercollider/issues)
 
-#### The below is for developers only.
+#### The below is for developers only.
 
 * Get the code from the `bela` branch over at [https://github.com/BelaPlatform/supercollider/]
     + as we work on improving SuperCollider on Bela, occasionally we may change the branch. We will make sure that the current stable branch for bela is always the default one at https://github.com/BelaPlatform/supercollider/
