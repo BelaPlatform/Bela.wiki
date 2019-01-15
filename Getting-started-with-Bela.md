@@ -78,14 +78,12 @@ If you are running OS X 10.9 or earlier:
 
 If you are running OS X 10.10 or later, you don't need any drivers for the latest version of the Bela image (from v0.3.4 onwards).
 If you have an older version of the image, you will need to install drivers:
-* (if on 10.11, make sure you upgrade to 10.11.4 or later). NOTE: earlier versions of *El Capitan* may have troubles with the Beaglebone Black over USB.
-* install HoRNDIS-rel8.pkg instead  (from http://beagleboard.org/static/beaglebone/latest/Drivers/MacOSX/RNDIS/HoRNDIS.pkg).
+* if on 10.11 (El Capitan), make sure you upgrade to 10.11.4 or later as earlier versions of *El Capitan* may have troubles with the Beaglebone Black over USB
+* install [HoRNDIS 9.2](https://www.joshuawise.com/downloads/HoRNDIS-9.2.pkg)
 * reboot
 
 If you are running OS X 10.13 or later:
-* install HoRNDIS-rel8.pkg (from http://beagleboard.org/static/beaglebone/latest/Drivers/MacOSX/RNDIS/HoRNDIS.pkg).  
-* reboot
-* after reboot, go to System Preferences -> Security & Privacy and you should see a message `System software from developer "Joshua Wise" was blocked from loading.`. Click on "Allow" to allow the driver to load. This is only needed once.
+* after install of HoRNDIS and reboot, go to System Preferences -> Security & Privacy and you should see a message `System software from developer "Joshua Wise" was blocked from loading.`. Click on "Allow" to allow the driver to load. This is only needed once.
 
 ![macos security and privacy](https://github.com/BelaPlatform/bela/wiki/Images/macos10.13-security-and-privacy.png)
 
