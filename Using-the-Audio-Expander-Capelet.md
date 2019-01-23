@@ -44,13 +44,13 @@ Special software is not required to use the Audio Expander Capelet. Two command-
 
 When you specify the `--audio-expander-` options, what happens has to do with scaling and level shifting:
 
-Using `analogWrite()`, the signal would normally be scaled between 0 and 1, not between -1 and 1 as with `audioWrite()`. To rescale an audio signal to this range, you should add 1 and multiply by 0.5. That said, the very top of the analog output range is sometimes clipped if the USB port powering the board has a voltage of less than 5V, so it is recommended to scale it down so the output never goes above 0.92.
+Using `analogWriteOnce()`, the signal would normally be scaled between 0 and 1, not between -1 and 1 as with `audioWrite()`. To rescale an audio signal to this range, you should add 1 and multiply by 0.5. That said, the very top of the analog output range is sometimes clipped if the USB port powering the board has a voltage of less than 5V, so it is recommended to scale it down so the output never goes above 0.92.
 This is done for you in the background, but it is equivalent to using the following line without enabling the `--audio-expander-outputs` option:
 
 ```
-analogWrite(context, n, ch, (signal + 1.0) * 0.46);
+analogWriteOnce(context, n, ch, (signal + 1.0) * 0.46);
 ```
-where `n` is the frame number, `ch` is the channel, and `signal` is a bipolar signal in the range -1 to 1, then you would write this signal using `analogWrite` as follows:
+where `n` is the frame number, `ch` is the channel, and `signal` is a bipolar signal in the range -1 to 1, then you would write this signal using `analogWriteOnce` as follows:
 
 Similarly, the analog input is rescaled in the background so that the input range from 0 to 1 is scaled between -1 and 1, with an offset of about 0.4 from the audio expander filters. The signal is then filtered with a first-order high-pass to eliminate the DC offset. 
 
@@ -58,7 +58,7 @@ Similarly, the analog input is rescaled in the background so that the input rang
 
 What the above options do may not be the perfect fit for your specific application.
 If you do not specify any of the `--audio-expander-` options, you can still access the audio expander the same way you usually access the analog inputs and outputs on Bela. 
-When using C++, the `analogRead()` and `analogWrite()` functions will work as usual (no rescaling or filtering in the background) and you can implement these functionalities yourself.
+When using C++, the `analogRead()` and `analogWriteOnce()` functions will work as usual (no rescaling or filtering in the background) and you can implement these functionalities yourself.
 
 Similarly, when using libpd or Heavy, the analog inputs and outputs will show up on channels 3 through 10, scaled between 0 and 1, and will need to be manually rescaled and filtered.
 
@@ -75,7 +75,7 @@ Audio output channels:
 
 * 2nd-order lowpass filters, f3 = 17.8kHz
 * Gain: 1.0
-* Max output range: +/- 2.3V (assuming `analogWrite()` range 0 to 0.92)
+* Max output range: +/- 2.3V (assuming `analogWriteOnce()` range 0 to 0.92)
 
 The filters are implemented with [OPA4348](http://www.ti.com/lit/ds/symlink/opa2348.pdf) opamps.
 
