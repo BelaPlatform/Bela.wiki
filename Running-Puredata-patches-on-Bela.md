@@ -2,6 +2,9 @@ Running Pure Data patches on Bela couldn't be easier. To get started navigate to
 
 It is important to note that you need to have a file called `_main.pd` in your project folder, which is the patch that will be opened by the program, so this file should be the one which invokes any subpatches or abstraction files. Below is a guide on how to access the Bela hardware in Pd.
 
+### Bela audio input and output
+
+* Just as in normal Pd you can use the `[adc~]` and `[dac~]` objects for inputs and outputs. In the case of Bela the stereo input is accessed through `[adc~ 1 2]` and you can send to the stereo output by connecting to `[dac~ 1 2]`.
 
 ### Using analog ins/outs
 
