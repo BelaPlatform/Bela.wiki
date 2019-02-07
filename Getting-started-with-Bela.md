@@ -17,7 +17,7 @@
 Before starting, make sure you have:
 * Beaglebone (Black, Green or Black Wireless) and Bela cape
   OR
-* PocketBeagle and BelaMini
+* PocketBeagle and Bela Mini cape
 * USB cable
 * 4GB or larger micro-SD card
 * two audio adapter cables for audio in/out
@@ -35,6 +35,14 @@ Stack the Bela cape on top of the Beaglebone. Make sure all the pins from the ca
 If you ordered a starter kit from us, the BelaMini is already soldered to the PocketBeagle. If you ordered only a BelaMini cape, follow the enclosed instructions to connect it to the PocketBeagle.
 
 You can also watch [this video](https://www.hackster.io/glowascii/getting-started-with-bela-mini-e23ed2) by Alex Glow from Hackster.io.
+
+The Bela Mini cape is intended to be soldered directly to a [PocketBeagle](http://beagleboard.org/pocket). Make sure you attach it in the correct orientation to avoid damage to the board: 
+
+1. The Bela Mini cape goes on top of the PocketBeagle. The components and connectors on the PocketBeagle should face upwards.
+
+2. The USB port on the Bela Mini cape should be above the USB port on the PocketBeagle. The white audio connectors on the Bela Mini cape should be above the SD slot on the PocketBeagle.
+
+3. Leave space between the top of the PocketBeagle connectors (especially the SD slot) and the pins on the bottom of the Bela Mini cape. A gap of 5mm is about right: the will leave just enough pin to on the bottom of the PocketBeagle without needing to trim the excess.
 
 ------------------------------
 ------------------------------
