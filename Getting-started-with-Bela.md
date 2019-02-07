@@ -34,6 +34,8 @@ Stack the Bela cape on top of the Beaglebone. Make sure all the pins from the ca
 
 If you ordered a starter kit from us, the BelaMini is already soldered to the PocketBeagle. If you ordered only a BelaMini cape, follow the enclosed instructions to connect it to the PocketBeagle.
 
+You can also watch [this video](https://www.hackster.io/glowascii/getting-started-with-bela-mini-e23ed2) by Alex Glow from Hackster.io.
+
 ------------------------------
 ------------------------------
 
