@@ -22,7 +22,7 @@ Before starting, make sure you have:
 * 4GB or larger micro-SD card
 * two audio adapter cables for audio in/out
 
-#### Bela
+## Bela
 
 ![Cape and BBB](https://github.com/BelaPlatform/bela/wiki/Images/cape_n_bela.jpg)
 
@@ -30,7 +30,7 @@ Stack the Bela cape on top of the Beaglebone. Make sure all the pins from the ca
 
 ![Sideview](https://github.com/BelaPlatform/bela/wiki/Images/sideview.jpg)
 
-#### Bela Mini
+## Bela Mini
 
 If you ordered a starter kit from us, the BelaMini is already soldered to the PocketBeagle. If you ordered only a BelaMini cape, follow the enclosed instructions to connect it to the PocketBeagle.
 
