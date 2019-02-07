@@ -50,14 +50,13 @@ The Bela Mini cape is intended to be soldered directly to a [PocketBeagle](http:
 
 # Software Setup
 
-## Bela SD card image
-
 If you bought a Bela Starter Kit then the latest Bela image is already flashed on the onboard storage and there is no need to use an SD card.
 
 If you have a Bela Mini or just bought a Bela cape then you will need an SD card with the Bela image on it before continuing.
-You can download a copy of the image from [here](https://github.com/BelaPlatform/bela-image-builder/releases/)
 
-If you did not get a Bela SD card with your kit, you will need to follow the instructions to [flash the Bela image](Manage-your-sd-card#flashing-the-bela-image).
+## Bela SD card image
+
+If you did not get a Bela SD card with your kit, you will need to follow the instructions to [flash the Bela image](Manage-your-sd-card#flashing-the-bela-image). You can download a copy of the image from [here](https://github.com/BelaPlatform/bela-image-builder/releases/)
 
 Once you have your SD card, Insert it into the BBB or PocketBeagle and plug that into your computer with the USB cable. The board will boot up after around 40 seconds and advertise itself to your computer as a network interface.
 
