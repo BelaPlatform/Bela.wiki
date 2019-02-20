@@ -5,7 +5,7 @@ The boards can also be found (assuming your OS has the relevant mDNS/Bonjour/Ava
 #### Changelog 
 
 Versions of the Bela image < 0.3.5 will only show up at 192.168.7.2, only through a `RNDIS` interface, so they will need the HORNDiS drivers on macos. Versions >= 0.3 should work on Windows without drivers. Versions < 0.3 will not respond at the bela.local address.
-Versions v0.3.5 and v0.3.5a were affected by a [bug](https://github.com/BelaPlatform/Bela/wiki/The-IP-address(es)-of-Bela#a-short-lived-bug), and you should upgrade.
+Versions v0.3.5 and v0.3.5a were affected by a [bug](#a-short-lived-bug), and you should upgrade.
 
 ### Why multiple interfaces?
 
