@@ -2,9 +2,10 @@ Bela shows up as a network interface on the host computer. Through this network 
 Each of these interfaces will have a distinct range of IP addresses: 192.168.7.x or 192.168.6.x. On each of these networks, the IP of the host (your computer!) will end with 1, while the IP address of the board will end with 2.
 The boards can also be found (assuming your OS has the relevant mDNS/Bonjour/Avahi services installed) at the hostname bela.local (though sometimes to get it to work on the browser you need the full path: http://bela.local/.
 
-#### Changelog 
+#### Changelog 
 
 Versions of the Bela image < 0.3.5 will only show up at 192.168.7.2, only through a `RNDIS` interface, so they will need the HORNDiS drivers on macos. Versions >= 0.3 should work on Windows without drivers. Versions < 0.3 will not respond at the bela.local address.
+Versions v0.3.5 and v0.3.5a were affected by a [bug](), and you should upgrade.
 
 ### Why multiple interfaces?
 
@@ -51,7 +52,7 @@ subnet 192.168.6.0 netmask 255.255.255.0 {
 
 #### MAC addresses
 
-
+The MAC addresses for the network devices on the host and client side are generated (from v0.3.5b onwards) by [/opt/Bela/bela_mac.sh](https://github.com/BelaPlatform/bela-image-builder/blob/master/misc/rootfs/opt/Bela/bela_mac.sh) in such a way that they are unique for each device (thanks to a unique value stored in the EEPROM), and consistent at every reboot. The generated addresses are then loaded into the driver by [/opt/Bela/bela_gadget.sh](https://github.com/BelaPlatform/bela-image-builder/blob/master/misc/rootfs/opt/Bela/bela_mac.sh). The MAC addresses on the host side start with `BE:1A` (...). When two devices show up on the host, the `RNDIS` device will have the smaller of the two MAC address, and the `ECM` one will have the higher ( the one of the `RNDIS` one +4).
 
 ### How to change the IP address(es)
 
@@ -75,14 +76,28 @@ subnet 192.168.8.0 netmask 255.255.255.0 {
 }
 ```
 
-### Using multiple Bela boards at the same time
+### Using multiple Bela boards at the same time
 
 If you want to use multiple Belas at the same time, you should make sure that each of them responds to a different IP address and that its DHCP server is set appropriately as explained above. If your operating system's driver can handle multiple devices of the same class then, you should be able to access them together. Under macos you should use the ECM -class devices (the HORNDiS driver does not support multiple devices at the same time). Not sure about the RNDIS driver on Windows or both drivers on Linux?
 
-### A note on DHCP
+### Notes
+
+#### DHCP
 
 You don't actually need the DHCP server. As an advanced setting, you could even disable the DHCP server altogether and simply set your host to a fixed IP address (by changing your network settings on the host). One reason why you may want to do this is to get the board to show up more quickly on the host after boot, especially if under heavy CPU load (e.g.: with a Bela program running at startup).
 
 ### A short-lived bug
 
-On v0.3.5, the two 
+On v0.3.5 and v0.3.5a, the two interfaces would show up with a new MAC address at each reboot (see [issue](https://github.com/BelaPlatform/bela-image-builder/issues/82)). This would cause the interface count on the host to increase every time, as the network interfaces were always recognized as "new" ones. The primary consequence of this was that it was not possible to store settings for each network interface (e.g.: in case you wanted to set them to a static address), however this is likely to have not affected many users, as it is a pretty advanced use case. On macos this also meant that the file `/Library/Preferences/SystemConfiguration/preferences.plist` would keep growing, and so would the displayed interfaces in System Preferences -> Networks.  As a consequence of this, (possibly for a macos bug?) some users experienced a very long wait time before after the network interfaces on the host were assigned an IP address. A quick fix was to enforce macos to go and ask the DHCP server for an IP on the interface `enXXX`:
+```
+sudo ipconfig set enXXX dhcp
+```
+this would almost immediately end up with the device having the correct IP address assigned. As an alternative, you could also manually set the IP address:
+```
+sudo ifconfig enXXX up 192.168.7.1
+```
+Both of these fixes are temporary until the board is plugged in again.
+
+A more lasting fix, besides the obvious one of updating the Bela image, was to put in `/opt/Bela/bela_gadget.sh` [this updated version of the file](https://github.com/BelaPlatform/bela-image-builder/blob/master/misc/rootfs/opt/Bela/bela_gadget.sh) and also add https://github.com/BelaPlatform/bela-image-builder/blob/master/misc/rootfs/opt/Bela/bela_mac.sh in `/opt/Bela/bela_mac.sh`.
+
+After the more lasting fix, it is convenient to delete `/Library/Preferences/SystemConfiguration/preferences.plist` on the host, and reboot. This would discard all the stored settings for specific network interfaces (e.g.: static IP configurations), and forget all the interface MAC addresses that proliferated because of plugging in the bugged device multiple times. Not that this will **not** delete stored wifi networks and passwords.
