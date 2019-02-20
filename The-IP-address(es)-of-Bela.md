@@ -5,7 +5,7 @@ The boards can also be found (assuming your OS has the relevant mDNS/Bonjour/Ava
 #### Changelog 
 
 Versions of the Bela image < 0.3.5 will only show up at 192.168.7.2, only through a `RNDIS` interface, so they will need the HORNDiS drivers on macos. Versions >= 0.3 should work on Windows without drivers. Versions < 0.3 will not respond at the bela.local address.
-Versions v0.3.5 and v0.3.5a were affected by a [bug](), and you should upgrade.
+Versions v0.3.5 and v0.3.5a were affected by a [bug](https://github.com/BelaPlatform/Bela/wiki/The-IP-address(es)-of-Bela#a-short-lived-bug), and you should upgrade.
 
 ### Why multiple interfaces?
 
@@ -86,7 +86,7 @@ If you want to use multiple Belas at the same time, you should make sure that ea
 
 You don't actually need the DHCP server. As an advanced setting, you could even disable the DHCP server altogether and simply set your host to a fixed IP address (by changing your network settings on the host). One reason why you may want to do this is to get the board to show up more quickly on the host after boot, especially if under heavy CPU load (e.g.: with a Bela program running at startup).
 
-### A short-lived bug
+#### A short-lived bug
 
 On v0.3.5 and v0.3.5a, the two interfaces would show up with a new MAC address at each reboot (see [issue](https://github.com/BelaPlatform/bela-image-builder/issues/82)). This would cause the interface count on the host to increase every time, as the network interfaces were always recognized as "new" ones. The primary consequence of this was that it was not possible to store settings for each network interface (e.g.: in case you wanted to set them to a static address), however this is likely to have not affected many users, as it is a pretty advanced use case. On macos this also meant that the file `/Library/Preferences/SystemConfiguration/preferences.plist` would keep growing, and so would the displayed interfaces in System Preferences -> Networks.  As a consequence of this, (possibly for a macos bug?) some users experienced a very long wait time before after the network interfaces on the host were assigned an IP address. A quick fix was to enforce macos to go and ask the DHCP server for an IP on the interface `enXXX`:
 ```
