@@ -77,7 +77,7 @@ If you are on Bela Mini, a correctly flashed SD card will boot properly straight
 
 In such a case, in order to boot from the SD card, you can use one of the following options. If there is a beagleboard.org image on the eMMC, the eMMC will need to be re-flashed with a Bela image in oder to become usable again. 
 
-### Option 1 
+#### Option 1 
 
 Use this if you have 3 jumper wires available.
 - connect P8_45 and P8_46 to 3.3V (P9_03 and P9_04) and connect P8_44 to GND (P9_01).
