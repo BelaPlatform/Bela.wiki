@@ -77,7 +77,16 @@ If you are on Bela Mini, a correctly flashed SD card will boot properly straight
 
 In such a case, in order to boot from the SD card, you can use one of the following options. If there is a beagleboard.org image on the eMMC, the eMMC will need to be re-flashed with a Bela image in oder to become usable again. 
 
-#### Option 1
+### Option 1 
+
+Use this if you have 3 jumper wires available.
+- connect P8_45 and P8_46 to 3.3V (P9_03 and P9_04) and connect P8_44 to GND (P9_01).
+- insert the SD card
+- power on the board
+- it will boot from the SD card
+- jump to [Common steps](#Common-steps) below
+
+#### Option 2
 
 Use this if you have `ssh` access to the image on the eMMC.
 - remove SD card
@@ -87,22 +96,22 @@ Use this if you have `ssh` access to the image on the eMMC.
   - if the eMMC contains a Bela image, do `ssh root@192.168.7.2`
 - run on the board `sudo dd if=/dev/zero of=/dev/mmcblk1 bs=1024k count=50`
 - insert SD card and reboot. It will boot from the SD card
-- Once the board boots successfully, check that you can load the Bela IDE: open a web browser and go to the address 192.168.7.2 (if you are on Mac or Linux) or 192.168.6.2 (if you are on Windows). You should then run one of the following commands on the board (either at the bottom of the Bela IDE, or after `ssh`ing into the board):
-  - if you have a Bela image on the eMMC and you want to keep using it in its current state: `/opt/Bela/bela_bootloader.sh`. This should restore functionality of the image on the eMMC, but if there is an SD card inserted, it will boot from it.
-  - if you have a beagleboard.org image on the eMMC, or if you want to update the Bela image on the eMMC with that is on the SD card, then run `/opt/Bela/bela_flash_emmc.sh`
+- jump to [Common steps](#Common-steps) below
 
-#### Option 2
+#### Option 3
 
 Use this option if you **do not** have `ssh` access to the image on the eMMC.
 - remove the Bela cape ([see here](https://www.youtube.com/watch?v=NM_Ax4K84r8))
 - insert the SD card in the slot
 - press the "USER" button on the BeagleBone (at the back just above the SD card slot) and hold it while powering up the Beaglebone.
-- Once the board boots successfully, check that you can load the Bela IDE: open a web browser and go to the address 192.168.7.2 (if you are on Mac or Linux) or 192.168.6.2 (if you are on Windows). In order to copy the new bootloader to the eMMC so that next time it will boot without the USER button, you should run one of the following commands on the board (either at the bottom of the Bela IDE, or after `ssh`ing into the board):
-  - if you have a Bela image on the eMMC and you want to keep using it in its current state: `/opt/Bela/bela_bootloader.sh`. This should restore functionality of the image on the eMMC, but if there is an SD card inserted, it will boot from the 
-  - if you have a beagleboard.org image on the eMMC, or if you want to update the Bela image on the eMMC with that is on the SD card, then run `/opt/Bela/bela_flash_emmc.sh`
-eMMC.
+- jump to [Common steps](#Common-steps) below and come back here for the final two steps once you are done
 - power off the board and put the Bela cape back on
 - power on the board. It should now successfully boot from the SD card without need to press the USER button.
+
+#### Common steps
+- Once the board boots successfully, check that you can load the Bela IDE: open a web browser and go to the address 192.168.7.2 (if you are on Mac or Linux) or 192.168.6.2 (if you are on Windows). You should then run one of the following commands on the board (either at the bottom of the Bela IDE, or after `ssh`ing into the board):
+  - if you have a Bela image on the eMMC and you want to keep using it in its current state: `/opt/Bela/bela_bootloader.sh`. This should restore functionality of the image on the eMMC, but if there is an SD card inserted, it will boot from the SD card.
+  - if you have a beagleboard.org image on the eMMC, or if you want to update the Bela image on the eMMC with that is on the SD card, then run `/opt/Bela/bela_flash_emmc.sh`
 
 ***
 
