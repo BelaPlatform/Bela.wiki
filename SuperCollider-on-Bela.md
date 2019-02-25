@@ -1,3 +1,5 @@
+For an overview of how SuperCollider and Bela work together see here:[https://blog.bela.io/2017/10/29/bela-and-supercollider-live-coding-sensors/](https://blog.bela.io/2017/10/29/bela-and-supercollider-live-coding-sensors/).
+
 # Getting started
 
 * Update the SuperCollider code on your Bela board with the latest version (available [here](https://github.com/giuliomoro/supercollider/releases/)). Note: Bela image v0.2.0c or higher ships with SuperCollider pre-installed and you can browse Supercollider examples straight from the Bela IDE.
