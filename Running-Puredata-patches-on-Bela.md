@@ -160,4 +160,6 @@ This script compiles your project, uploads it to the Beaglebone and starts it. M
 
 You can also access the slides from the latest Bela workshop on compiling Pd patches at the following link: https://goo.gl/59hShW This also includes some handy tips for handling Bela's sensor inputs using Puredata.
 
+## CTAG and Pure Data
+
 *Have fun!*
