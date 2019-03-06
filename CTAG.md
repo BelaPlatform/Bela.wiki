@@ -51,3 +51,7 @@ In order for the BEAST configuration to work, it is important that the stacking 
 The jumper configuration for the **slave** cape should be set as depicted below.
 
 ![CtagSlaveJumpers](https://github.com/adanlbenito/bela/wiki/Images/CTAG/Ctag_slave_jumper.png)
+
+## Using CTAG with Pure Data
+
+When using the CTAG cape with Pure Data there are a few considerations related to channel numbering. See [the Pure Data and Bela page](https://github.com/BelaPlatform/Bela/wiki/Running-Puredata-patches-on-Bela#ctag-and-pure-data) for further details.
