@@ -162,4 +162,6 @@ You can also access the slides from the latest Bela workshop on compiling Pd pat
 
 ## CTAG and Pure Data
 
+As with above we use `adc~` for audio and analog input and `dac~` for audio and analog output. With the CTAG cape as you have additional audio channels the numbering of the channels shifts.
+
 *Have fun!*
