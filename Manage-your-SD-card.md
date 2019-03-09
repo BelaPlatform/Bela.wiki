@@ -89,14 +89,23 @@ Use this if you have 3 jumper wires available.
 #### Option 2
 
 Use this if you have `ssh` access to the image on the eMMC.
-- remove SD card
+- *remove* SD card
 - plug the board into the host over USB. It will boot from the eMMC.
 - `ssh` to the board, e.g.:
   - if the eMMC contains a beagleboard.org image, do `ssh debian@beaglebone.local`, password `temppwd`, or anything else needed to log into it (there have been many versions over time, some of them may require a domain/user/password to access them)
   - if the eMMC contains a Bela image, do `ssh root@192.168.7.2`
-- run on the board `sudo dd if=/dev/zero of=/dev/mmcblk1 bs=1024k count=50`
+- run on the board the following commands:
+```
+sudo dd if=/dev/zero of=/dev/mmcblk1 bs=1024k count=50
+sudo dd if=/dev/zero of=/dev/mmcblk1p1 bs=1024k count=50
+sudo dd if=/dev/zero of=/dev/mmcblk0 bs=1024k count=50
+sudo dd if=/dev/zero of=/dev/mmcblk0p1 bs=1024k count=50
+```
+probably, 2 or more of these commands will fail, but that's just fine.\*
 - insert SD card and reboot. It will boot from the SD card
 - jump to [Common steps](#Common-steps) below
+
+\* : what we are trying to do is to make the eMMC unbootable, so that the board will always boot from the SD card. So, we try to write zeros to the beginning of the boot partition. This is supposed to be `/dev/mmcblk1p1`, hence writing to /dev/mmcblk1 should be fine. However, some board will have the eMMC on `/dev/mmcblk0p1`. The reason we have for the multiple commands above is to cover both cases, which is also why some of them will fail, and that is just fine.
 
 #### Option 3
 
