@@ -95,6 +95,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Using arbitrary GPIO pins ]]
 
+* [[ Accesing a USB drive ]]
+
 * [[ Load a device tree overlay ]]
 
 * [[ Learn about the BeagleBone Black ]]
