@@ -29,7 +29,7 @@ this should show you the files on the USB drives
 
 - save the configuration so that it mounts automatically, on boot or on hotplug: edit `/etc/fstab` and add the following line
 ```
-/dev/sda1 /mnt/usb vfat defaults,auto 0 2
+/dev/sda1 /mnt/usb vfat defaults,nofail 0 2
 ```
 the explanation for the fields, and more options are available by typing `man fstab` on the board (or [here](https://linux.die.net/man/5/fstab)).
 
