@@ -1,6 +1,75 @@
-Since we currently only have alpha support for Faust on Bela, there is not much documentation here at the moment, however the below should get you started, whether or not you are familiar with Faust.
+To be able to run Faust on Bela, you need to do some setup on your computer and on the Bela board. Faust generates some very large C++ files that may take forever (many minutes) to compile on the Bela board. It is therefore **highly recommended** that - before using Faust on Bela - you go through setting up `distcc` to get cross-builds happening, offloading the compilation task to the host computer. This is explained [here](https://gist.github.com/jarmitage/2a5dffbcfdd5532371f097e9bb80e4b0). However, this step is optional and for very small Faust projects you may be fine without it.
 
-## Interfacing with analog and digital pins
+So, here we go:
+
+## Host configuration
+
+Pre-requisites: `cmake`, `PkgConfig`. Install them with your favourite package manager / googling skills. On a Mac with `brew` installed, it would be something like:
+```
+brew install cmake PkgConfig
+```
+
+Download Faust, checkout the latest known working version, build, install
+```
+git clone https://github.com/grame-cncm/faust.git &&\
+git checkout 09ad59955eccb522382d60d58fb648e9b0fb4a78 &&\
+cd faust &&\
+make -j4 &&\
+sudo make install
+```
+
+If you do want to set up the `distcc` cross-compiling environment, optional but recommended (see above), follow the instructions [here](https://gist.github.com/jarmitage/2a5dffbcfdd5532371f097e9bb80e4b0).
+
+## Board configuration:
+
+There is no compulsory step to do to prepare the board. There are two optional steps, both recommended:
+
+- you may want to setup `distcc` to speed up builds (yes it's optional, but it's the third time we recommend it, so please do it!), see notes above and follow the instructions [here](https://gist.github.com/jarmitage/2a5dffbcfdd5532371f097e9bb80e4b0) if you are interested.
+- install a library on the board that will allow you to interact with the Faust GUI in the browser:
+
+### Install the libraries for the Faust GUI
+
+- download [this file](files/libHTTPDFaust.zip), a pre-compiled version of the http library that comes with Faust
+```
+unzip libHTTPDFaust.zip
+scp libHTTPDFaust.so* libHTTPDFaust.a root@192.168.7.2:/usr/local/lib/
+```
+Install `libmicrohttpd-dev` on the board:
+- connect the board to the internet and run
+```
+apt-get install libmicrohttpd-dev
+```
+
+## Usage
+
+Great, at this point all should be done and ready to go.
+On the host, go into `faust/examples/bela` and run:
+```
+faust2bela -tobela simpleFX_Analog.dsp
+```
+this should build and run the project. (If it takes forever to build, maybe it's about time you consider setting up distcc, as "suggested" above.) Plug some signal into your Bela and you will hear it processed through drive, flanger, reverb! Bela's  analog inputs will be controlling some of the parameters.
+
+Now, if you did the optional step of installing the library for the GUI, you can repeat the above but with the `-gui` option:
+
+```
+faust2bela -tobela -gui simpleFX_Analog.dsp
+```
+
+Then find the GUI at http://192.168.7.2:5510 . Some of the parameters displayed are controlled by Bela's analog inputs, and cannot be modified through the GUI. The others can be controlled in real-time through the GUI. Here is an example of what a Faust GUI looks like:
+![Images/faust-gui.jpg](Images/faust-gui.jpg)
+
+If you are looking into using external MIDI devices, you will need to pass the `-midi -nvoices` option, as per regular Faust, e.g.:
+```
+faust2bela -tobela -midi -nvoices 4 -gui /path/to/faust/file.dsp
+```
+
+Some Bela-specific examples can be found in the `faust/examples/bela` folder of `faust` ([online version](https://github.com/grame-cncm/faust/tree/master-dev/examples/bela)), and an [illustrated README file](https://github.com/grame-cncm/faust/blob/master-dev/examples/bela/ReadMe.pdf) is also there
+
+### Learn all about Faust:
+
+The great [Faust manual](https://faust.grame.fr/doc/manual/) and the [Faust playground](http://faust.grame.fr/faustplayground): an online playground to experiment with connecting together Faust patches.
+
+## Interfacing with Bela's analog and digital pins
 
 To interface Bela's analog and digital inputs, you need to edit the labels to follow the naming scheme:
 `[BELA:ANALOG_0]` or `[BELA:DIGITAL_0]`:
@@ -16,21 +85,6 @@ gate     = hslider("[0]ON/OFF (ASR Envelope)[BELA:DIGITAL_0]",0,0,1,1);
 See also [this dsp file](vfl.dsp) as an example. 
 
 
-# Running FAUST code on Bela
-
-Depending on the version of the Bela image you are running, you have different options to run FAUST:
-
-## Bela image v0.2.1 or below:
-
-### compile
-
-There are several ways to compile FAUST patches for Bela:
-
-1. **online playground** — Go to http://faust.grame.fr/faustplayground and either find some example patches in the BIBLIO and drop them on the playground, or upload your own dsp file. Connect the audio output to preview in the browser, hit `export`, select `Bela->exporter` to build and then `telecharger` to download the compiled binary.
-2. **local compiler** install [faust](https://github.com/grame-cncm/faust) locally and use the `faust2bela` script.
-3. **online compiler** — Use the online compiler at http://faust.grame.fr/onlinecompiler. Here you can also download the Bela architecture file created by Oli Larkin and Stéphane Letz.
-
-
-## Bela image v0.3 or above: 
+## An alternative, probably not working, discouraged, convoluted way of doing things:
 
 This is a bit more convoluted and requires installing and compiling `faust` on your board and using a special Bela project. Follow the instructions here: https://github.com/giuliomoro/bela-faust-jit
