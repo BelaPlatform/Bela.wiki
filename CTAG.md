@@ -67,6 +67,8 @@ Here is a summary of channel counts when stacking multiple boards of the Bela fa
 | analog outputs | 0     |  0    |  8             | 8               | 24kHz(when 8 used), 48kHz(when 4 used) |
 | digital IO     | 16    | 16    |  16            | 16              | 48kHz                |
 
+Note that the Bela audio codec is not usable when using the Bela cape with the CTAG capes: only the analog inputs and outputs from the Bela cape are usable. Additionally, the Bela speaker amps are not directly usable, as they are by default connected to the Bela codec's output. However, you can perform this [unsupported hack](https://github.com/BelaPlatform/Bela/wiki/Hardware-explained#drive-the-speaker-amps-through-an-effect-loop-or-using-an-external-signal) and route two of the CTAG outputs through the Bela's speaker amps, if you are so inclined.
+
 Adding capelets works as normal with Bela:
 
 - When adding the [audio expander capelet](https://github.com/BelaPlatform/Bela/wiki/Using-the-Audio-Expander-Capelet) on top of any CTAG + Bela configuration, you can selectively switch each of the analog inputs and outputs to an audio-like channel (though it will still appear as an `analogInChannel` or `analogOutChannel` in the Bela C++ API), as per usual.
