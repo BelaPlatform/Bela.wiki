@@ -1,4 +1,3 @@
-
 # CTAG FACE and BEAST Multichannel Audio Systems
 
 Developed by Henrik Langer and Robert Manzke of [CTAG](https://hackaday.io/project/9634-ctag-face-and-beast-multichannel-audio-systems) Audio in collaboration with Bela, the [FACE](https://shop.bela.io/ctag/ctag-face) is a cape for the BeagleBone Black with 4 audio input channels and 8 audio output channels. The [BEAST](https://shop.bela.io/ctag/ctag-beast), created by stacking two FACE capes on top of each other, doubles the amount of available audio I/O to 8 input channels and 16 output channels.
@@ -55,3 +54,18 @@ The jumper configuration for the **slave** cape should be set as depicted below.
 ## Using CTAG with Pure Data
 
 When using the CTAG cape with Pure Data there are a few considerations related to channel numbering. See [the Pure Data and Bela page](https://github.com/BelaPlatform/Bela/wiki/Running-Puredata-patches-on-Bela#ctag-and-pure-data) for further details.
+
+## CTAG Face, Beast and Bela capes and capelets
+
+Here is a summary of channel counts when stacking multiple boards of the Bela family:
+
+|      Feature   | FACE  | BEAST | FACE + Bela    | BEAST + Bela    | (all) sampling rates |
+|----------------|-------|-------|----------------|-----------------|----------------------|
+| audio inputs   | 4     |  8    |  4             | 8               | 48kHz                |
+| audio outputs  | 8     | 16    |  8             | 16              | 48kHz                |
+| analog inputs  | 0     |  0    |  8             | 8               | 24kHz(when 8 used), 48kHz(when 4 used) |
+| analog outputs | 0     |  0    |  8             | 8               | 24kHz(when 8 used), 48kHz(when 4 used) |
+| digital IO     | 16    | 16    |  16            | 16              | 48kHz                |
+
+Additionally, when adding the [audio expander capelet](https://github.com/BelaPlatform/Bela/wiki/Using-the-Audio-Expander-Capelet) on top of any CTAG + Bela configuration, you can selectively switch each of the analog inputs and outputs to an audio-like channel (though it will still appear as an `analogInChannel` or `analogOutChannel` in the Bela C++ API), as per usual.
+When adding a [Bela multiplexer capelet](https://github.com/BelaPlatform/Bela/wiki/Using-the-Multiplexer-Capelet) on top of any CTAG + Bela configuration, you can get up to 64 analog input channels at reduced sampling rate (3kHz for 64 channels, 6kHz for 32 channels, 12kHz for 16 channels).
