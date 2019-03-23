@@ -60,3 +60,17 @@ On the board there are a number of unpopulated through-hole pads. An advanced us
 * DC-coupled, balanced line outs on J9/J10 (with optional effect loop between audio DAC and speakers).
 * Vref on TP1. This is a high-impedance low-noise reference voltage used internally by the analog ADC. If you were to use this as a voltage reference in your circuit, you should provide a high-impedance buffer.
 * MicBias on TP2 (Bela cape rev B2 onwards only): this provides plug-in power from the TLV320AIC3104. The user may want to solder a 1k resistor from MicBias to one of the inputs in order to provide 2V or 2.5V (selectable via software) plug-in power to an electret capsule. See e.g.: section 11.2.1 of the [datasheet](http://www.ti.com/lit/ds/symlink/tlv320aic3104.pdf).
+
+## Hacks
+
+** \*\* Perform these hacks at your own risk: they void the warranty on your hardware \*\* **
+
+### Drive the speaker amps through an effect loop or using an external signal
+
+The "hot" signal of the line-level output of the Bela cape is connected to the input of the speaker amplifier through unpopulated pads J9/J10 (see [above](#unpopulated-pads)). By cutting the signal traces that go from J9 to J10, you can insert an external effect loop between the Bela codec's audio out and the input of the speaker amplifier.
+You can even decide to simply use the "Fx return" signal to inject an arbitrary external signal into the speaker amps, for instance if you want to send to the speaker the signal from two of the channels of a [CTAG](https://github.com/BelaPlatform/Bela/wiki/CTAG) board.
+
+Cut along the dashed line in the picture below, and insert the effect loop where indicated. If one day you want to undo your mod, simply join back together the pads adjacent to the traces you cut. Please refer to the [full circuit diagram and schematic](https://github.com/BelaPlatform/bela-hardware/tree/master/cape) for your board revision.
+
+![Bela effect loop mod](https://github.com/BelaPlatform/bela/wiki/Images/effect-loop-mod.jpg)
+
