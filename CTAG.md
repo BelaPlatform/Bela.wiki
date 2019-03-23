@@ -59,7 +59,7 @@ When using the CTAG cape with Pure Data there are a few considerations related t
 
 Here is a summary of channel counts when stacking multiple boards of the Bela family:
 
-|      Feature   | FACE  | BEAST | FACE + Bela    | BEAST + Bela    | (all) sampling rates |
+|                | CTAG Face  | CTAG Beast | CTAG Face + Bela    | CTAG Beast + Bela    | (all) sampling rates |
 |----------------|-------|-------|----------------|-----------------|----------------------|
 | audio inputs   | 4     |  8    |  4             | 8               | 48kHz                |
 | audio outputs  | 8     | 16    |  8             | 16              | 48kHz                |
@@ -67,5 +67,7 @@ Here is a summary of channel counts when stacking multiple boards of the Bela fa
 | analog outputs | 0     |  0    |  8             | 8               | 24kHz(when 8 used), 48kHz(when 4 used) |
 | digital IO     | 16    | 16    |  16            | 16              | 48kHz                |
 
-Additionally, when adding the [audio expander capelet](https://github.com/BelaPlatform/Bela/wiki/Using-the-Audio-Expander-Capelet) on top of any CTAG + Bela configuration, you can selectively switch each of the analog inputs and outputs to an audio-like channel (though it will still appear as an `analogInChannel` or `analogOutChannel` in the Bela C++ API), as per usual.
-When adding a [Bela multiplexer capelet](https://github.com/BelaPlatform/Bela/wiki/Using-the-Multiplexer-Capelet) on top of any CTAG + Bela configuration, you can get up to 64 analog input channels at reduced sampling rate (3kHz for 64 channels, 6kHz for 32 channels, 12kHz for 16 channels).
+Adding capelets works as normal with Bela:
+
+- When adding the [audio expander capelet](https://github.com/BelaPlatform/Bela/wiki/Using-the-Audio-Expander-Capelet) on top of any CTAG + Bela configuration, you can selectively switch each of the analog inputs and outputs to an audio-like channel (though it will still appear as an `analogInChannel` or `analogOutChannel` in the Bela C++ API), as per usual.
+- When adding a [Bela multiplexer capelet](https://github.com/BelaPlatform/Bela/wiki/Using-the-Multiplexer-Capelet) on top of any CTAG + Bela configuration, you can get up to 64 analog input channels at reduced sampling rate (3kHz for 64 channels, 6kHz for 32 channels, 12kHz for 16 channels).
