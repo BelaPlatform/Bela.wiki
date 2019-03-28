@@ -129,6 +129,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Fritzing file]]
 
+* [[ Voltage ranges ]]
+
 * [[ Experimenter kit parts ]]
 
 * [[ Related Online Resources]]
