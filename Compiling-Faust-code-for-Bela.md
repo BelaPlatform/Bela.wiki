@@ -12,8 +12,8 @@ brew install cmake PkgConfig
 Download Faust, checkout the latest known working version, build, install
 ```
 git clone https://github.com/grame-cncm/faust.git &&\
-git checkout 09ad59955eccb522382d60d58fb648e9b0fb4a78 &&\
 cd faust &&\
+git checkout 09ad59955eccb522382d60d58fb648e9b0fb4a78 &&\
 make -j4 &&\
 sudo make install
 ```
