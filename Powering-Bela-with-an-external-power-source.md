@@ -1,3 +1,5 @@
+## Powering Bela with an external power supply.
+
 You can power Bela from an external 5V DC power supply either with a micro USB cable or a barrel cable (5.5mm x 2.1mm), with the negative voltage outside and the positive voltage inside ("tip positive"). 
 
 Note, that the internal power amplifier which drives the speaker outputs (on the Bela cape only) is powered only when the barrel cable is in use.
@@ -7,6 +9,10 @@ On the Bela cape, connector J1 (not populated by default) can be used as an alte
 J1 provides a way to power the speaker amplifiers on the BeagleBone Green, which does not have a barrel connector. Alternatively, by desoldering ferrite bead FB4 from the Bela cape (located right next to J1), the speaker amplifiers can be powered from a separate supply to the rest of the BeagleBone.
 
 **Important:** only 5V power supplies of the correct polarity should be used with the barrel connector or J1. Connecting more than 5V to the barrel connector, or connecting the supply backwards, may destroy the BeagleBone Black and the Bela cape.
+
+## Powering Bela Mini with an external power supply.
+
+You can connect an external 5V power supply between one of the GND pins and P1.01. See [here](https://github.com/beagleboard/pocketbeagle/wiki/System-Reference-Manual#54-power) for more details.
 
 ## Using LiPo batteries with Bela Mini
 
