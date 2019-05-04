@@ -267,6 +267,17 @@ Last sector, +sectors or +size{K,M,G} (144585-15564799, default 15564799):
 ```
 Again, this value is in 512bytes sectors and the size of the partition will be ( Last sector - First sector )*512bytes. The default value will resize your partition to occupy all the space available on disk. Enter your value of choice, or accept the default, and press enter. 
 
+On recent versions of `fdisk` you may see the following:
+
+```
+Created a new partition 2 of type 'Linux' and of size 14.4 GiB.
+Partition #2 contains a ext4 signature.
+
+Do you want to remove the signature? [Y]es/[N]o:
+```
+
+Type `N` and hit enter.
+
 * Almost done!
 If you now use the *p* command again, you will see your partition with its the new size 
 ```
@@ -290,11 +301,9 @@ Command (m for help): w
 The partition table has been altered!
 
 Calling ioctl() to re-read partition table.
+Re-reading the partition table failed.: Device or resource busy
 
-WARNING: Re-reading the partition table failed with error 16: Device or resource busy.
-The kernel still uses the old table. The new table will be used at
-the next reboot or after you run partprobe(8) or kpartx(8)
-Syncing disks.
+The kernel still uses the old table. The new table will be used at the next reboot or after you run partprobe(8) or kpartx(8).
 ```
 
 Nothing to be worried about.
