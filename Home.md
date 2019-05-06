@@ -31,11 +31,13 @@ There are two main ways of building projects with Bela:
 
 Plus a handful of more experimental ways for the adventurous:
 
+* [[ SuperCollider on Bela]]
+
+* [ Csound on Bela](https://blog.bela.io/2019/05/03/bela-learn-csound/)
+
 * [[ Puredata and C++ ]]
 
 * [[ Compiling Bela projects in Eclipse]]
-
-* [[ SuperCollider on Bela]]
 
 * [[ Compiling Faust code for Bela]]
 
