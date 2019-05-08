@@ -9,14 +9,14 @@ Pre-requisites: `cmake`, `PkgConfig`. Install them with your favourite package m
 brew install cmake PkgConfig
 ```
 
-Download Faust, checkout the latest known working version, build, install
+Download Faust, build, install
 ```
 git clone https://github.com/grame-cncm/faust.git &&\
 cd faust &&\
-git checkout 09ad59955eccb522382d60d58fb648e9b0fb4a78 &&\
 make -j4 &&\
 sudo make install
 ```
+(note: the development of Faust proceeds at a very high pace, so occasionally things are broken. The latest known working commit is `949e63baa6364d09b4b60f6adc33200ba2133d6f`, so if you get a compilation error while building the Bela program below, try to add `git checkout 949e63baa6364d09b4b60f6adc33200ba2133d6f` before `make -j4` above, and re-run the two `make` lines).
 
 If you do want to set up the `distcc` cross-compiling environment, optional but recommended (see above), follow the instructions [here](https://gist.github.com/jarmitage/2a5dffbcfdd5532371f097e9bb80e4b0).
 
