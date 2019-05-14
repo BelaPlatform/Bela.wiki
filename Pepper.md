@@ -65,6 +65,6 @@ Note that the PSU in use does not affect the I/O voltage ranges at the jack sock
 
 Salt and Pepper are two ways to bring Bela into the modular domain.
 
-Pepper is a DIY approach, with limited input and output ranges, 10 input channels and 10 output channels, and that you have to build yourself. You also have to figure out how to connect the USB ports of Bela to the outside world. It is open to hacking to customize it to your needs.
+Pepper is a DIY approach, with limited input and output ranges, 10 input channels and 10 output channels, and that you build yourself. You also have to figure out how to connect the USB ports of Bela to the outside world. It is open to hacking to customize it to your needs.
 
 Salt is a fully-fledged Eurorack module, with full-range voltages, 14 in and 14 out channels, and that comes to you pre-assembled and tested. It is a music machine ready to go. Just plug in and start programming.
