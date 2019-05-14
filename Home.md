@@ -51,7 +51,11 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ CTAG ]]
 
-* [[ Salt ]]
+* Eurorack modules:
+
+  * [[ Salt ]]
+
+  * [[ Pepper ]]
 
 * [[ Updating Bela]]
 
