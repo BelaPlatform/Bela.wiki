@@ -4,7 +4,6 @@ Pepper is a custom-designed, bare PCB that comes with a list of common through-h
 You can buy the Pepper PCB now on [our shop](https://shop.bela.io/modular/pepper). We will soon make a faceplate for Pepper available as well.
 
 Once soldered up Pepper will add all of this in your modular set-up:
-* Width: 18HP
 * I/O (1/8" jacks):
   * 2 audio in (AC-coupled, 10V pk-to-pk, 44.1kHz, 16bit)
   * 2 audio out (DC-coupled, 1.8V pk-to-pk, 0.4V offset, 44.1kHz, 16bit)
@@ -12,6 +11,7 @@ Once soldered up Pepper will add all of this in your modular set-up:
   * 8x CV out (16bit, 0V-5V)
 
 Interface:
+* Width: 18HP
 * 8x pots (attenuation of CV in)
 * 2x buttons
 * 10x LED output
@@ -25,13 +25,13 @@ We do not have yet a full list, but to give you an idea here is a summary of the
 - Common value resistors, capacitors and diodes
 - 2x tactile switches such as [this one](https://www.thonk.co.uk/shop/radio-music-switch/)
 - 1x 10 segment LED bar-graph such as [this one](https://www.digikey.com/product-detail/en/everlight-electronics-co-ltd/MV57164/1080-1184-ND/2675675) or 10 stage DIP switch
-- A handful of headers
+- A handful of 2.54mm headers: 4x1 female, 3x1 female, 4x1 male, 2x30 male, 2x26male
 
 ## Notes on inputs and outputs
 
 Pepper is a passive breakout interface for Bela, with passive components used to protect Bela's I/Os, but no amplification.
 
-* Only positive voltages (0-10V) can be read from the analog and digital inputs although PEPPER is -5V safe.
+* Only positive voltages (0-10V) can be read from the analog and digital inputs although Pepper is -5V safe.
 
 * External voltages (analog, audio, digital) are scaled down to fit the input range of Bela.
 
