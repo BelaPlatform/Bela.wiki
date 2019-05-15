@@ -25,7 +25,7 @@ We do not have yet a full list, but to give you an idea here is a summary of the
 - Common value resistors, capacitors and diodes
 - 2x tactile switches such as [this one](https://www.thonk.co.uk/shop/radio-music-switch/)
 - 1x 10 segment LED bar-graph such as [this one](https://www.digikey.com/product-detail/en/everlight-electronics-co-ltd/MV57164/1080-1184-ND/2675675) or 10 stage DIP switch
-- A handful of 2.54mm headers: 4x1 female, 3x1 female, 4x1 male, 2x30 male, 2x26male
+- A handful of 2.54mm headers: 4x1 female, 3x1 female, 4x1 male, 2x30 male, 2x26male, 2x16 male(optionally boxed)
 
 ## Notes on inputs and outputs
 
