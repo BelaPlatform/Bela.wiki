@@ -19,12 +19,12 @@ Interface:
 ## Components needed
 
 We do not have yet a full list, but to give you an idea here is a summary of the parts required:
-- 20x 3.5mm mono jack sockets
-- 8x potentiometers
+- 20x 3.5mm mono jack sockets such as [this one](https://www.thonk.co.uk/shop/thonkiconn/)
+- 8x potentiometers such as [this one](https://www.thonk.co.uk/shop/alpha-9mm-pots-dshaft/)
 - if you are powering from the 12V rail of your Eurorack system, you will need a switching 5V regulator, such as [this one](https://www.digikey.com/product-detail/en/recom-power/R-785.0-1.0/945-1038-ND/2256218).
 - Common value resistors, capacitors and diodes
-- 2x tactile switches
-- 1x 10 segment LED bar-graph or 10 stage DIP switch
+- 2x tactile switches such as [this one](https://www.thonk.co.uk/shop/radio-music-switch/)
+- 1x 10 segment LED bar-graph such as [this one](https://www.digikey.com/product-detail/en/everlight-electronics-co-ltd/MV57164/1080-1184-ND/2675675) or 10 stage DIP switch
 - A handful of headers
 
 ## Notes on inputs and outputs
