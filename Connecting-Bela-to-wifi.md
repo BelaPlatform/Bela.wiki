@@ -1,7 +1,6 @@
 We tested Bela with a few wifi dongles. Many more dongles which are compatible with Linux will work out of the box if their drivers are included in the 4.4.113 kernel. Newer devices may require to compile the drivers for this kernel.
 Tested devices:
 
-* NETGEAR A6100-100PES AC600 802.11AC (more expensive, but better performing, requires driver setup steps below)
 * Ralink RT5370
 * Ralink MT7601U 148f:7601
 
@@ -44,7 +43,10 @@ $ ip a
 and check that your device is working and has an IP address.
 
 ### Driver setup 
-Note: These steps are only required for a Bela image v0.3.x if you are using the NETGEAR A6100 dongle.
+
+Note: These steps are only required for a Bela image v0.3.x if you are using the following dongle:
+
+* NETGEAR A6100-100PES AC600 802.11AC (more expensive, but better performing)
 
 Clone this repo on the board: https://github.com/abperiasamy/rtl8812AU_8821AU_linux,
 `cd` into it and run `make ARCH=arm && make ARCH=arm install`.
