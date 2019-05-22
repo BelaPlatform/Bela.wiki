@@ -33,6 +33,8 @@ To check the battery is charging:
 - output should be 0b0001000
 - see PMIC datasheet for more info: http://www.ti.com/lit/ds/symlink/tps65217.pdf
 
+More details [here](https://forum.bela.io/d/740-recharging-lipo-battery/14).
+
 ### Powering off
 
 The 4.4 Linux kernel that comes with Bela image ≤ v0.3.6b does not fully power off the board when shutting it down. Wait for the upcoming 4.14 kernel release for this to work properly. In the meantime, you may want to add a physical switch to turn off the battery, or briefly disconnect it upon power down.
