@@ -18,9 +18,21 @@ You can connect an external 5V power supply between one of the GND pins and P1.0
 
 The PocketBeagle comes with support for LiPo batteries. On P2 header Pin 14 (labelled BAT+ at the back of the PocketBeagle) is the positive input for a single cell lithium (lion/lipo) battery. P2 Pin 15 (labelled GND) is the battery ground.
 
-In order to switch on Bela it is necessary to connect P2 Pin 12 (labelled PB) to GND and then to disconnect it, like a switch. This is acting as the main button on the PocketBeagle and is a good place to attach a master power switch if you are embedding your project. 
+In order to switch on Bela it is necessary to connect P2 Pin 12 (labelled PB) to GND and then to disconnect it, like a switch. This is acting as the main button on the PocketBeagle and is a good place to attach a master power switch if you are embedding your project.
 
 The data sheet lists a supply voltage for the battery input as between 2.75V and 5.5V. We have tested some common 3.7V LiPo batteries like [these](https://shop.pimoroni.com/products/lipo-battery-pack?variant=20429082055) and they work great.
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/BATTERY/lipo-powered.jpg)
 
+### Re-charging
+
+If you want the LiPo battery to recharge while the board is powered over USB, you additionally have to connect a 10k resistor between P2.15 and P2.16.
+To check the battery is charging:
+
+- run `i2cget -y -f 0 0x24 0x03` to check the PMIC charging status via I2C
+- output should be 0b0001000
+- see PMIC datasheet for more info: http://www.ti.com/lit/ds/symlink/tps65217.pdf
+
+### Powering off
+
+The 4.4 Linux kernel that comes with Bela image ≤ v0.3.6b does not fully power off the board when shutting it down. Wait for the upcoming 4.14 kernel release for this to work properly. In the meantime, you may want to add a physical switch to turn off the battery, or briefly disconnect it upon power down.
