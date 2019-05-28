@@ -24,7 +24,7 @@ The data sheet lists a supply voltage for the battery input as between 2.75V and
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/BATTERY/lipo-powered.jpg)
 
-### Re-charging
+### Re-charging
 
 If you want the LiPo battery to recharge while the board is powered over USB, you additionally have to connect a 10k resistor between P2.15 and P2.16.
 To check the battery is charging:
@@ -35,6 +35,6 @@ To check the battery is charging:
 
 More details [here](https://forum.bela.io/d/740-recharging-lipo-battery/14).
 
-### Powering off
+### Powering off
 
 The 4.4 Linux kernel that comes with Bela image ≤ v0.3.6b does not fully power off the board when shutting it down. Wait for the upcoming 4.14 kernel release for this to work properly. In the meantime, you may want to add a physical switch to turn off the battery, or briefly disconnect it upon power down.
