@@ -14,8 +14,7 @@ brew install cmake PkgConfig
 On Ubuntu 18.04:
 ```
 sudo apt update
-sudo apt install cmake
-sudo apt install pkg-config
+sudo apt install cmake pkg-config
 ```
 
 Download Faust, build, install
