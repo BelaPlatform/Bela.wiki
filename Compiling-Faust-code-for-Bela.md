@@ -5,11 +5,13 @@ So, here we go:
 ## Host configuration
 
 Pre-requisites: `cmake`, `PkgConfig`. Install them with your favourite package manager / googling skills. 
-### On a Mac with `brew` installed, it would be something like:
+
+On a Mac with `brew` installed, it would be something like:
 ```
 brew install cmake PkgConfig
 ```
-### On Ubuntu 18.04:
+
+On Ubuntu 18.04:
 ```
 sudo apt update
 sudo apt install cmake
