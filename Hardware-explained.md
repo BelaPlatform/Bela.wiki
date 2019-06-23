@@ -46,7 +46,7 @@ There are several places to get power supply voltages on the BeagleBone Black an
 
 * The Bela cape, on the *Analog Out* connector. This 5V source is in series with a 100 ohm resistor. This makes it the safest 5V source to use for experimentation and exploration, because a short circuit is unlikely to power off the board or cause damage. On the other hand, the resistor means it is not suitable for supplying more than a few milliamps of current.
 
-* **P9** pins **7** and **8**. This is the *SYS_5V* supply on the BeagleBone Black, which is the regulated supply coming from the USB port. It will always be available regardless of how the BeagleBone is powered, but it has a limit of 250mA of current. 
+* **P9** pins **7** and **8**. This is the *SYS_5V* supply on the BeagleBone Black, which is the regulated supply coming from the USB port. It will always be available regardless of how the BeagleBone is powered, but it has a limit of 250mA of current.
 
 * **P9** pins **5** and **6**. This is the *VDD_5V* supply on the BeagleBone Black, which is **only** available when the BeagleBone Black is powered from the DC barrel connector. It is not available on the BeagleBone Green, which does not have the DC connector. Given a suitable power supply, these pins can supply up to 1A of current. These are the pins used to power the audio amplifiers on the Bela cape.
 
@@ -57,7 +57,10 @@ The 3.3V supply has much better noise performance than the 5V supply. Therefore,
 On the board there are a number of unpopulated through-hole pads. An advanced user may want to solder headers or pins or components to enable the advanced features listed below. Refer to the [board diagram](https://github.com/belaplatform/bela-hardware/tree/master/cape) for further details.
 
 * 5V power supply input on J1. This can be used to power the BeagleBone and the Bela cape (the 5V pin is the same as P9_05/P9_06 and the barrel jack).
-* DC-coupled, balanced line outs on J9/J10 (with optional effect loop between audio DAC and speakers).
+* DC-coupled, balanced line outs on J9 (with optional effect loop between audio DAC and speakers). Pinout:
+
+![j9-j10 pinout](https://github.com/BelaPlatform/bela/wiki/Images/J9-J10-pinout.png)
+
 * Vref. This is a high-impedance low-noise reference voltage used internally by the analog ADC. If you were to use this as a voltage reference in your circuit, you should provide a high-impedance buffer.
 * MicBias (Bela cape rev B2 onwards only): this provides plug-in power from the TLV320AIC3104. The user may want to solder a 1k resistor from MicBias to one of the inputs in order to provide 2V or 2.5V (selectable via software) plug-in power to an electret capsule. See e.g.: section 11.2.1 of the [datasheet](http://www.ti.com/lit/ds/symlink/tlv320aic3104.pdf).
 
