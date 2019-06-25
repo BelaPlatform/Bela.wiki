@@ -6,8 +6,8 @@ Bela provides 16 digital I/O channels, which are sampled synchronously to the au
 ### Finding an available pin
 
 Most pins of the BeagleBone or the PocketBeagle can perform different functions. The one function that is currently enabled depends on the pinmuxer (pin-multiplexer) controller. In order for a pin to work as a GPIO, you will have to make sure that the pinmuxer settings for the corresponding pin are in mode 7 (GPIO). Note that any of the pins normally used by Bela for digital I/O are already correctly configured as GPIO, but you will not be able to use them with the method below while Bela is running with digital enabled. However, you can disable the digital I/O in Bela (this is achieved by unticking the tickbox "Use digital" in the IDE, or equivalently, if you are using the command line, use the `-G 0` flag) and safely access those pins for your own use while a Bela program is running (so you can skip the steps below and jump to "Using a GPIO pin" below).
-Whatever you do, make sure you do not use any of the other pins used by Bela (these are highlighted in the documents below).
-In order to proceed, you will need the pinmuxer address (ADDR) and the GPIO number. How to retrieve these varies depending on the board you have:
+Whatever you do, make sure you do not use any of the other pins used by Bela (these are highlighted in the documents below). The procedure to set the pinmuxer is simpler on BelaMini, where you can use [`config-pin`](https://github.com/BelaPlatform/Bela/wiki/Load-a-device-tree-overlay#config-pin), but you can also follow the instructions below instead, which will work on both Bela and BelaMini.
+You will need the pinmuxer address (ADDR) and the GPIO number. How to retrieve these varies depending on the board you have:
 
 #### Bela (BeagleBone)
 
@@ -31,7 +31,7 @@ this will return a line like the following
 pin 28 (44e10870.0) 00000027 pinctrl-single
 ```
 which denotes that the pin is in mode `27`, which corresponds to GPIO, receiver enabled, pulldown (see notes at the bottom of the pin diagram files above), so you are good to go.
-If the pin is not set as a GPIO (and it is not used by Bela), then you can set it to GPIO by using the [`config-pin` utility](https://github.com/cdsteinkuehler/beaglebone-universal-io/blob/master/config-pin) or loading an appropriate device tree overlay.
+If the pin is not set as a GPIO (and it is not used by Bela), then you can set it to GPIO by [loading an appropriate device tree overlay](https://github.com/BelaPlatform/Bela/wiki/Load-a-device-tree-overlay). Again, if you have BelaMini, you can use the [`config-pin`](https://github.com/BelaPlatform/Bela/wiki/Load-a-device-tree-overlay#config-pin) utility, which makes everything easier.
 
 ### Accessing a pin
 
