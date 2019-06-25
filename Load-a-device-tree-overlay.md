@@ -46,6 +46,11 @@ The variable `$SLOTS` is defined in `/root/.bashrc`, and it evaluates to `/sys/d
 ### `config-pin`
 
 `config-pin` is a utility (available starting from Bela image `v0.3.0`) to set the function of individual pins at runtime. This is particularly useful when you simply want to use a pin as a GPIO, as opposed to toggling multiple pins at once or enabling a peripheral, but it can also be used as a full replacement for a device tree overlay, although you will have to configure each pin individually. On BelaMini, you can use `config-pin` out of the box. On Bela, you have to load the `/lib/firmware/cape-universala-00A0.dtbo` overlay (using one of the techniques above) first in order for `config-pin` to work.
+With `config-pin`, you can easily set the function of a pin, e.g.:
 
-You can find help on how to use `config-pin` by running `config-pin --help`.
+```
+config-pin P2.17 gpio
+```
+
+You can find out more about how to use `config-pin` by running `config-pin --help`.
 Here is an example on how to use `config-pin` to apply some settings at startup: https://gist.github.com/pdp7/d4770a6ba17e666848796bf5cfd0caee
