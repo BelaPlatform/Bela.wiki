@@ -9,9 +9,9 @@ You can monitor CPU usage and mode switches in more detail either activating the
 
 Monitoring CPU and mode switches from the IDE carries quite some CPU overhead.
 
-The file `/proc/xenomai/stat` contains the current CPU usage for all the Xenomai tasks. To monitor it, once you have `ssh`ed into the board, you can run:
+The file `/proc/xenomai/sched/stat` contains the current CPU usage for all the Xenomai tasks (on Bela images < v0.3, the file is `/proc/xenomai/stat`). To monitor it, once you have `ssh`ed into the board, you can run:
 ```
-$ watch -n 0.5 cat /proc/xenomai/stat
+$ watch -n 0.5 cat /proc/xenomai/sched/stat
 ```
 
 Here you can see the CPU used by every Xenomai thread when running in primary (Xenomai) mode. The CPU usage of tasks running in secondary (kernel) mode, or switching back an forth between the two will be displayed, as a cumulative value, through the usual `top` command:
