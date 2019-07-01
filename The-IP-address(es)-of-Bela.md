@@ -22,7 +22,7 @@ On Windows (Vista and above) it will show up as 192.168.6.x, without need for dr
 
 #### IPs
 
-On the board (again, after image v0.3.5), the RNDIS device will show up as network interface `usb0`, while the `ECM` device will be `usb0`. The IP addresses of the boards on each of the `usbX` networks are set in `/etc/network/interfaces`:
+On the board (again, after image v0.3.5), the RNDIS device will show up as network interface `usb0`, while the `ECM` device will be `usb1`. The IP addresses of the boards on each of the `usbX` networks are set in `/etc/network/interfaces`:
 ```
 # USB RNDIS gadget (Windows / Linux compatible)
 auto usb0
