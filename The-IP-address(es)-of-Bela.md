@@ -1,6 +1,6 @@
 Bela shows up as a network interface on the host computer. Through this network interface you can access the IDE, and `ssh` on to the board. Starting from [Bela image v0.3.5](https://github.com/BelaPlatform/bela-image-builder/releases/), released in July 2018, it actually shows up as one or even **two** network interfaces.
 Each of these interfaces will have a distinct range of IP addresses: 192.168.7.x or 192.168.6.x. On each of these networks, the IP of the host (your computer!) will end with 1, while the IP address of the board will end with 2.
-The boards can also be found (assuming your OS has the relevant mDNS/Bonjour/Avahi services installed) at the hostname bela.local (though sometimes to get it to work on the browser you need the full path: http://bela.local/.
+The boards can also be found (assuming your OS has the relevant mDNS/Bonjour/Avahi services installed) at the hostname [bela.local](http://bela.local/) (though sometimes to get it to work on the browser you need the full path: http://bela.local/.
 
 #### Changelog 
 
