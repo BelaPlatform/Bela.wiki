@@ -54,3 +54,48 @@ Clone this repo on the board: https://github.com/abperiasamy/rtl8812AU_8821AU_li
 ## Router
 
 If you are searching for a battery-friendly wireless router, try the USB-powered [TPlink tl-wr902ac](http://www.tp-link.com/us/products/details/cat-5506_TL-WR902AC.html). Among other things, it allows to reserve IP addresses for specific MAC addresses, which ensures your BELA to always show up at a pre-defined IP.
+
+## Sharing wifi over USB with Bela
+
+This is a way of connecting your board to the internet via USB to the connection of your laptop.
+
+On Mac go to OSX internet sharing (System Preferences > Sharing) which creates a network 192.168.2.0/24 with DHCP server. Enable Internet Sharing on the OSX computer. Enabling internet sharing will interrupt the existing IPv4 configuration and so you will no longer be able to reach the Bela over 192.168.7.2
+
+Even though there is no IPv4 network connection, bela.local is advertising it's IPv6 address. We can still SSH to the PB using bela.local:
+
+```
+ssh root@bela.local
+```
+
+Now to disable the static IP and enable DHCP. Edit /etc/network/interfaces
+
+```
+pico /etc/network/interfaces
+```
+
+Comment out the usb0 static config IP from /etc/network/interfaces, and add the line `iface usb0 inet dhcp` and `iface usb1 inet dhcp` saving and exiting Pico once you're done (control -X). It should look like this:
+
+```
+auto usb0
+iface usb0 inet dhcp
+
+#iface usb0 inet static
+#    address 192.168.6.2
+#    netmask 255.255.255.0
+#    network 192.168.6.0
+
+# USB ECM gadget (macOS / Linux compatible)
+auto usb1
+iface usb1 inet dhcp
+
+#iface usb1 inet static
+#    address 192.168.7.2
+#    netmask 255.255.255.0
+#    network 192.168.7.0
+```
+
+Last step, restart the networking service:
+
+```
+systemctl restart networking.service
+```
