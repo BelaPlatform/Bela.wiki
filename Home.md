@@ -55,7 +55,7 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
   * [[ Salt ]]
 
-  * [[ Pepper ]]
+  * [ Pepper ](https://github.com/BelaPlatform/bela-pepper/wiki)
 
 * [[ Updating Bela]]
 
