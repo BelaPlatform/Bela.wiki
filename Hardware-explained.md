@@ -54,7 +54,7 @@ The 3.3V supply has much better noise performance than the 5V supply. Therefore,
 
 ## Unpopulated pads
 
-On the board there are a number of unpopulated through-hole pads. An advanced user may want to solder headers or pins or components to enable the advanced features listed below. Refer to the [board diagram](https://github.com/belaplatform/bela-hardware/tree/master/cape) for further details.
+On the Bela cape there are a number of unpopulated through-hole pads. An advanced user may want to solder headers or pins or components to enable the advanced features listed below. Refer to the [board diagram](https://github.com/belaplatform/bela-hardware/tree/master/cape) for further details.
 
 * 5V power supply input on J1. This can be used to power the BeagleBone and the Bela cape (the 5V pin is the same as P9_05/P9_06 and the barrel jack).
 * DC-coupled, balanced line outs on J9 (with optional effect loop between audio DAC and speakers). Pinout:
