@@ -3,6 +3,8 @@ Pepper is a custom-designed, bare PCB that comes with a list of common through-h
 
 You can buy the Pepper PCB now on [our shop](https://shop.bela.io/modular/pepper). We will soon make a faceplate for Pepper available as well.
 
+Build information on the [pepper wiki](https://github.com/BelaPlatform/bela-pepper/wiki).
+
 Once soldered up Pepper will add all of this in your modular set-up:
 * I/O (1/8" jacks):
   * 2 audio in (AC-coupled, 10V pk-to-pk, 44.1kHz, 16bit)
