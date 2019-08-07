@@ -80,7 +80,7 @@ In such a case, in order to boot from the SD card, you can use one of the follow
 #### Option 1 
 
 Use this if you have 3 jumper wires available.
-- connect P8_45 and P8_46 to 3.3V (P9_03 and P9_04) and connect P8_44 to GND (P9_01). Check out the pin diagram [here](../files/bbb_pinouts.jpg).
+- connect P8_45 and P8_46 to 3.3V (P9_03 and P9_04) and connect P8_44 to GND (P9_01). Check out the pin diagram [here](files/bbb_pinouts.jpg).
 - insert the SD card
 - power on the board
 - it will boot from the SD card
