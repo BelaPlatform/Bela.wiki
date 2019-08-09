@@ -26,7 +26,7 @@ The gain can be set via the **Project Settings** tab in the IDE.
 
 * *Analog outs* are in the range *0-5V*.
 
-* *Digital* I/O levels are 0/3.3V. Mind that these are the BeagleBone's AM3358's own digital pins, so make sure you *NEVER exceed 3.3V* or you will brick your BeagleBone Black.
+* *Digital* I/O levels are 0/3.3V. Mind that these are the BeagleBone's AM3358's own digital pins, so make sure you *NEVER exceed 3.3V* or you will brick your BeagleBone Black. Note that this applies also applies to Bela Mini and CTAG. Always be careful when using 5V with the digital inputs!
 
 The voltage ranges are translated into numbers in software: analog inputs are defaulted to a range of 0 to 1, while audio defaults to -1 to 1.
 
