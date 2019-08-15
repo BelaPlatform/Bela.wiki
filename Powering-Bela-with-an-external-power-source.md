@@ -16,6 +16,8 @@ You can connect an external 5V power supply between one of the GND pins and P1.0
 
 ## Using LiPo batteries with Bela Mini
 
+**NOTE: powering BelaMini from a battery with less than 4.5V will cause the analog inputs to stop working.**
+
 The PocketBeagle comes with support for LiPo batteries. On P2 header Pin 14 (labelled BAT+ at the back of the PocketBeagle) is the positive input for a single cell lithium (lion/lipo) battery. P2 Pin 15 (labelled GND) is the battery ground.
 
 In order to switch on Bela it is necessary to connect P2 Pin 12 (labelled PB) to GND and then to disconnect it, like a switch. This is acting as the main button on the PocketBeagle and is a good place to attach a master power switch if you are embedding your project.
