@@ -9,16 +9,16 @@ Versions v0.3.5 and v0.3.5a were affected by a [bug](#a-short-lived-bug), and yo
 
 ### Why multiple interfaces?
 
-Well, it turns out that macos and Windows both support a specific class of USB networking devices out of the box, without the need for installing additional drivers. As you'd expect, this means that they support without drivers two **different** classes of the device. An `RNDIS` device will work fine on Windows without drivers, or on Mac using HORNDiS; an `ECM` device will work fine on macos >=10.9. By providing two separate interfaces via USB, we can guarantee that at least one of the two will work fine on the host operating system without need for drivers, except for rare cases (e.g.: macos < 10.9).
+Well, it turns out that macos and Windows both support a specific class of USB networking devices out of the box, without the need for installing additional drivers. As you'd expect, this means that they support without drivers two **different** classes of the device. An `RNDIS` device will work on Windows without drivers, or on Mac using the HORNDiS driver; an `ECM` device will work without drivers on macos >=10.9. By providing two separate interfaces via USB, we can guarantee that at least one of the two will work fine on the host operating system without need for drivers, except for rare cases (e.g.: macos < 10.9).
 
 #### OS / interfaces:
 
-On Linux, both interfaces should show up as two separate interfaces, so both 192.168.7.x and 192.168.6.x. In many cases it will also work as http://bela.local/ .
+On **Linux**, both interfaces should show up as two separate interfaces, so both 192.168.7.x and 192.168.6.x. In many cases it will also work as http://bela.local/ .
 
-On macos 10.9 and above, without the HORNDiS drivers installed, the 192.168.7.x will show up without need for drivers.
+On **macos** 10.9 and above, without the HORNDiS drivers installed, the 192.168.7.x will show up without need for drivers.
 On any version of macos (that we could test, probably as far back as 10.7), with a working HORNDiS driver installed, it will (also?) show up as 192.168.6.x. It always works at http://bela.local/ .
 
-On Windows (Vista and above) it will show up as 192.168.6.x, without need for drivers. It may work at http://bela.local/ if a suitable discovery service is running (e.g.: Apple Bonjour).
+On **Windows** (Vista and above) it will show up as 192.168.6.x, without need for drivers. It may work at http://bela.local/ if a suitable discovery service is running (e.g.: Apple Bonjour).
 
 ### The magic in the numbers
 
