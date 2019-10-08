@@ -18,7 +18,7 @@ On Linux, both interfaces should show up as two separate interfaces, so both 192
 On macos 10.9 and above, without the HORNDiS drivers installed, the 192.168.7.x will show up without need for drivers.
 On any version of macos (that we could test, probably as far back as 10.7), with a working HORNDiS driver installed, it will (also?) show up as 192.168.6.x. It always works at http://bela.local/ .
 
-On Windows (Vista and above) it will show up as 192.168.6.x, without need for drivers. It rarely works at http://bela.local/ .
+On Windows (Vista and above) it will show up as 192.168.6.x, without need for drivers. It may work at http://bela.local/ if a suitable discovery service is running (e.g.: Apple Bonjour).
 
 ### The magic in the numbers
 
