@@ -4,6 +4,8 @@ These are the instructions to update your old version of Bela to the new IDE to 
 
 **Note 2**: Before you start this process, make sure that all your projects are securely backed up somewhere. Updating the board should not affect your project folder, but better to be safe than sorry!
 
+**Note 3**: Windows users will need a terminal emulator and a `bash` shell to run the script. Instructions on how to obtain these can be found [here](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts#what-is-a-terminal-emulator)
+
 The updating process consists on the following steps:
 
 1. Plug in your Bela board to your computer via USB.
@@ -14,10 +16,12 @@ The updating process consists on the following steps:
 
 4. Make sure that your board is plugged in and wait until it has finished booting.
 
-5. In finder, navigate to the scripts folder inside the recently unzip repo and double click on [`update_board`](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts#update_board) (`update_board.sh` on Windows machines. Note that you will need a terminal emulator and a `bash` shell to run the script. Installation instructions for Windows can be found [here](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts#what-is-a-terminal-emulator)).
+5. In finder, navigate to the scripts folder inside the recently unzip repo and double click on [`update_board`](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts#update_board) (`update_board.sh` on Windows machines).
 
 6. A terminal window will open up, you will be asked to type `Y` followed by `Enter`.
 
 7. After a couple of minutes the board will be updated and you are ready to start using the new IDE!
 
 (Note that updating [through the IDE](https://github.com/BelaPlatform/Bela/wiki/Bela-IDE#updating) will not be possible if you are on an older version of the IDE and you would need to follow this procedure.)
+
+8. troubles updating? Write to us on the [forum](https://forum.bela.io)!
