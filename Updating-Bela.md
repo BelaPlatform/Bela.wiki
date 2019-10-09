@@ -4,6 +4,8 @@ It is recommended that you keep the code on your board always up to date with th
 
 ## Updating with the IDE
 
+<span style="color:red">**This procedure would only work for an IDE version more recent than 09/10/2019**</span>
+
 To update to the latest version of Bela go to [https://github.com/BelaPlatform/Bela](https://github.com/BelaPlatform/Bela) and download the latest version of the Bela core code. Click **Clone or download** and then **Download ZIP**.
 
 <img width="100%" src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_git.png">
