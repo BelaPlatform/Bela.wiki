@@ -2,6 +2,24 @@ You can update the core code and the IDE with the latest fixes and improvements 
 
 It is recommended that you keep the code on your board always up to date with the latest releases from the github repo, to make sure you always have the latest features and bug fixes. Make sure you update your board at least once after flashing a new image, as the code contained in the image may be a few weeks old.
 
+## Updating with the update_board script
+
+**Before you start this process, make sure that all your projects are securely backed up somewhere. Updating the board should not affect your project folder, but better to be safe than sorry!**
+
+1. Download the latest version of the [Bela repo](https://github.com/BelaPlatform/Bela) from here: https://github.com/BelaPlatform/Bela/archive/master.zip
+
+2. Unzip the folder and move it to a convenient folder on your computer.
+
+3. Plug in your Bela board to your computer via USB.
+
+4. Make sure that your board is plugged in and wait until it has finished booting.
+
+5. In finder navigate to the scripts folder inside the recently unzip repo and double click on [`update_board`](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts#update_board)
+
+6. A terminal window will open up, you will be asked to type `Y` followed by `Enter`.
+
+7. After a couple of minutes the board will be updated and you are ready to start using the new IDE!
+
 ## Updating with the IDE
 
 **IMPORTANT INFORMATION! This procedure would only work for an IDE version more recent than 09/10/2019**
