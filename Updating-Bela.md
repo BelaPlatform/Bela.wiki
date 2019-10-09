@@ -14,7 +14,7 @@ It is recommended that you keep the code on your board always up to date with th
 
 4. Make sure that your board is plugged in and wait until it has finished booting.
 
-5. In finder navigate to the scripts folder inside the recently unzip repo and double click on [`update_board`](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts#update_board) (`update_board.sh` on Windows machines.)
+5. In finder navigate to the scripts folder inside the recently unzip repo and double click on [`update_board`](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts#update_board) (`update_board.sh` on Windows machines. Note that you will need a **terminal emulator** and a `bash` shell to run the script. Instructions on how to install these on Windows can be found [here](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts#what-is-a-terminal-emulator)).
 
 6. A terminal window will open up, you will be asked to type `Y` followed by `Enter`.
 
