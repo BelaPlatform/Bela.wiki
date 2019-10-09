@@ -6,15 +6,15 @@ It is recommended that you keep the code on your board always up to date with th
 
 **Before you start this process, make sure that all your projects are securely backed up somewhere. Updating the board should not affect your project folder, but better to be safe than sorry!**
 
-1. Download the latest version of the [Bela repo](https://github.com/BelaPlatform/Bela) from here: https://github.com/BelaPlatform/Bela/archive/master.zip
+1. Plug in your Bela board to your computer via USB.
 
-2. Unzip the folder and move it to a convenient folder on your computer.
+2. Download the latest version of the [Bela repo](https://github.com/BelaPlatform/Bela) from here: https://github.com/BelaPlatform/Bela/archive/master.zip
 
-3. Plug in your Bela board to your computer via USB.
+3. Unzip the archive and move it to a convenient folder on your computer.
 
 4. Make sure that your board is plugged in and wait until it has finished booting.
 
-5. In finder navigate to the scripts folder inside the recently unzip repo and double click on [`update_board`](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts#update_board)
+5. In finder navigate to the scripts folder inside the recently unzip repo and double click on [`update_board`](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts#update_board) (`update_board.sh` on Windows machines.)
 
 6. A terminal window will open up, you will be asked to type `Y` followed by `Enter`.
 
