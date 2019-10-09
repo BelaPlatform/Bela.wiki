@@ -12,7 +12,7 @@ The updating process consists on the following steps:
 
 4. Make sure that your board is plugged in and wait until it has finished booting.
 
-5. In finder navigate to the scripts folder inside the recently unzip repo and double click on [`update_board.sh`](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts#update_board)
+5. In finder navigate to the scripts folder inside the recently unzip repo and double click on [`update_board`](https://github.com/BelaPlatform/Bela/wiki/Interact-with-Bela-using-the-Bela-scripts#update_board)
 
 6. A terminal window will open up, you will be asked to type `Y` followed by `Enter`.
 
