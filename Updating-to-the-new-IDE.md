@@ -1,6 +1,8 @@
 These are the instructions to update your old version of Bela to the new IDE to start enjoying all the new exciting features.
 
-**Before you start this process, make sure that all your projects are securely backed up somewhere. Updating the board should not affect your project folder, but better to be safe than sorry!**
+**Note 1**: If your board has a very old version of the Bela image, then you should most definitely flash a new image instead of following the procedure below. Follow the instructions [here](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#flashing-an-sd-card) to do so.
+
+**Note 2**: Before you start this process, make sure that all your projects are securely backed up somewhere. Updating the board should not affect your project folder, but better to be safe than sorry!
 
 The updating process consists on the following steps:
 
