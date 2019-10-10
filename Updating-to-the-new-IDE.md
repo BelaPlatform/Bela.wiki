@@ -24,4 +24,4 @@ The updating process consists on the following steps:
 
 (Note that updating [through the IDE](https://github.com/BelaPlatform/Bela/wiki/Bela-IDE#updating) will not be possible if you are on an older version of the IDE and you would need to follow this procedure.)
 
-8. troubles updating? Write to us on the [forum](https://forum.bela.io)!
+8. troubles updating? Write to us on the [forum](https://forum.bela.io/d/1020-new-ide-gui-and-shareable-libraries)!
