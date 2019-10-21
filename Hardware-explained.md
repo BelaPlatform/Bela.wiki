@@ -6,7 +6,7 @@ Bela's audio capabilities make it the perfect platform for creating musical inst
 * Audio Output: 16-bit stereo audio output at 44.1kHz
 * Audio power output: 2x 1W 8ohm speaker amplifiers (available when powered from DC jack)
 
-With the audio expander caplet it is possible to extend Bela to have six audio inputs and six audio outputs for audio heavy projects.
+With the audio expander capelet it is possible to extend Bela to have six audio inputs and six audio outputs for audio heavy projects.
 
 Bela also provides you with many ways of connecting with the physical world:
 
