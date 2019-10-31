@@ -42,7 +42,7 @@ Below is a list of the sample sketches, and what they do.
 
 # minimal
 
-[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/01-Basics/minimal/render.cpp) introduces the structure of a Bela project.
+[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/Fundamentals/minimal/render.cpp) introduces the structure of a Bela project.
 
 ## The structure of a Bela project
 
@@ -112,7 +112,7 @@ Note that `audioIn`, `audioOut`, `analogIn`, `analogOut` are all arrays (buffers
 Audio and analog passthrough: input to output
 -----------------------------------------
 
-[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/01-Basics/passthrough/render.cpp) demonstrates how to read from and write to the audio and analog input and output buffers.
+[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/Fundamentals/passthrough/render.cpp) demonstrates how to read from and write to the audio and analog input and output buffers.
 
 In `render()` you'll see a nested for loop structure. You'll see this in all Bela projects. 
 The first for loop cycles through `audioFrames`, the second through 
@@ -164,7 +164,7 @@ It is also possible to address the buffers directly, for example:
 Producing your first bleep!
 ---------------------------
 
-[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/01-Basics/sinetone/render.cpp) is the hello world of embedded interactive audio. Better known as bleep, it 
+[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/Fundamentals/sinetone/render.cpp) is the hello world of embedded interactive audio. Better known as bleep, it 
 produces a sine tone.
 
 The frequency of the sine tone is determined by a global variable, `gFrequency`. 
@@ -183,7 +183,7 @@ It is good to familiarise yourself with this structure as it's fundamental to pr
 Oscilloscope in-browser
 -----------------------
 
-[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/01-Basics/scope/render.cpp) demonstrates the scope feature of the IDE.
+[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/Fundamentals/scope/render.cpp) demonstrates the scope feature of the IDE.
 
 The scope is instantiated at the top of the file via `Scope scope;`
 
@@ -207,7 +207,7 @@ when the triggering mode is set to custom in the scope UI.
 Printing to the console
 -----------------------
 
-[This example](https://github.com/BelaPlatform/Bela/blob/master/examples/01-Basics/print/render.cpp) demonstrates how to print to the console. When working within the audio thread
+[This example](https://github.com/BelaPlatform/Bela/blob/master/examples/Fundamentals/print/render.cpp) demonstrates how to print to the console. When working within the audio thread
 use the function rt_printf(). This has the same functionality as printf() but is safe to call
 from the audio thread. However, make sure to not make too many calls to this function within a
 render loop as this may overload the CPU and/or stall communication with the board.
@@ -226,7 +226,7 @@ here for more on the rtdk real-time printing library [here](http://www.cs.ru.nl/
 Blinking an LED
 ---------------
 
-[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/02-Digital/digital-output/render.cpp) shows the simplest case of digital out. 
+[This sketch](https://github.com/BelaPlatform/Bela/tree/master/examples/Digital/digital-output) shows the simplest case of digital out. 
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/02-Digital_digital-output_bb.png)
 
@@ -257,7 +257,7 @@ allows us to write the desired interval in seconds, stored in `interval`.
 Switching an LED on and off
 ---------------------------
 
-[This example](https://github.com/BelaPlatform/Bela/blob/master/examples/02-Digital/digital-input/render.cpp) brings together digital input and digital output. The program will read 
+[This example](https://github.com/BelaPlatform/Bela/blob/master/examples/Digital/digital-input/render.cpp) brings together digital input and digital output. The program will read 
 a button and turn the LED on and off according to the state of the button.
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/EXAMPLES/02-Digital_digital-input_bb.png)
@@ -290,7 +290,7 @@ the button is pressed.
 Visualise music with leds
 -------------------------
 
-[This example](https://github.com/BelaPlatform/Bela/blob/master/examples/02-Digital/level-meter/render.cpp) shows how to make an audio level meter with a set of ten LEDs.
+[This example](https://github.com/BelaPlatform/Bela/blob/master/examples/Digital/level-meter/render.cpp) shows how to make an audio level meter with a set of ten LEDs.
 
 - Connect an LED in series with a 470ohm resistor between every Digital pin 0 - 9 and ground.
 
@@ -306,7 +306,7 @@ You will also need to connect an audio adapter to the audio input pins and conne
 Connecting potentiometers
 -------------------------
 
-[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/03-Analog/analog-input/render.cpp) produces a sine tone, the frequency and amplitude of which are 
+[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/Analog/analog-input/render.cpp) produces a sine tone, the frequency and amplitude of which are 
 modulated by data received on the analog input pins. Before looping through each audio 
 frame, we declare a value for the `frequency` and `amplitude` of our sine tone; 
 we adjust these values by taking in data from analog sensors (for example potentiometers)
@@ -340,7 +340,7 @@ if(!(n % gAudioFramesPerAnalogFrame)) {
 Fading LEDs
 -----------
 
-[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/03-Analog/analog-output/render.cpp) uses a sine wave to drive the brightness of a series of LEDs 
+[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/Analog/analog-output/render.cpp) uses a sine wave to drive the brightness of a series of LEDs 
 connected to the eight analog out pins. Again you can see the nested `for` loop 
 structure but this time for the analog output channels rather than the audio.
 
@@ -375,7 +375,7 @@ each of the eight LEDs a different phase.
 Scoping sensor input
 -------------------------
 
-[This example](https://github.com/BelaPlatform/Bela/blob/master/examples/03-Analog/scope-analog/render.cpp) reads from analogue inputs 0 and 1 via `analogRead()` and 
+[This example](https://github.com/BelaPlatform/Bela/blob/master/examples/Analog/scope-analog/render.cpp) reads from analogue inputs 0 and 1 via `analogRead()` and 
 generates a sine wave with amplitude and frequency determined by their values. 
 It's best to connect a 10K potentiometer to each of these analog inputs. Far 
 left and far right pins of the pot go to 3.3V and GND, the middle should be 
@@ -415,7 +415,7 @@ function.
 Using light as a controller
 ----------------------------------------
 
-[This example](https://github.com/BelaPlatform/Bela/blob/master/examples/06-Sensors/LDR/render.cpp) demonstrates how to hook up a Light Dependent Resistor
+[This example](https://github.com/BelaPlatform/Bela/blob/master/examples/Sensors/LDR/render.cpp) demonstrates how to hook up a Light Dependent Resistor
 (LDR), also know as a photo-resistor, and use it to control the 
 volume of white noise. If you run this project straight away 
 after connecting up the LDR you will notice that the LDR reacts 
@@ -478,7 +478,7 @@ within a certain range (for example `gDark` to `gLight`).
 Capacitive touch sensing with MPR121
 ---------------------------
 
-[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/06-Sensors/capacitive-touch/render.cpp) allows you to hook up an MPR121 capactive touch sensing device
+[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/Sensors/MPR121/render.cpp) allows you to hook up an MPR121 capactive touch sensing device
 to Bela, for example the SparkFun Capacitive Touch Sensor Breakout - MPR121.
 The breakout board gives you 12 electrode connections.
 
@@ -512,7 +512,7 @@ This is required for some of the PureData examples.
 Piezo strike to WAV file playback
 --------------------------------
 
-[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/04-Audio/sample-piezo-trigger/render.cpp) shows how to playback audio samples from a buffer using
+[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/Audio/sample-piezo-trigger/render.cpp) shows how to playback audio samples from a buffer using
 onset detection of strikes detected by a piezo sensor.
 
 An audio file is loaded into a buffer `SampleData` as `gSampleData`. This is 
@@ -557,7 +557,7 @@ debounce on the stikes to avoid multiple strikes being detected for a single str
 Delay, delay, delay, delay...
 -----------------------------
 
-[This example](https://github.com/BelaPlatform/Bela/blob/master/examples/04-Audio/delay/render.cpp) demonstrates how to apply a feedback delay with an incorporated low-pass filter to an audio signal.
+[This example](https://github.com/BelaPlatform/Bela/blob/master/examples/Audio/delay/render.cpp) demonstrates how to apply a feedback delay with an incorporated low-pass filter to an audio signal.
 
 In order to create a delay effect we need to allocate a buffer (i.e. an array of samples) that holds previous samples.
 Every time we output a sample we need to go back in time and retrieve the sample that occurred `n` samples ago, where
@@ -596,7 +596,7 @@ of the effect.
 A simple tremolo effect
 -----------------------
 
-[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/04-Audio/tremolo/render.cpp) demonstrates how to make a simple tremolo effect with one potiometer to
+[This sketch](https://github.com/BelaPlatform/Bela/blob/master/examples/Audio/tremolo/render.cpp) demonstrates how to make a simple tremolo effect with one potiometer to
 control the rate of the effect. A tremolo effect is a simple type of amplitude modulation
 where the amplitude of one signal is continuous modulated by the amplitude of another.
 This is achieved by multiplying two signals together.
@@ -631,7 +631,7 @@ Hardware
 Using an FSR to control a rubber duck sound model with PureData.
 -------------------------
 
-[For this example](https://github.com/BelaPlatform/Bela/tree/master/examples/08-PureData/rubberDuckie) we use a Force Sensing Resistor (FSR) to control a physical model of a squeezable rubber duck.
+[For this example](https://github.com/BelaPlatform/Bela/tree/master/examples/PureData/rubber-duckie) we use a Force Sensing Resistor (FSR) to control a physical model of a squeezable rubber duck.
 
 - connect one leg of the FSR to 3.3V
 - connect the other leg of the FSR to analog input 0
@@ -646,7 +646,7 @@ This is another example of a voltage divider circuit - as you press the FSR its 
 
 # airharp
 
-[This project](https://github.com/BelaPlatform/Bela/tree/master/examples/10-Instruments/airharp) is a instrument that uses an accelerometer to sense movement. The movement of the accelerometer is used to excite a physical model of 9 strings.
+[This project](https://github.com/BelaPlatform/Bela/tree/master/examples/Instruments/airharp) is a instrument that uses an accelerometer to sense movement. The movement of the accelerometer is used to excite a physical model of 9 strings.
 
 - Connect the X, Y and Z of the accelerometer to analog inputs 0, 1 and 2 respectively.
 - Connect the GND of the accelerometer to ground and VCC to 5V
