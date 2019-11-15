@@ -2,9 +2,21 @@ Salt is a Eurorack module based on Bela. To learn more about Salt's features, vi
 
 Salt is mostly compatible with the regular Bela environment, however there are a number of things that you may want to keep in mind.
 
+## Power
+
+(tl; dr: red stripe down)
+
+Salt comes with a standard Eurorack 10-pin connector. The pinout is as follows:
+
+![](Images/eurorack-connector.jpeg)
+
+The -12V side of the connector is the one at the bottom one when the module is placed vertically so that the front panel's writing are straight. It is also clearly marked by a "-12V" label on the PCB. Check the polarity of your cable before you plug it in to avoid damage to the module and the power supply.
+
+Salt+ is powered through a 20-pin straight-through ribbon cable that has to be plugged into Salt. The same cable also carries the signals across the two boards.
+
 ## Factory-loaded patches
 
-Salt comes with a number of pre-loaded patches, so the moment it arrives to you, you can just plug it in your Eurorack power supply (red strip down!), wait a few seconds and you will hear some inharmonic oscillators (`DuoWave`). Hold press the left-most button for one second or so and you will start the next patch, a wavetable-based drum machine (`LilMonsta`). Keep going and you will find a power Chorus effect (`MadChorus`), a vocal tract simulator (`PinkTrombone`!), a `TapeDelay` simulator.
+Salt comes with a number of pre-loaded patches, so the moment it arrives to you, you can just plug it in your Eurorack power supply (red strip down!), wait a few seconds and you will hear some inharmonic oscillators (`DuoWave`). Hold press the left-most button for one second or so and you will start the next patch, a wavetable-based drum machine (`LilMonsta`). Keep going and you will find a power Chorus effect (`MadChorus`), a vocal tract simulator (`PinkTrombone`!), a `TapbodeDelay` simulator.
 
 ## Restarting
 
