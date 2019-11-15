@@ -8,7 +8,7 @@ Salt is mostly compatible with the regular Bela environment, however there are a
 
 Salt comes with a standard Eurorack 10-pin connector. The pinout is as follows:
 
-![](../Images/eurorack-connector.jpeg)
+![](Images/eurorack-connector.jpeg)
 
 The -12V side of the connector is the one at the bottom one when the module is placed vertically so that the front panel's writing are straight. It is also clearly marked by a "-12V" label on the PCB. Check the polarity of your cable before you plug it in to avoid damage to the module and the power supply.
 
