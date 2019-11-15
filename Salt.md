@@ -6,7 +6,7 @@ Salt is mostly compatible with the regular Bela environment, however there are a
 
 (tl; dr: red stripe down)
 
-Salt comes with a standard Eurorack 10-pin connector. The pinout is as follows:
+Salt comes with a standard Eurorack 10-pin connector, labelled "PWR". The pinout is as follows:
 
 ![](Images/eurorack-connector.jpeg)
 
