@@ -19,6 +19,11 @@ You can also use ethernet, USB (including MIDI), SD card storage and other featu
 
 ## Voltage levels
 
+* *Digital* I/O levels are 0/3.3V. Mind that these are the BeagleBone's AM3358's own digital pins, so make sure you *NEVER exceed 3.3V* or you will brick your BeagleBone Black. Always be careful when using 5V with the digital inputs!
+
+The analog voltage ranges depend on the board and I/O in use.
+On Bela and Bela Mini:
+
 * *Audio I/O* levels depend on the adjustable settings of the audio codec. You can comfortably plug in a guitar, a dynamic microphone, a piezo pickup, most stuff really, having up to 59.5dB of gain at your disposal. You can refer to the TLV320AIC3104 datasheet for more details.
 The gain can be set via the **Project Settings** tab in the IDE.
 
@@ -26,9 +31,11 @@ The gain can be set via the **Project Settings** tab in the IDE.
 
 * *Analog outs* are in the range *0-5V*.
 
-* *Digital* I/O levels are 0/3.3V. Mind that these are the BeagleBone's AM3358's own digital pins, so make sure you *NEVER exceed 3.3V* or you will brick your BeagleBone Black. Note that this also applies to Bela Mini and CTAG boards. Always be careful when using 5V with the digital inputs!
+On CTAG Face/Beast:
 
-The voltage ranges are translated into numbers in software: analog inputs are defaulted to a range of 0 to 1, while audio defaults to -1 to 1.
+* *Audio I/O* are 2.5Vpp, that is 1.2dBu or -1.1dBV
+
+The analog voltage ranges are translated into numbers in software: analog inputs are defaulted to a range of 0 to 1, while audio defaults to -1 to 1. 
 
 ## Pin diagram
 
