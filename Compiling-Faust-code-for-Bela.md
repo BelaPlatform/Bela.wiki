@@ -40,7 +40,7 @@ There is no compulsory step to do to prepare the board. There are two optional s
 - download [this file](files/libHTTPDFaust.zip), a pre-compiled version of the http library that comes with Faust
 ```
 unzip libHTTPDFaust.zip
-scp libHTTPDFaust.so* libHTTPDFaust.a root@192.168.7.2:/usr/local/lib/
+scp libHTTPDFaust.so* libHTTPDFaust.a root@bela.local:/usr/local/lib/
 ```
 Install `libmicrohttpd-dev` on the board:
 - connect the board to the internet and run
