@@ -24,7 +24,7 @@ cd faust &&\
 make -j4 &&\
 sudo make install
 ```
-(note: the development of Faust proceeds at a very high pace, so occasionally things are broken. The latest known working commit is `949e63baa6364d09b4b60f6adc33200ba2133d6f`, so if you get a compilation error while building the Bela program below, try to add `git checkout 949e63baa6364d09b4b60f6adc33200ba2133d6f` before `make -j4` above, and re-run the two `make` lines).
+(note: the development of Faust proceeds at a very high pace, so occasionally things are broken. The latest known working commit is `5a6d0086fc98df1b7e6657d445f38654b597392a`, so if you get a compilation error while building the Bela program below, try to add `git checkout 5a6d0086fc98df1b7e6657d445f38654b597392a` before `make -j4` above, and re-run the two `make` lines).
 
 If you do want to set up the `distcc` cross-compiling environment, optional but recommended (see above), follow the instructions [here](https://gist.github.com/jarmitage/2a5dffbcfdd5532371f097e9bb80e4b0).
 
