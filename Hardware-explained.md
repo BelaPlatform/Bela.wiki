@@ -35,7 +35,7 @@ On CTAG Face/Beast:
 
 * *Audio I/O* are 2.5Vpp, that is 1.2dBu or -1.1dBV
 
-The analog voltage ranges are translated into numbers in software: analog inputs are defaulted to a range of 0 to 1, while audio defaults to -1 to 1. 
+The analog voltage ranges are translated into numbers in software: analog inputs are mapped to a range of 0 to 1, while audio maps to -1 to 1. 
 
 ## Pin diagram
 
