@@ -2,6 +2,8 @@ You can update the core code and the IDE with the latest fixes and improvements 
 
 It is recommended that you keep the code on your board always up to date with the latest releases from the github repo, to make sure you always have the latest features and bug fixes. Make sure you update your board at least once after flashing a new image, as the code contained in the image may be a few weeks old.
 
+Note: the Bela image version on your board is older than v0.3, you will have to backup your projects, download a [more recent image](https://github.com/BelaPlatform/bela-image-builder/releases), and [flash it to disk](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#flashing-an-sd-card). To find out the Bela image version, run `grep v0 /etc/motd` in the console at the bottom of the IDE.
+
 ## Updating with the update_board script
 
 **Before you start this process, make sure that all your projects are securely backed up somewhere. Updating the board should not affect your project folder, but better to be safe than sorry!**
