@@ -71,6 +71,32 @@ On the Bela cape there are a number of unpopulated through-hole pads. An advance
 * Vref. This is a high-impedance low-noise reference voltage used internally by the analog ADC. If you were to use this as a voltage reference in your circuit, you should provide a high-impedance buffer.
 * MicBias (Bela cape rev B2 onwards only): this provides plug-in power from the TLV320AIC3104. The user may want to solder a 1k resistor from MicBias to one of the inputs in order to provide 2V or 2.5V (selectable via software) plug-in power to an electret capsule. See e.g.: section 11.2.1 of the [datasheet](http://www.ti.com/lit/ds/symlink/tlv320aic3104.pdf).
 
+## Plug-in power
+
+Some microphones (mostly electret-based) require "plug-in power" to work. Plug-in power is a small voltage used to power an on-board preamplifier. Normally microphones are not too strict about the exact voltage level, and common values range from 2V to 3.3V. In order to use microphones that require plug-in power on Bela, you have to connect the relevant audio input pins to an appropriate voltage source through a 1k resistor. Make sure you check the specifications of your microphones for the suitable voltage range before you follow the instructions below.
+
+### On Bela cape Rev B2 and above
+
+The MicBias pin provides 2.5V and is the ideal voltage source for plug-in power. Depending on your use case, you may want to solder a wire, a 1x1 socket header or the resistor straight to this pin.
+
+### On any other Bela and BelaMini cape
+
+Use the 3.3V pin (P9.03/P9.04 on Bela or P1.14/P2.23) as the voltage source.
+
+### ÇTAG capes
+
+Microphones are unlikely to work properly with CTAG capes, as they only have line inputs, and do not have a microphone preamplifier. You could still use the 3.3V (P9.03/P9.04) if you wanted to give it a try. Maybe you are lucky and your microphone has a high enough output voltage.
+
+### Procedure
+
+- Identify the appropriate voltage source for your board, as described in the preceding paragraphs.
+- Identify the relevant audio input pin(s). Check your board diagram to identify the left and right input pins of the 3-pin IN connector. The Left pins is the central pin and the Right pin is the one that is closest to the OUT connector.
+- On a breadboard, set up the following circuit: connect the voltage source through a 1k resistor to the audio inputs you want to provide plug-in power to. In the example diagram below, we are providing plug-in power to both audio inputs. You may decide to only connect the L or R input, depending on your needs. You may have to use socket wires to connect the audio input pins from the cape to the breadboard, and then you can use more wires to connect the breadboard to the audio connector.
+
+![](https://github.com/BelaPlatform/Bela/wiki/Images/plug-in-power-schematic.png)
+
+- once you are happy with the breadboarded connections, you may decide to solder the resistors in place on your Bela cape. This is particularly easy on a Bela RevB2 or higher cape, as the MICBIAS pin is conveniently located in proximity of the audio input connector.
+
 ## Hacks
 
 **IMPORTANT: Perform these hacks at your own risk: they void the warranty on your hardware**
