@@ -69,8 +69,6 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
     * [ Copying the SD card to the eMMC ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#copying-the-sd-card-to-the-emmc)
 
-* [[ Use SD card as storage ]]
-
 * [[ The IP address(es) of Bela ]]
 
 * [[ Recover from stuck in reboot loop ]]
@@ -103,7 +101,7 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
 * [[ Using arbitrary GPIO pins ]]
 
-* [[ Accessing a USB drive ]]
+* [[ Accessing a USB drive or SD card for storage ]]
 
 * [[ Load a device tree overlay ]]
 
