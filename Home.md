@@ -69,6 +69,8 @@ Here you'll find documentation for the built-in examples that will guide you thr
 
     * [ Copying the SD card to the eMMC ](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#copying-the-sd-card-to-the-emmc)
 
+* [[ Use SD card as storage ]]
+
 * [[ The IP address(es) of Bela ]]
 
 * [[ Recover from stuck in reboot loop ]]
