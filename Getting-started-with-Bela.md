@@ -81,18 +81,12 @@ Communication between Bela and the host pc takes place through the Ethernet over
 
 ### MacOS users
 
-If you are running OS X 10.9 or earlier:
-* install network drivers for the BBB from http://joshuawise.com/downloads/HoRNDIS-rel7.pkg
+If you are running OS X 10.10 through to 10.14, you don't need any drivers for the latest version of the Bela image (from v0.3.4 onwards).
+If you are running macos 10.9 or earlier, or 10.15 or later, or have an older version of the Bela image, you will need to install drivers:
+* install network drivers for the BBB from https://github.com/jwise/HoRNDIS/files/3719733/HoRNDIS-9.2-catalina_install.pkg.zip
+* if you are on 10.15 or above, you will have to bypass Gatekeeper in order to install the file.
+* if you are running `macos` 10.13 or later, after installing HoRNDIS and rebooting, go to System Preferences -> Security & Privacy and you should see a message `System software from developer "Joshua Wise" was blocked from loading.`. Click on "Allow" to allow the driver to load. This is only required once.
 * reboot
-
-If you are running OS X 10.10 or later, you don't need any drivers for the latest version of the Bela image (from v0.3.4 onwards).
-If you have an older version of the image, you will need to install drivers:
-* if on 10.11 (El Capitan), make sure you upgrade to 10.11.4 or later as earlier versions of *El Capitan* may have troubles with the Beaglebone Black over USB
-* install [HoRNDIS 9.2](https://www.joshuawise.com/downloads/HoRNDIS-9.2.pkg)
-* reboot
-
-If you are running OS X 10.13 or later:
-* after install of HoRNDIS and reboot, go to System Preferences -> Security & Privacy and you should see a message `System software from developer "Joshua Wise" was blocked from loading.`. Click on "Allow" to allow the driver to load. This is only needed once.
 
 ![macos security and privacy](https://github.com/BelaPlatform/bela/wiki/Images/macos10.13-security-and-privacy.png)
 
