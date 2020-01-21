@@ -82,6 +82,7 @@ Communication between Bela and the host pc takes place through the Ethernet over
 ### `macos` users
 
 If you are running `macos` 10.10 through to 10.14, you don't need any drivers for the latest version of the Bela image (from v0.3.4 onwards).
+
 If you are running `macos` 10.9 or earlier, or 10.15 or later, or have an older version of the Bela image, you will need to install drivers:
 * install network drivers for the BBB from https://github.com/jwise/HoRNDIS/files/3719733/HoRNDIS-9.2-catalina_install.pkg.zip
 * if you are on 10.15 or above, you will have to bypass Gatekeeper in order to install the file.
