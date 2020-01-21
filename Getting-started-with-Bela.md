@@ -96,7 +96,7 @@ Now you should be ready to go:
 * if you don't see blinking blue lights, see [the release notes](https://github.com/BelaPlatform/bela-image-builder/releases/) for tips on booting older versions of the Bela board from SD.
 * if you do see blinking lights, open a browser and go to [192.168.7.2](http://192.168.7.2) . If the IDE shows up, then **you are all set** and you can jump to [Build your first project](#build-your-first-project).
 
-If you cannot see the IDE in the browser visit [Troubleshooting - Mac OS](#troubleshooting---mac-os).
+If you cannot see the IDE in the browser visit [Troubleshooting - macos](#troubleshooting---macos).
 
 ------------------------------
 
@@ -159,7 +159,7 @@ To find out more about building projects with Bela visit:
 
 ## Troubleshooting
 
-##### Troubleshooting - Mac OS 
+##### Troubleshooting - macos
 
 In case the IDE is not showing up try the following:
 * go to _System Preferences->Network_, click the + symbol at the bottom left. From the popup window, select "Beaglebone Black"
