@@ -57,9 +57,9 @@ Pure Data users can also use [these abstractions](https://github.com/BelaPlatfor
 | Name        | Coupling | Voltage range  | Digital range | Notes                                                 |
 |-------------|----------|----------------|---------------|-------------------------------------------------------|
 | Audio Out   | DC       | -5.3V:5.3V     | -1:1          |                                                       |
-| Audio In    | AC       | 11.3v pk-to-pk | -1:1          | adjustable with the PGA gain                          |
+| Audio In    | AC       | 11.3v pk-to-pk | -1:1          | voltage range adjustable with the PGA gain            |
 | CV Out      | DC       | -5V:5V         | 0:1           |                                                       |
-| CV In       | DC       | 10v pk-to-pk   | 0:1           | range is adjustable with the corresponding pot        |
+| CV In       | DC       | 10v pk-to-pk   | 0:1           | range offset is adjustable with the corresponding pot |
 | Trigger Out | DC       | 0:5V           | 0:1           |                                                       |
 | Trigger In  | DC       | 0:5V           | 0:1           | T in 2/3/4 are OR-wired with the corresponding switch |
 
