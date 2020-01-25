@@ -12,7 +12,7 @@ If this fails, go for the following:
 - if you have a terminal emulator at hand, run the line `ssh -o StrictHostKeyChecking=no -o ConnectTimeout=1200 root@192.168.7.2 make -C Bela stop`
 - otherwise try to load the IDE page in a browser
 
-If the board is actually very busy, none of the above will succeed, but at least you got them started. The game now is to get back CPU time in small chunks, which eventually will be enough for us to `ssh` to the board or access the IDE:
+If the board is actually very busy, none of the above will succeed immediately, but at least you got them started. The game now is to get back CPU time in small chunks, which eventually will be enough for us to `ssh` to the board or access the IDE:
 
 Press The Button often, as often as you can (but DON'T hold press it). The Bela program will restart immediately as you press the button, but this will give some breath to the rest of the operating system, so that you may be able to finally load the IDE or manage to `ssh` into the board. If the window trying to open the IDE times out, you will have to reload it again.
 
