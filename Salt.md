@@ -30,7 +30,7 @@ Salt can be programmed just like any other Bela board. Just connect it to your c
 
 Salt uses the analog, digital and audio I/O of Bela, as follows:
 
-| Name         | Physical channel   | Puredata channel |
+| Name         | Physical channel   | Pure Data channel |
 |--------------|--------------------|------------------|
 |Audio I/O L   | audio channel 0    | dac~/adc~ 1 |  
 |Audio I/O R   | audio channel 1    | dac~/adc~ 2 |
@@ -50,7 +50,7 @@ Salt uses the analog, digital and audio I/O of Bela, as follows:
 |LED 4 out     | digital channel 9  | digital 20 |
 |PWM out (for LEDs)| digital channel 7 | digital 18 |
 
-Pure Data users can use [these abstractions](https://github.com/BelaPlatform/Bela/tree/master/examples/Salt/salt-demo ) to deal with the LEDs and Trigger inputs/outputs conveniently.
+Pure Data users can also use [these abstractions](https://github.com/BelaPlatform/Bela/tree/master/examples/Salt/salt-demo ) to deal with the LEDs and Trigger inputs/outputs more conveniently.
 
 ### Voltage ranges and corresponding digital ranges
 
