@@ -30,25 +30,27 @@ Salt can be programmed just like any other Bela board. Just connect it to your c
 
 Salt uses the analog, digital and audio I/O of Bela, as follows:
 
-```
-Audio I/O L: audio channel 0
-Audio I/O R: audio channel 1
-CV I/O 1-8: analog channel 0-7
-SWITCH1 in: digital channel 6
-T1 in: digital channel 15
-T2/SWITCH2 in: digital channel 14
-T3/SWITCH3 in: digital channel 1
-T4/SWITCH4 in: digital channel 3
-T1 out: digital channel 0
-T2 out: digital channel 5
-T3 out: digital channel 12
-T4 out: digital channel 13
-LED 1 out: digital channel 2
-LED 2 out: digital channel 4
-LED 3 out: digital channel 8
-LED 4 out: digital channel 9
-PWM out (for LEDs): digital channel 7
-```
+| Name         | Physical channel   | Puredata channel |
+|--------------|--------------------|------------------|
+|Audio I/O L   | audio channel 0    | dac~/adc~ 1 |  
+|Audio I/O R   | audio channel 1    | dac~/adc~ 2 |
+|CV I/O 1-8    | analog channel 0-7 | dac~/adc~ 3-10 |
+|SWITCH1 in    | digital channel 6  | digital 17 |
+|T1 in         | digital channel 15 | digital 26 |
+|T2/SWITCH2 in | digital channel 14 | digital 25 |
+|T3/SWITCH3 in | digital channel 1  | digital 12 |
+|T4/SWITCH4 in | digital channel 3  | digital 14 |
+|T1 out        | digital channel 0  | digital 11 |
+|T2 out        | digital channel 5  | digital 16 |
+|T3 out        | digital channel 12 | digital 23 |
+|T4 out        | digital channel 13 | digital 24 |
+|LED 1 out     | digital channel 2  | digital 13 |
+|LED 2 out     | digital channel 4  | digital 15 |
+|LED 3 out     | digital channel 8  | digital 19 |
+|LED 4 out     | digital channel 9  | digital 20 |
+|PWM out (for LEDs)| digital channel 7 | digital 18 |
+
+Pure Data users can use [these abstractions](https://github.com/BelaPlatform/Bela/tree/master/examples/Salt/salt-demo ) to deal with the LEDs and Trigger inputs/outputs conveniently.
 
 ### Voltage ranges and corresponding digital ranges
 
@@ -72,7 +74,7 @@ SWITCH1 and T1 are wired on two different Bela input pins, but they can be `OR'e
 
 ### LED and PWM
 
-The LEDs on Salt are bi-color LED, similar to the ones described [here](https://github.com/BelaPlatform/Bela/blob/master/examples/02-Digital/bicolor-LEDs/render.cpp). The state of the PWM pi AND the LED pin both concur to the color. Normally you would have a PWM signal running on the PWM pin. This can be a soft-PWM rectangle wave with a frequency of `samplingRate/32`, whose duty cycle you can adjust to balance the brightness of the two colors, see [this Pd patch](https://github.com/BelaPlatform/Bela/blob/master/examples/13-Salt/salt-demo/bela_enableLeds.pd) for instance). Alternatively, you could use the PWM peripheral on that pin.
+The LEDs on Salt are bi-color LED, similar to the ones described [here](https://github.com/BelaPlatform/Bela/blob/master/examples/Digital/bicolor-LEDs/render.cpp). The state of the PWM pin AND the LED pin both concur to the color. Normally you would have a PWM signal running freely on the PWM pin. This can be a soft-PWM rectangle wave with a frequency of `samplingRate/32`, whose duty cycle you can adjust to balance the brightness of the two colors, see [this Pd patch](https://github.com/BelaPlatform/Bela/blob/master/examples/Salt/salt-demo/bela_enableLeds.pd) for instance). Alternatively, you could use the PWM peripheral on that pin.
 Then in order to drive each LED you have the following option:
 - set the LED pin as an INPUT: LED off
 - set the LED pin as an OUTPUT, value 0: LED ON, red
@@ -80,6 +82,13 @@ Then in order to drive each LED you have the following option:
 
 To dim/fade the LEDs, you would have to alternate states of INPUT and OUTPUT (with the desired value): the longer the pin spends in INPUT mode, the lower the brightness.
 The full explanation behind how bicolor LEDs work can be found [here](https://github.com/BelaPlatform/Bela/blob/master/examples/02-Digital/bicolor-LEDs/render.cpp).
+
+The Pd abstractions `bela_enableLeds.pd` and `bela_led.pd` to control the LEDs. You need one instance of the `bela_enableLeds` abstraction in your patch, and then you can use individual `[bela_led x]` patches (where `x` is the LED number from 1 to 4). The messages you send to the `[bela_led x]` abstraction set the state of the LED as follows:
+```
+[0( == off
+[1( == red
+[2( == yellow
+```
 
 ## Loading your own patches
 
@@ -89,7 +98,7 @@ Once you are done developing one or more patches, you may want to be able to run
 
 Once this is done, you can restart the board and you will be able to cycle through these patches (in alphabetical order) by hold-pressing the left-most switch for 1 second.
 
-In fact, the procedure above is the one used to pre-load the factory patches: those are the patches available in the examples tab under `13-Salt` (or [here](https://github.com/BelaPlatform/Bela/tree/master/examples/13-Salt)), copied to the `projects/` folder for your convenience (as explained [below](#advanced-build-a-salt-image)). You can safely edit/remove them from the `projects` tab: they will be left untouched in the `examples`. 
+In fact, the procedure above is the one used to pre-load the factory patches: those are the patches available in the examples tab under `Salt` (or [here](https://github.com/BelaPlatform/Bela/tree/master/examples/Salt)), copied to the `projects/` folder for your convenience (as explained [below](#advanced-build-a-salt-image)). You can safely edit/remove them from the `projects` tab: they will be left untouched in the `examples`. 
 
 ## Custom faceplates
 
