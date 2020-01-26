@@ -56,10 +56,10 @@ subnet 192.168.6.0 netmask 255.255.255.0 {
 
 The USB driver creates one (or two, it both the above are supported by the host operating system) local network between Bela and the host computer, where each of the two devices has a different IP.
 
-The host computer will always be 192.168.7.1 or 192.168.6.1 (assigned by the DHCP server on the board in `/etc/dhcp/dhcpd.conf`, see above)
-The Bela board will always be 192.168.7.2 or 192.168.6.2 (self-assigned by the board in `/etc/network/interfaces`, see above)
+- The host computer will always be `192.168.7.1` or `192.168.6.1` (assigned by the DHCP server on the board in `/etc/dhcp/dhcpd.conf`, see above)
+- The Bela board will always be `192.168.7.2` or `192.168.6.2` (self-assigned by the board in `/etc/network/interfaces`, see above)
 
-As usual, each device can talk to itself via the network at the IP address 127.0.0.1, or equivalently the named server `localhost`.
+As usual, each device can talk to itself via the network at the IP address `127.0.0.1`, or equivalently the named server `localhost` (this is definitely true for the Bela board, and should be the default for most hosts).
 
 #### MAC addresses
 
