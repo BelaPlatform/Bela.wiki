@@ -33,11 +33,11 @@ ls /mnt/usb
 ```
 this should show you the files on the USB drives
 
-- save the configuration so that it mounts automatically, on boot or on hotplug: edit `/etc/fstab` and add the following line
+- save the configuration so that it mounts automatically, on boot or on hotplug: edit `/etc/fstab` by running `nano /etc/fstab` and add the following line to it
 ```
 /dev/sda1 /mnt/usb auto defaults,nofail 0 2
 ```
-the explanation for the fields, and more options are available by typing `man fstab` on the board (or [here](https://linux.die.net/man/5/fstab)).
+then save and exit (ctrl-x, y, enter). The explanation for the fields, and more options are available by typing `man fstab` on the board (or [here](https://linux.die.net/man/5/fstab)).
 
 - make sure everything is fine with `/etc/fstab`: corrupting that file may cause problems at reboot. Some tests you could do before rebooting:
 ```
