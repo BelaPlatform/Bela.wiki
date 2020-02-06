@@ -73,3 +73,7 @@ Adding capelets works as normal with Bela:
 
 - When adding the [audio expander capelet](https://github.com/BelaPlatform/Bela/wiki/Using-the-Audio-Expander-Capelet) on top of any CTAG + Bela configuration, you can selectively switch each of the analog inputs and outputs to an audio-like channel (though it will still appear as an `analogInChannel` or `analogOutChannel` in the Bela C++ API), as per usual.
 - When adding a [Bela multiplexer capelet](https://github.com/BelaPlatform/Bela/wiki/Using-the-Multiplexer-Capelet) on top of any CTAG + Bela configuration, you can get up to 64 analog input channels at reduced sampling rate (3kHz for 64 channels, 6kHz for 32 channels, 12kHz for 16 channels).
+
+## Design files
+
+The design files for the CTAG cape can be found [here](https://github.com/ctag-fh-kiel/bela-ctag).
