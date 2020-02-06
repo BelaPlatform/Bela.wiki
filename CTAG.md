@@ -76,4 +76,4 @@ Adding capelets works as normal with Bela:
 
 ## Design files
 
-The design files for the CTAG cape can be found [here](https://github.com/ctag-fh-kiel/bela-ctag).
+The schematics and PCB design files for the CTAG cape can be found [here](https://github.com/ctag-fh-kiel/bela-ctag/tree/master/pcb-design/codec-board).
