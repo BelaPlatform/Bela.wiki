@@ -34,11 +34,16 @@ The audio expander inputs have a selectable gain: installing wire jumpers on J12
 
 ## Software
 
-Special software is not required to use the Audio Expander Capelet. Two command-line options are provided for working with the audio expander and are also accessible through the IDE settings tab:
+Two command-line options are provided for working with the audio expander and are also accessible through the IDE settings tab:
 
 `-Y` or `--audio-expander-inputs` selects analog input channels to rescale and filter for use with the audio expander. Provide a list of channels (0 through 7) separated by commas. Example: `-Y 0,1,2,3` would rescale analog inputs 0-3 for use with the audio expander. In this case, the analog input range is -1 to 1 rather than 0 to 1, and a highpass filter is added to remove the DC offset from the audio expander circuit. 
 
 `-Z` or `--audio-expander-outputs` selects analog output channels to rescale for use with the audio expander. Provide a list of channels (0 through 7) separated by commas. Example: `-Z 4,5` would rescale analog outputs 4 and 5 for use with the audio expander. In this case, the analog output range is -1 to 1 rather than 0 to 1, and this will be rescaled internally to a single-ended signal suitable for the analog output.
+
+The analog-as-audio channels are accessed from software the same way as the analog channels:
+- in C++, you'd use the `analogRead()`/`analogWriteOnce()` functions
+- in PureData, `[adc~]` and `[dac~]` 3 to 10
+The only exception is Supercollider, where, when setting a channel count greater than 2, the analog-as-audio channels are accessed as audio channels instead of via the `analogIn` and `analogOut` uGens.
 
 ### Under the hood
 
