@@ -78,7 +78,7 @@ The LEDs on Salt are bi-color LED, similar to the ones described [here](https://
 Then in order to drive each LED you have the following option:
 - set the LED pin as an INPUT: LED off
 - set the LED pin as an OUTPUT, value 0: LED ON, red
-- set the LED pin as an OUTPUT, value 1: LED ON, blue
+- set the LED pin as an OUTPUT, value 1: LED ON, yellow
 
 To dim/fade the LEDs, you would have to alternate states of INPUT and OUTPUT (with the desired value): the longer the pin spends in INPUT mode, the lower the brightness.
 The full explanation behind how bicolor LEDs work can be found [here](https://github.com/BelaPlatform/Bela/blob/master/examples/02-Digital/bicolor-LEDs/render.cpp).
