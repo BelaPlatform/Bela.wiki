@@ -81,7 +81,7 @@ Then in order to drive each LED you have the following option:
 - set the LED pin as an OUTPUT, value 1: LED ON, yellow
 
 To dim/fade the LEDs, you would have to alternate states of INPUT and OUTPUT (with the desired value): the longer the pin spends in INPUT mode, the lower the brightness.
-The full explanation behind how bicolor LEDs work can be found [here](https://github.com/BelaPlatform/Bela/blob/master/examples/02-Digital/bicolor-LEDs/render.cpp).
+The full explanation behind how bicolor LEDs work can be found [here](https://github.com/BelaPlatform/Bela/blob/master/examples/Digital/bicolor-LEDs/render.cpp).
 
 The Pd abstractions `bela_enableLeds.pd` and `bela_led.pd` to control the LEDs. You need one instance of the `bela_enableLeds` abstraction in your patch, and then you can use individual `[bela_led x]` patches (where `x` is the LED number from 1 to 4). The messages you send to the `[bela_led x]` abstraction set the state of the LED as follows:
 ```
