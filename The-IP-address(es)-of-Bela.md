@@ -52,7 +52,7 @@ subnet 192.168.6.0 netmask 255.255.255.0 {
 }
 ```
 
-#### Who's who?
+#### Who's who?
 
 The USB driver creates one (or two, it both the above are supported by the host operating system) local network between Bela and the host computer, where each of the two devices has a different IP.
 
