@@ -263,5 +263,5 @@ screen /dev/tty.usbmodem__bela_* 115200
 
 and then insert the user `root` when prompted. Once logged in, you may be able to inspect the behaviour of the board and possibly troubleshoot it from the inside.
 
-If not even this works, then you may have a faulty unit or a faulty SD card. Try first to re-flash the SD card or use a different SD card. If that fails, please get in touch with us at info [at] bela.io.
+If not even this works, then you may have a faulty unit or a faulty SD card (if you have one). Try first to re-flash the SD card or use a different SD card. If that fails, please get in touch with us at info [at] bela.io.
 
