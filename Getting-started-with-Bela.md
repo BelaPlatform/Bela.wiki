@@ -94,7 +94,7 @@ If you are running `macos` 10.9 or earlier, or 10.15 or later, or have an older 
 Now you should be ready to go:
 * make sure the BBB is plugged in and booted up (might take up to one minute after you plug it in).  You should see blinking blue lights on the Bela.
 * if you don't see blinking blue lights, see [the release notes](https://github.com/BelaPlatform/bela-image-builder/releases/) for tips on booting older versions of the Bela board from SD.
-* if you do see blinking lights, open a browser and go to [192.168.7.2](http://192.168.7.2) . If the IDE shows up, then **you are all set** and you can jump to [Build your first project](#build-your-first-project).
+* if you do see blinking lights, open a browser and go to [bela.local/](http://bela.local/) . If the IDE shows up, then **you are all set** and you can jump to [Build your first project](#build-your-first-project).
 
 If you cannot see the IDE in the browser visit [Troubleshooting - macos](#troubleshooting---macos).
 
@@ -169,7 +169,7 @@ In case the IDE is not showing up try the following:
 
 * click apply and wait a few seconds, the indicator next to the icon should turn green
 
-* open a browser and go to [192.168.7.2](http://192.168.7.2) , the IDE should show up, so you can jump to [Build your first project](#build-your-first-project).
+* open a browser and go to [http://bela.local/](http://bela.local/) , the IDE should show up, so you can jump to [Build your first project](#build-your-first-project).
 * if that is still not the case, you may want to try to reload the kernel extensions (or you could try to reboot you computer, but this is quicker). Open up a terminal and run
 ```bash
 sudo kextunload /Library/Extensions/HoRNDIS.kext
@@ -217,7 +217,7 @@ If the IDE does NOT show up, then try the following:
 
 ![MacNetwork](https://github.com/BelaPlatform/bela/wiki/Images/win.png)
 
-Now try again to open a browser and go to [192.168.6.2](http://192.168.6.2), hopefully the IDE will show up now, so you can jump to [Build your first project](#build-your-first-project). In case it does not or if you plan to use ssh as well, jump to the [Test the ssh connection](#test-the-ssh-connection) section below to check that everything is working properly.
+Now try again to open a browser and go to [http://bela.local/](http://bela.local/), hopefully the IDE will show up now, so you can jump to [Build your first project](#build-your-first-project). In case it does not or if you plan to use ssh as well, jump to the [Test the ssh connection](#test-the-ssh-connection) section below to check that everything is working properly.
 
 NOTE: if you're using Windows you will need a toolkit that allows you to use ssh and some other basic shell tools. The shell scripts in this project have been tested with *mingw* http://sourceforge.net/projects/mingw/. Make sure you install the optional package `rsync` with it. You will want to note that in order to paste code into the mingw terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
  
