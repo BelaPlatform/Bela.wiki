@@ -109,7 +109,7 @@ probably, 2 or more of these commands will fail, but that's just fine.\*
 
 #### Option 3
 
-Use this option if you **do not** have `ssh` access to the image on the eMMC.
+Use this option if you **do not** have `ssh` access to the image on the eMMC and you **do not** have 3 jumper wires available.
 - remove the Bela cape ([see here](https://www.youtube.com/watch?v=NM_Ax4K84r8))
 - insert the SD card in the slot
 - press the "USER" button on the BeagleBone (at the back just above the SD card slot) and hold it while powering up the Beaglebone.
