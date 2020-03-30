@@ -86,6 +86,4 @@ The filters are implemented with [OPA4348](http://www.ti.com/lit/ds/symlink/opa2
 
 ## Comparison to Bela audio input and output
 
-The Audio Expander Capelet uses the Bela cape's DC-coupled ADC and DAC. These parts are of a different type to the sigma-delta codec used for the main Bela audio I/O. See [here](https://blog.bela.io/2016/11/07/bela-analogue-vs-audio/) for a discussion of the different types of converter and their performance for audio.
-
-Also, there are some nonlinear effects on the DAC related to limited slew rate and differing settling time for different DAC codes, which add a bit of nonlinear distortion to the DAC outputs. (These issues do not affect the ADC.) We are currently working on software compensation for these effects, which will be added to the `dev-capelet` branch when ready.
+The Audio Expander Capelet uses the Bela cape's DC-coupled ADC and DAC. These parts are of a different type to the sigma-delta codec used for the main Bela audio I/O. See [here](https://blog.bela.io/2016/11/07/bela-analogue-vs-audio/) for a discussion of the different types of converter and their performance for audio. Also, there are some nonlinear effects on the DAC related to limited slew rate and differing settling time for different DAC codes, which add a bit of nonlinear distortion to the DAC outputs. (These issues do not affect the ADC.)
