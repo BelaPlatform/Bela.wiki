@@ -75,7 +75,7 @@ If it doesn't, then check the steps above; in particular: did you run the `unxz`
 
 If you are on Bela Mini, a correctly flashed SD card will boot properly straight away. On Bela, whether a correctly flashed SD card the image will boot or not will depend on the content of the built-in memory (eMMC). For instance, if you have a Bela v0.3.4 or newer image on the SD card and a Bela v0.3.3 or earlier (or any beagleboard.org) image on the eMMC, the board will not boot from the SD card.
 
-In such a case, in order to boot from the SD card, you can use one of the following options. If there is a beagleboard.org image on the eMMC, the eMMC will need to be re-flashed with a Bela image in oder to become usable again. 
+In such a case, in order to boot from the SD card, you can use one of the following options. If there is a beagleboard.org image on the eMMC, the eMMC will need to be re-flashed with a Bela image in order to become usable again. 
 
 #### Option 1 
 
