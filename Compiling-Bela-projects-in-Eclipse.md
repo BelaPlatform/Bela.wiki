@@ -1,4 +1,4 @@
-**Contributions to this page are welcome: any GitHub user can edit the wiki.**
+**Contributions to this page are welcome**
 
 # Compiling Bela projects in Eclipse
 
