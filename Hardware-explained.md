@@ -83,7 +83,7 @@ The MicBias pin provides 2.5V and is the ideal voltage source for plug-in power.
 
 Use the 3.3V pin (P9.03/P9.04 on Bela or P1.14/P2.23) as the voltage source.
 
-### ÇTAG capes
+### CTAG capes
 
 Microphones are unlikely to work properly with CTAG capes, as they only have line inputs, and do not have a microphone preamplifier. You could still use the 3.3V (P9.03/P9.04) if you wanted to give it a try. Maybe you are lucky and your microphone has a high enough output voltage.
 
