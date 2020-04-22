@@ -1,4 +1,4 @@
-Moved to [learn.bela.io/using-bela/about-bela/bela-hardware/#voltage-levels](learn.bela.io/using-bela/about-bela/bela-hardware/#voltage-levels)
+Moved to learn.bela.io/using-bela/about-bela/bela-hardware/#voltage-levels
 
 #### Absolute maximum ratings:
 
