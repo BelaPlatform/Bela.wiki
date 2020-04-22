@@ -1,3 +1,5 @@
+Moved to learn.beal.io/using-bela/about-bela/bela-hardware/#voltage-levels
+
 #### Absolute maximum ratings:
 
 - Audio input: 5Vpp
