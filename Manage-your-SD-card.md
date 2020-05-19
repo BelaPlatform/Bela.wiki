@@ -128,7 +128,7 @@ Use this option if you **do not** have `ssh` access to the image on the eMMC and
 
 The simplest, most straightforward way is to make sure that the SD card is inserted and unmount all of its partitions as explained above and then run the following command:
 ```bash
-$ sudo dd conv=sparse if=/dev/mydisk of=outputFile.img
+$ sudo dd if=/dev/mydisk of=outputFile.img
 ```
 
 The following are optional steps which would reduce the size of the .img file:
@@ -158,7 +158,7 @@ You will get something along the lines of
 ```
 You are interested in the higher value in the "End" column. Pass that value to dd as the count parameter:
 ```
-$ sudo dd conv=sparse count=3743144 if=/dev/mydisk of=outputFile.img
+$ sudo dd count=3743144 if=/dev/mydisk of=outputFile.img
 ```
 
 ***
