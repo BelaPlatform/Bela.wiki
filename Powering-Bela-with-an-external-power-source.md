@@ -39,4 +39,4 @@ More details [here](https://forum.bela.io/d/740-recharging-lipo-battery/14).
 
 ### Powering off
 
-The 4.4 Linux kernel that comes with Bela image ≤ v0.3.6b does not fully power off the board when shutting it down. Wait for the upcoming 4.14 kernel release for this to work properly. In the meantime, you may want to add a physical switch to turn off the battery, or briefly disconnect it upon power down.
+The 4.4 Linux kernel that comes with Bela image < v0.3.8 does not fully power off the board when shutting it down and may need a physical switch to turn off the battery, or briefly disconnect it upon power down. Newer images with 4.14 kernel or above work properly.
