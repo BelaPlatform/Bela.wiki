@@ -18,14 +18,15 @@ in a terminal on the board, or in the console at the bottom of the IDE.
 
 When you connect the board to your computer, or when you put the SD card in an SD card reader, a partition called `BELABOOT` will show up in your disk devices. Make a local backup copy of the file `uEnv.txt` from that partition to use in case something goes wrong: an error in this file may prevent your board from booting.
 
-Now that you have made a backup, open `uEnv.txt` from the `BELABOOT` partition in a text editor: there is line there
+Now that you have made a backup, open `uEnv.txt` from the `BELABOOT` partition in a text editor: there are these two lines there
 ```
-uboot_overlay_addr2=/lib/firmware/BB-BELA-B2.dtbo
+uboot_overlay_addr2=/lib/firmware/BB-BELA-00A0.dtbo
+uboot_overlay_addr3=/lib/firmware/BB-BELA-CTAG-SPI-00A0.dtbo
 ```
-you can add more overlays by adding more lines next to it, with a different `addrX` number, e.g.:
+you can add more overlays by adding more lines next to them, with a different `addrX` number, e.g.:
 
 ```
-uboot_overlay_addr3=/lib/firmware/BB-UART4-00A0.dtbo
+uboot_overlay_addr4=/lib/firmware/BB-UART4-00A0.dtbo
 ```
 
 The number `X` in `uboot_overlay_addrX` determines in what order the overlays are loaded.
