@@ -58,7 +58,7 @@ Note that this will temporarily prevent the Bela programs from running, and you 
   * additionally, you will need a `GND` pin (e.g.: `P9_01` on the BeagleBone/Bela and `P1_16` on PocketBeagle/BelaMini.
 
 * Identify the pins corresponding to UART0 on the Bela2.
-  * If Bela2 is a BeagleBone/Bela, the pins are on the male header on the BeagleBone. The relevant pins are:
+  * If Bela2 is a BeagleBone/Bela, the pins are on the J1 male header on the BeagleBone. The relevant pins are:
     * `GND`: pin 1
     * `UART0_RX`: pin 4
     * `UART0_TX`: pin 5
