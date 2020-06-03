@@ -32,7 +32,7 @@ uboot_overlay_addr4=/lib/firmware/BB-UART4-00A0.dtbo
 The number `X` in `uboot_overlay_addrX` determines in what order the overlays are loaded.
 
 Save the file and remember to eject the storage device safely!
-Then reboot and it should work.
+Then gracefully reboot Bela and it should work.
 
 ### Image v0.3.3 or earlier
 
