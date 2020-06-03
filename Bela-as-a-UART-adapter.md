@@ -41,11 +41,11 @@ If Bela2  is a BelaMini, no hardware setup is needed, but you will have to make 
 * make a backup copy of the `uEnv.txt` file in the `BELABOOT` partition
 * edit the `uEnv.txt` file on the `BELABOOT` partition by commenting out (prepending a `#`) to the following line:
 ```bash
-uboot_overlay_addr2=/lib/firmware/BB-BELA-B2.dtbo
+uboot_overlay_addr2=/lib/firmware/BB-BELA-00A0.dtbo
 ```
 so that it becomes
 ```bash
-#uboot_overlay_addr2=/lib/firmware/BB-BELA-B2.dtbo
+#uboot_overlay_addr2=/lib/firmware/BB-BELA-00A0.dtbo
 ```
 * safely eject the SD card, insert on BelaMini and boot
 
