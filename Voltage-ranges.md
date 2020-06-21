@@ -2,8 +2,8 @@ Moved to learn.bela.io/using-bela/about-bela/bela-hardware/#voltage-levels
 
 #### Absolute maximum ratings:
 
-- Audio input: 3.3Vpp
-- Analog input: 0V to 5V
+- Audio input/output: 3.3Vpp
+- Analog input/output: 0V to 5V
 - Digital input/output: 0V to 3.3V
 
 #### Real-world voltages and their digital counterparts in Bela:
