@@ -22,7 +22,7 @@ The answer is [[too long|http://www.linusakesson.net/programming/tty/]] for this
 Suffices to say: if you are on Mac or Linux you are ok, just "open a terminal". On Mac invoke spotlight (`cmd-<space>`), type `terminal`, and hit `<enter>`. If you are on Linux, then you are not reading this paragraph anyhow.
 
 If you are on **Windows** then things may be a more complicated. You will need to install a terminal emulator, `bash` and a toolkit that allows you to use ssh and some other basic shell tools.
-The shell scripts in this project have been tested with [[mingw|http://sourceforge.net/projects/mingw/]]. Other options are `cygwin` or Windows 10 Anniversary Update's `bash`. If you decide to install `mingw`, make sure you select the optional components `rsync` and 'openssh' with it. Useful note, in case you need to paste code into the `mingw` terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
+The shell scripts in this project have been tested with [[mingw|http://sourceforge.net/projects/mingw/]]. Other options are `cygwin` or Windows 10 Anniversary Update's `bash`. If you decide to install `mingw`, make sure you select the optional components `rsync` and `openssh` with it. Useful note, in case you need to paste code into the `mingw` terminal you have to right click on the terminal's title bar and navigate the menu to edit->paste.
 
 #### What else do I need?
 
