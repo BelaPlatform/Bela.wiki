@@ -50,6 +50,7 @@ Salt uses the analog, digital and audio I/O of Bela, as follows:
 |LED 4 out     | digital channel 9  | digital 20 |
 |PWM out (for LEDs)| digital channel 7 | digital 18 |
 
+Where the "Physical channel" is the number you would use in C++, Supercollider, Csound, FAUST, basically all languages except Pd.
 Pure Data users can also use [these abstractions](https://github.com/BelaPlatform/Bela/tree/master/examples/Salt/salt-demo ) to deal with the LEDs and Trigger inputs/outputs more conveniently.
 
 ### Voltage ranges and corresponding digital ranges
