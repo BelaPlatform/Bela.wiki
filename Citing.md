@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 If you write a publication that uses Bela, we recommend that you include some of these papers as a reference, depending on the domain of interest:
 
 - hardware and implementation details, real-time: http://www.eecs.qmul.ac.uk/~andrewm/mcpherson_aes2015.pdf
