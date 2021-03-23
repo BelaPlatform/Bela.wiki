@@ -1,1 +1,1 @@
-This page has moved [here](https://learn.bela.io/using-bela/languages/supercollider/).
+# The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material has been superseded. [Click here](https://learn.bela.io/using-bela/languages/supercollider/) for the maintained version.
