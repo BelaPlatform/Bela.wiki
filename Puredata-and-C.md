@@ -1,3 +1,5 @@
+# The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material has been superseded. [Click here](https://learn.bela.io/tutorials/pure-data/advanced/custom-render/) for the maintained version.
+
 Note: this page is for advanced users looking at how to combine C++ and Pd on Bela.
 The basic guide to using Pd on Bela is [here](Running-Puredata-patches-on-Bela).
 
