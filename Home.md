@@ -1,4 +1,4 @@
-# The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material is no longer updated. Go to [learn.bela.io](https://learn.bela.io) for the maintained version.
+# The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material is no longer updated.
 
 
 ![Bela](https://github.com/BelaPlatform/bela/wiki/Images/LOGOS/belaLogo_june2016_black.png)
