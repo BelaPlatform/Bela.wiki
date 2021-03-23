@@ -1,3 +1,5 @@
+# The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material has been superseded. [Click here](https://learn.bela.io/tutorials/) for the maintained version.
+
 # Example projects and tutorials 
 
 You can access the example projects through the **Example Projects** tab of the [[Bela IDE]]. Each example also has an accompanying example document that leads you through the example step-by-step. You can get to this document by clicking on the **example doc** button in the top righthand corner of the text editor.
