@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 Pepper is a DIY, low-cost solution for integrating your Bela board with the world of Modular and Eurorack synths.
 Pepper is a custom-designed, bare PCB that comes with a list of common through-hole components for you to source, and instructions for putting it together. Attach Pepper to your Bela board and you can start prototyping and experimenting with Bela and your modular synth. Pepper is NOT compatible with BelaMini, or the CTAG series.
 

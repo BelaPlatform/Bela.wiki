@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 In order to use Bela as an audio backend for another program, you can take advantage of `libbela`, a library that contains all the core code of Bela.
 
 ## Setup
@@ -15,7 +17,7 @@ Additionally, **only** if you want to use the Xenomai interface directly from th
 ```
     /usr/xenomai/bin/xeno-config --ldflags --skin=posix --no-auto-init
 ```
-which will normally return 
+which will normally return
 ```
 -Wl,--no-as-needed -Wl,@/usr/xenomai/lib/cobalt.wrappers -Wl,@/usr/xenomai/lib/modechk.wrappers    -L/usr/xenomai/lib -lcobalt -lmodechk -lpthread -lrt
 ```
@@ -51,7 +53,7 @@ main()
 	Bela_defaultSettings(&settings);
         // you must have defined these function pointers somewhere and assign them to `settings` here.
         // only `settings.render` is required.
-	settings.setup = mysetup; 
+	settings.setup = mysetup;
 	settings.render = myrender;
 	settings.cleanup = mycleanup;
 

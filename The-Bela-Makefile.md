@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 The `Makefile` that you find in the Bela repo is central to the way the board is managed.
 It takes care not only of the building process, but also of running and stopping Bela programs and the IDE and manages running Bela programs and the IDE at startup.
 

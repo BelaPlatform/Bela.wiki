@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 Bela provides 16 digital I/O channels, which are sampled synchronously to the audio and can be easily written, read or tri-stated with a precision of ~22microseconds. However, for some uses you may want to access some of the GPIO pins directly from your program, without having them sampled automatically by the Bela real-time core. Example use cases:
 - accurate, minimally invasive measurements of CPU time for specific blocks of code: simply toggle a pin before and after the section you want to measure and monitor it with an external oscilloscope
 - performing non-time-critical digital I/O (e.g.: reading buttons or driving LEDs) when you need more than the 16 I/Os provided by the Bela core.
@@ -23,7 +25,7 @@ Pick a pin that is not in use by Bela and look up the GPIO number in the corresp
 ##### BelaMini (PocketBeagle)
 
 The PocketBeagle does not have a nice and exhaustive list as the BeagleBone. You will first have to look at the [BelaMini pinout](Images/BelaMiniPinout.png) and identify an available pin that can work as a GPIO. Once you identify your desired pin, search for the pin name(e.g.: P1.31) in [this (hard to parse) page](https://github.com/beagleboard/capes/blob/master/README.mediawiki). From the column containing the pin name, look for the value of the "Control register" and "Mux mode 7" lines.
-We will call the "Control register" value "ADDR" from now on. The "Mux mode 7" line should look something like `gpio x.yy`. 
+We will call the "Control register" value "ADDR" from now on. The "Mux mode 7" line should look something like `gpio x.yy`.
 To find out the GPIO number(in order to access it with your code), you will need to get the value of the expression `x * 32 + yy`. For instance, `P1.31` has ADDR = `9A0` and the Mux mode 7 value is `gpio 3.18`, therefore the gpio number is `3 * 32 + 18`, that is 114 (this should match the number in the BelaMini pinout).
 
 #### Pinmuxer setting

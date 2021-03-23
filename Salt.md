@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 Salt is a Eurorack module based on Bela. To learn more about Salt's features, visit [bela.io/salt](https://bela.io/salt); to buy Salt, visit [shop.bela.io/salt](https://shop.bela.io/salt).
 
 Salt is mostly compatible with the regular Bela environment, however there are a number of things that you may want to keep in mind.
@@ -99,7 +101,7 @@ Once you are done developing one or more patches, you may want to be able to run
 
 Once this is done, you can restart the board and you will be able to cycle through these patches (in alphabetical order) by hold-pressing the left-most switch for 1 second.
 
-In fact, the procedure above is the one used to pre-load the factory patches: those are the patches available in the examples tab under `Salt` (or [here](https://github.com/BelaPlatform/Bela/tree/master/examples/Salt)), copied to the `projects/` folder for your convenience (as explained [below](#advanced-build-a-salt-image)). You can safely edit/remove them from the `projects` tab: they will be left untouched in the `examples`. 
+In fact, the procedure above is the one used to pre-load the factory patches: those are the patches available in the examples tab under `Salt` (or [here](https://github.com/BelaPlatform/Bela/tree/master/examples/Salt)), copied to the `projects/` folder for your convenience (as explained [below](#advanced-build-a-salt-image)). You can safely edit/remove them from the `projects` tab: they will be left untouched in the `examples`.
 
 ## Custom faceplates
 

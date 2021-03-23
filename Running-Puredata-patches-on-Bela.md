@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 # The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material has been superseded. [Click here](https://learn.bela.io/using-bela/languages/pure-data/) for the maintained version.
 
 Running Pure Data patches on Bela couldn't be easier. To get started navigate to the Pure Data folder in the examples tab and select one of the examples. To run the project just hit the run button. In the IDE window you will see a rendering of the Pd patch that is currently running on the board. Editing of the Pd patch in the browser is not currently supported so you need to download the project and edit the Pd patch using Pd software on your computer. To re-upload the edited Pd patch, simply drag and drop the file onto the browser window and the project will update. You will see this in the rendering of the project. Push the run button and your patch will be running on the board.
@@ -46,9 +48,9 @@ Most class-compliant USB MIDI devices are compatible with Bela. You can use the 
 
 ### Using an externals folder
 
-If you want to use abstractions or externals with your Pd patch then the easiest way to do this is to simply include the abstractions in the project folder. If you want abstractions to be accessible from all Pd patches that you create (like setting the path for externals in regular Pd) then this can be done by creating a folder that contains your externals here: ```/root/Bela/projects/pd-externals```. 
+If you want to use abstractions or externals with your Pd patch then the easiest way to do this is to simply include the abstractions in the project folder. If you want abstractions to be accessible from all Pd patches that you create (like setting the path for externals in regular Pd) then this can be done by creating a folder that contains your externals here: ```/root/Bela/projects/pd-externals```.
 
-The default search path for a project is the one you find in [https://github.com/BelaPlatform/Bela/blob/master/core/default_libpd_render.cpp#L384-L385](https://github.com/BelaPlatform/Bela/blob/master/core/default_libpd_render.cpp#L384-L385): "." (current folder) and "../pd-externals/", which is the folder ```/root/Bela/projects/pd-externals```. This means that if you put something in either of those folders, your program will be able to open it. 
+The default search path for a project is the one you find in [https://github.com/BelaPlatform/Bela/blob/master/core/default_libpd_render.cpp#L384-L385](https://github.com/BelaPlatform/Bela/blob/master/core/default_libpd_render.cpp#L384-L385): "." (current folder) and "../pd-externals/", which is the folder ```/root/Bela/projects/pd-externals```. This means that if you put something in either of those folders, your program will be able to open it.
 The pd-externals folder does not exist by default, so you will need to create it if you want globally available externals.
 
 To learn more about compiling pd-extended externals for Bela see [this discussion on the forum](https://forum.bela.io/d/101-compiling-puredata-externals).
@@ -102,7 +104,7 @@ The use of the compiler is subject to Enzien Audio's terms and conditions and th
 Follow the following steps to get everything up and running on your computer to compile PureData patches with Heavy and run them on your Bela board. Commands below must be run in a terminal on your computer which has to be connected to the internet. If you are not familiar with the terminal, you can go through [[a minimal introduction to the use of the terminal |A-minimal-introduction-to-the-use-of-the-terminal]].
 
 * Setup your machine
-  
+
   * If you are on *Windows*, make sure you have a terminal emulator installed. We recommend the bash that comes with [[mingw|https://sourceforge.net/projects/mingw/]], see more details [[here | Interact-with-Bela-using-the-Bela-scripts]]
 
   * Make sure python is installed:
@@ -149,7 +151,7 @@ sudo pip install requests
 This script compiles your project, uploads it to the Beaglebone and starts it. More details can be found [here](Interact with Bela using the Bela scripts#build_pd_heavypd). Note: as mentioned above, the first time you run this you will need a user token you can obtain [here](https://enzienaudio.com/getmytokens/).
 
 * Create a new pd project
-  
+
   * create folder with at least a file `_main.pd`: this is the entry point of your patch. You can then use abstractions if you like.
 
 ### Important notes

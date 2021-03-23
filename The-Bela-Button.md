@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 The button on the Bela cape can be used to trigger actions without needing external components or controllers.
 
 ### Default behaviour
@@ -9,7 +11,7 @@ By default, the button can respond to a short tap ("click"), when pressed for le
 
 ### Custom behaviour
 
-Sometimes you may want to disable or customize the behaviour of the Bela button, e.g.: you want to trigger customized actions, you are using that pin for other purposes, one `dtb` overlay you are loading causes the pin to trigger unexpected shutdowns ... 
+Sometimes you may want to disable or customize the behaviour of the Bela button, e.g.: you want to trigger customized actions, you are using that pin for other purposes, one `dtb` overlay you are loading causes the pin to trigger unexpected shutdowns ...
 
 The behaviour of the "click" while the Bela program is running is handled within the Bela program itself and can be disabled by running the Bela program with `--disable-cape-button-monitoring`.
 The other behaviours are triggered by a service running the program `/usr/local/bin/bela-cape-btn` (source code is [here](https://github.com/BelaPlatform/Bela/blob/master/resources/tools/bela-cape-btn/bela-cape-btn.c):

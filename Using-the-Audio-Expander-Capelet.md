@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 # Using the Audio Expander Capelet
 
 The Audio Expander Capelet is a hardware accessory for the Bela cape which converts the 16-bit analog inputs and outputs to extra audio channels. It provides lowpass filtering to reduce noise and aliasing, and DC blocking and level-shifting to allow audio signals to be sent and received from the analog I/Os.
@@ -10,7 +12,7 @@ Please read the entirety of this guide before using the Audio Expander in your p
 
 ### Installation
 
-To install the audio expander, place it on top of the Bela cape. Ensure that all the pins fit into the sockets in the cape, especially the analog input and output sockets. 
+To install the audio expander, place it on top of the Bela cape. Ensure that all the pins fit into the sockets in the cape, especially the analog input and output sockets.
 
 Make sure the audio expander is pushed down as far as it will go, so it makes a secure connection with the sockets underneath.
 
@@ -18,7 +20,7 @@ Make sure the audio expander is pushed down as far as it will go, so it makes a 
 
 The 3-pin connectors labelled **OUT** on the edge of the audio expander give you the extra audio outputs. These connectors contain low-pass filtered, level-shifted versions of the signals on each of the 8 analog output pins.
 
-The 3-pin connectors use the same pinout as the audio input and output connectors on the Bela cape, so the same type of adapter cable can be used. 
+The 3-pin connectors use the same pinout as the audio input and output connectors on the Bela cape, so the same type of adapter cable can be used.
 
 Unlike the Bela cape, the audio expander outputs are not designed to directly drive headphones. These should be considered line outputs only, and an external amp should be used for driving speakers and headphones.
 
@@ -36,7 +38,7 @@ The audio expander inputs have a selectable gain: installing wire jumpers on J12
 
 Two command-line options are provided for working with the audio expander and are also accessible through the IDE settings tab:
 
-`-Y` or `--audio-expander-inputs` selects analog input channels to rescale and filter for use with the audio expander. Provide a list of channels (0 through 7) separated by commas. Example: `-Y 0,1,2,3` would rescale analog inputs 0-3 for use with the audio expander. In this case, the analog input range is -1 to 1 rather than 0 to 1, and a highpass filter is added to remove the DC offset from the audio expander circuit. 
+`-Y` or `--audio-expander-inputs` selects analog input channels to rescale and filter for use with the audio expander. Provide a list of channels (0 through 7) separated by commas. Example: `-Y 0,1,2,3` would rescale analog inputs 0-3 for use with the audio expander. In this case, the analog input range is -1 to 1 rather than 0 to 1, and a highpass filter is added to remove the DC offset from the audio expander circuit.
 
 `-Z` or `--audio-expander-outputs` selects analog output channels to rescale for use with the audio expander. Provide a list of channels (0 through 7) separated by commas. Example: `-Z 4,5` would rescale analog outputs 4 and 5 for use with the audio expander. In this case, the analog output range is -1 to 1 rather than 0 to 1, and this will be rescaled internally to a single-ended signal suitable for the analog output.
 
@@ -57,12 +59,12 @@ analogWriteOnce(context, n, ch, (signal + 1.0) * 0.46);
 ```
 where `n` is the frame number, `ch` is the channel, and `signal` is a bipolar signal in the range -1 to 1, then you would write this signal using `analogWriteOnce` as follows:
 
-Similarly, the analog input is rescaled in the background so that the input range from 0 to 1 is scaled between -1 and 1, with an offset of about 0.4 from the audio expander filters. The signal is then filtered with a first-order high-pass to eliminate the DC offset. 
+Similarly, the analog input is rescaled in the background so that the input range from 0 to 1 is scaled between -1 and 1, with an offset of about 0.4 from the audio expander filters. The signal is then filtered with a first-order high-pass to eliminate the DC offset.
 
 ### Working with raw signals:
 
 What the above options do may not be the perfect fit for your specific application.
-If you do not specify any of the `--audio-expander-` options, you can still access the audio expander the same way you usually access the analog inputs and outputs on Bela. 
+If you do not specify any of the `--audio-expander-` options, you can still access the audio expander the same way you usually access the analog inputs and outputs on Bela.
 When using C++, the `analogRead()` and `analogWriteOnce()` functions will work as usual (no rescaling or filtering in the background) and you can implement these functionalities yourself.
 
 Similarly, when using libpd or Heavy, the analog inputs and outputs will show up on channels 3 through 10, scaled between 0 and 1, and will need to be manually rescaled and filtered.

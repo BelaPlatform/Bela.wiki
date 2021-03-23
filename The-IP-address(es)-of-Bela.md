@@ -1,8 +1,10 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 Bela shows up as a network interface on the host computer. Through this network interface you can access the IDE, and `ssh` on to the board. Starting from [Bela image v0.3.5](https://github.com/BelaPlatform/bela-image-builder/releases/), released in July 2018, it actually shows up as one or even **two** network interfaces.
 Each of these interfaces will have a distinct range of IP addresses: 192.168.7.x or 192.168.6.x. On each of these networks, the IP of the host (your computer!) will end with 1, while the IP address of the board will end with 2.
 The boards can also be found (assuming your OS has the relevant mDNS/Bonjour/Avahi services installed) at the hostname [bela.local](http://bela.local/) (though sometimes to get it to work on the browser you need the full path: http://bela.local/).
 
-#### Changelog 
+#### Changelog
 
 Versions of the Bela image < 0.3.5 will only show up at 192.168.7.2, only through a `RNDIS` interface, so they will need the HORNDiS drivers on macos. Versions >= 0.3 should work on Windows without drivers. Versions < 0.3 will not respond at the bela.local address.
 Versions v0.3.5 and v0.3.5a were affected by a [bug](#a-short-lived-bug), and you should upgrade.

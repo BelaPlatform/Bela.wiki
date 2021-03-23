@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 ### [[FAQs and extra info]]
 
 * [[ Manage your SD card ]] Flash/back up your SD card

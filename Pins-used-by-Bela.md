@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 The BeagleBone provides two expander headers: [P8](
 BeagleboneBlackBelaP8HeaderTable.pdf) and [P9](BeagleboneBlackBelaP9HeaderTable.pdf), while the PocketBeagle has ([P1 and P2](https://raw.githubusercontent.com/wiki/BelaPlatform/Bela/Images/BelaMiniPinout.png)). Details for the functions of all the pins are available in [this somewhat hard-to-parse document](https://github.com/beagleboard/capes/blob/master/README.mediawiki).
 
@@ -56,7 +58,7 @@ Uses both McASP channel 0 and I2C bus 2
 ## Bela button
 
 ```
-"P9.27" (Bela) or P2.34 (BelaMini), 0x1a4 0x37  /* gpio3[19] | MODE7 | INPUT | pullup*/ 
+"P9.27" (Bela) or P2.34 (BelaMini), 0x1a4 0x37  /* gpio3[19] | MODE7 | INPUT | pullup*/
 ```
 
 ## Bela digital I/O

@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 Prepare it:
 * get your preferred `workshop` branch (e.g.: `topic/xenomai-3-workshop`)
 * run `scripts/update_board`

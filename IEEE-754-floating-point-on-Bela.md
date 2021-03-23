@@ -1,5 +1,7 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 On Bela, there are two floating point units. 
-The VFP handles scalar operations on both single- and double- precision floats, while the NEON handles SIMD instructions (up to four elements per vector) in single precision only. 
+The VFP handles scalar operations on both single- and double- precision floats, while the NEON handles SIMD instructions (up to four elements per vector) in single precision only.
 The VFP is fully IEEE754-compliant, but on the Cortex-A8 CPU is way slower than NEON, even for non-vectorial operations.
 The NEON unit, on the other hand, is not fully IEEE754-compliant in that [denormals](https://en.wikipedia.org/wiki/Denormal_number) are flushed to zero (FTZ).
 The VFP has a similar non-IEEE754-compliant mode that can be enabled via software which somehow improves its performances, though they will never be on par with the NEON.

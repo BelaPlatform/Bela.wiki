@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 Both the BeagleBone Black and the BeagleBone Green have 4GB of internal storage, in the so-called _eMMC_ (embedded multimedia card). They also come with a micro-SD card reader. When the device is powered up, it will boot from the SD card, if there is one, otherwise it will boot from the eMMC 
 
 The eMMC normally ships with a distribution of Linux which is not suitable for running Bela, so you would normally start by flashing the Bela image on an SD card.
@@ -26,7 +28,7 @@ Once you have your .img file, you are now ready to flash the image on to the SD 
 1. By executing the instructions below all the data on the SD card will be lost. If you mistakenly write to the wrong device (e.g.: an internal hard drive instead of the SD card), you may also permanently lose data from your computer, so make sure you choose your destination device with great care.
 1. The user performing the operation needs to be the administrator of the computer in use and may be required to enter its password during the operations below.
 
-On **Windows**, we recommend the use of the GUI tool [Win 32 disk imager](https://sourceforge.net/projects/win32diskimager/) (instructions for use can be found on the developer's website). 
+On **Windows**, we recommend the use of the GUI tool [Win 32 disk imager](https://sourceforge.net/projects/win32diskimager/) (instructions for use can be found on the developer's website).
 
 If, instead, you prefer to use the **command line** on Windows, the dd program is [available](http://www.chrysocome.net/dd) and can be used in a similar way to what described below for Mac and Linux, though some commands may vary slightly.
 
@@ -50,7 +52,7 @@ We assume for the rest of this document that your SD card is `/dev/mydisk`. Othe
 * select the correct disk (you could delete the entire content of your computer if you were to write to the wrong disk).
 
 #### Unmount the SD card partitions
-Always start by unmounting the SD card. 
+Always start by unmounting the SD card.
 ```bash
 # on Linux:
 $ sudo umount /dev/mydisk
@@ -75,9 +77,9 @@ If it doesn't, then check the steps above; in particular: did you run the `unxz`
 
 If you are on Bela Mini, a correctly flashed SD card will boot properly straight away. On Bela, whether a correctly flashed SD card the image will boot or not will depend on the content of the built-in memory (eMMC). For instance, if you have a Bela v0.3.4 or newer image on the SD card and a Bela v0.3.3 or earlier (or any beagleboard.org) image on the eMMC, the board will not boot from the SD card.
 
-In such a case, in order to boot from the SD card, you can use one of the following options. If there is a beagleboard.org image on the eMMC, the eMMC will need to be re-flashed with a Bela image in order to become usable again. 
+In such a case, in order to boot from the SD card, you can use one of the following options. If there is a beagleboard.org image on the eMMC, the eMMC will need to be re-flashed with a Bela image in order to become usable again.
 
-#### Option 1 
+#### Option 1
 
 Use this if you have 3 jumper wires available.
 - connect P8_45 and P8_46 to 3.3V (P9_03 and P9_04) and connect P8_44 to GND (P9_01). Check out the pin diagram [here](files/bbb_pinouts.jpg).
@@ -136,7 +138,7 @@ The following are optional steps which would reduce the size of the .img file:
 ##### 1. (optional) Fill the empty space with zeroes
 Before backing up the data, if you are planning to compress your image file (e.g.: for sharing over the network, or for archiving), you may want to run the following commands, which fills the unused space with zeroes, so that the compressed file will have a smaller size.
 ```bash
-# create a file and fill it with zeroes 
+# create a file and fill it with zeroes
 $ sudo dd if=/dev/zero of=/path/to/the/mounted/sdcard/bigfile bs=1024k
 # delete the file you just created
 $ sudo rm /path/to/the/mounted/sdcard/bigfile
@@ -265,7 +267,7 @@ Last, we are asked for the _Last sector_. This is the one value that ultimately 
 ```
 Last sector, +sectors or +size{K,M,G} (144585-15564799, default 15564799):
 ```
-Again, this value is in 512bytes sectors and the size of the partition will be ( Last sector - First sector )*512bytes. The default value will resize your partition to occupy all the space available on disk. Enter your value of choice, or accept the default, and press enter. 
+Again, this value is in 512bytes sectors and the size of the partition will be ( Last sector - First sector )*512bytes. The default value will resize your partition to occupy all the space available on disk. Enter your value of choice, or accept the default, and press enter.
 
 On recent versions of `fdisk` you may see the following:
 
@@ -279,7 +281,7 @@ Do you want to remove the signature? [Y]es/[N]o:
 Type `N` and hit enter.
 
 * Almost done!
-If you now use the *p* command again, you will see your partition with its the new size 
+If you now use the *p* command again, you will see your partition with its the new size
 ```
 Disk /dev/mmcblk0: 7969 MB, 7969177600 bytes
 4 heads, 16 sectors/track, 243200 cylinders, total 15564800 sectors
@@ -295,7 +297,7 @@ Disk identifier: 0x000a671b
 
 * Spend one second to check again that _Start_ matches the one of the old partition and _End_ is greater or equal than the old value. Once you are sure everything is alright, press *w* and enter to write your changes to disk.
 
-You will then see something like this 
+You will then see something like this
 ```
 Command (m for help): w
 The partition table has been altered!
@@ -313,7 +315,7 @@ Nothing to be worried about.
 $ reboot
 ```
 
-* After reboot, you can ssh back into the board with 
+* After reboot, you can ssh back into the board with
 ```bash
 $ ssh root@192.168.7.2
 ```

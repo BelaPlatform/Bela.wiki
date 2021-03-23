@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 These are the instructions to update your old version of Bela to the new IDE to start enjoying all the new exciting features.
 
 **Note 1**: If your board has a very old version of the Bela image, then you should most definitely flash a new image (which already contains the updated IDE) instead of following the procedure below. Follow the instructions [here](https://github.com/BelaPlatform/Bela/wiki/Manage-your-SD-card#flashing-an-sd-card) to do so.

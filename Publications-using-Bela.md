@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 This page contains a list of publications that have used Bela as a research tool. For papers written specifically about Bela the platform please see [here](citing).
 
 ## 2018
@@ -84,4 +86,3 @@ L. Donovan and A. McPherson. Active control of a string instrument bridge using 
 V. Zappi and A. McPherson. Design and use of a hackable digital instrument. Proc. Live Interfaces, Lisbon, Portugal, 2014.
 
 V. Zappi and A. McPherson. Dimensionality and appropriation in digital musical instrument design. Proc. New Interfaces for Musical Expression, London, UK, 2014.
-

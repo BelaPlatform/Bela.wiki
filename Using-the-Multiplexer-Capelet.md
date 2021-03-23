@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 Using the multiplexer capelet you can expand the number of analog inputs of the Bela cape up to 64. This is obtained by [multiplexing](https://en.wikipedia.org/wiki/Multiplexing) each analog input, so it comes with a corresponding drop of the sample rate of the analog channels.
 
 Examples for using the multiplexer capelet are provided for C++ ([`examples//09-Capelets/multiplexer_display`](https://github.com/BelaPlatform/Bela/tree/master/examples/09-Capelets/multiplexer_display), [`examples//09-Capelets/multiplexer_spectrum`](https://github.com/BelaPlatform/Bela/tree/master/examples/09-Capelets/multiplexer_spectrum)) and Puredata ([`examples/08-PureData/multiplexerCapelet`](https://github.com/BelaPlatform/Bela/tree/master/examples/08-PureData/multiplexerCapelet)).

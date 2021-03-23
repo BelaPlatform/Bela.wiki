@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 You can update the core code and the IDE with the latest fixes and improvements using the [[IDE|Bela IDE#updating]] or the [[Bela scripts|Interact with Bela using the Bela scripts#update_board]].
 
 It is recommended that you keep the code on your board always up to date with the latest releases from the github repo, to make sure you always have the latest features and bug fixes. Make sure you update your board at least once after flashing a new image, as the code contained in the image may be a few weeks old.
@@ -31,7 +33,7 @@ To update to the latest version of Bela go to [https://github.com/BelaPlatform/B
 <img width="100%" src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update_git.png">
 
 
-In the Bela IDE go to the **Settings** tab and click on **Upload an update patch** at the bottom of the page. This window will pop up: 
+In the Bela IDE go to the **Settings** tab and click on **Upload an update patch** at the bottom of the page. This window will pop up:
 
 <a href="Bela"><img src="https://github.com/BelaPlatform/bela/wiki/Images/IDE/IDE_update.png" width="500px">
 
@@ -52,4 +54,4 @@ pasm: not found
 make: *** [include/pru_rtaudio_bin.h] Error 127
 ```
 
-if that is the case, you need to install `pasm`, following the instructions [here](https://github.com/giuliomoro/am335x_pru_package/releases/tag/v0.0.0.0). 
+if that is the case, you need to install `pasm`, following the instructions [here](https://github.com/giuliomoro/am335x_pru_package/releases/tag/v0.0.0.0).

@@ -1,7 +1,9 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 When programming in C++ on Bela, you have access to a library of fast, approximated math function: `math_neon`.
 This is a library that aims at replacing the accurate math functions implemented by the `libmath` library with faster, optimized and less accurate functions.
 
-In order to use it, you will have to add 
+In order to use it, you will have to add
 ```c
 # include <libraries/math_neon/math_neon.h>
 ```
@@ -12,7 +14,7 @@ Being these functions approximate, they may not suit all purposes and it is up t
 "rate" is the relative improvement of the "fast" version compared to the one in `libmath`.
 
 Function	|Range		|Number	| ABS Max Err	|REL Max Err(%)	|RMS Err	|Time	|Rate|
-----------------|--------------| ------| --------------|---------------| --------------|-------|-------| 
+----------------|--------------| ------| --------------|---------------| --------------|-------|-------|
 sinf       	|-3.14, 3.14	|500000	|  0.00000000	|  0.00000000	|  0.00000000	|262041	|1.00	|
 sinf_neon  	|-3.14, 3.14	|500000	|  0.00000083	|  0.85972977	|  0.00000041	|66440	|3.94	|
 cosf       	|-3.14, 3.14	|500000	|  0.00000000	|  0.00000000	|  0.00000000	|215722	|1.00	|

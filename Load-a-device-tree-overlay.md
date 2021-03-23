@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 Device tree overlays allow to change the functions assigned to the pins on the BeagleBone and PocketBeagle and enable the corresponding peripheral. Plenty of documentation is available elsewhere on what they are and how they work (e.g.: [this](http://derekmolloy.ie/gpios-on-the-beaglebone-black-using-device-tree-overlays/) is a good starting point).
 This document is an introduction on how to use them with Bela.
 
@@ -8,7 +10,7 @@ ls /lib/firmware
 in the examples below, we want to load the overlay `/lib/firmware/BB-UART4-00A0.dtbo`.
 Note that you will not be able to load any arbitrary device tree overlay: some pins are used and "owned" by Bela, as they are needed for the cape to work properly.
 
-To load a device tree overlay on Bela, you have to first find out what image you are on. To find out the current image, run 
+To load a device tree overlay on Bela, you have to first find out what image you are on. To find out the current image, run
 ```
 grep "Bela image" /etc/motd
 ```

@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 If you are one of the early adopters of Bela, then you probably wrote some programs whose API looked like
 
 ```
@@ -27,7 +29,7 @@ grep -RIl BeagleRT /path/to/your/project/s | xargs sed -i '.bak' s/BeagleRTConte
 ```
 uint32_t  analogChannels
 ```
-has been replaced by 
+has been replaced by
 ```
 const uint32_t  analogInChannels
 const uint32_t  analogOutChannels

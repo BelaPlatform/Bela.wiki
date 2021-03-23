@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 ### Pure Data
 
 [Pure Data Reference Card](https://puredata.info/docs/tutorials/pd-refcard)
