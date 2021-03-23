@@ -1,3 +1,5 @@
+# The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material has been superseded. [Click here](https://learn.bela.io/using-bela/advanced-topics/compiling-bela-projects-in-eclipse/) for the maintained version.
+
 **Contributions to this page are welcome**
 
 # Compiling Bela projects in Eclipse
