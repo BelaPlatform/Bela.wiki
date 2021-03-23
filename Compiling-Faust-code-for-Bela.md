@@ -1,3 +1,5 @@
+# The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material has been superseded. [Click here](https://learn.bela.io/using-bela/languages/faust-experimental/) for the maintained version.
+
 To be able to run Faust on Bela, you need to do some setup on your computer and on the Bela board. Faust generates some very large C++ files that may take forever (many minutes) to compile on the Bela board. It is therefore **highly recommended** that - before using Faust on Bela - you go through setting up `distcc` to get cross-builds happening, offloading the compilation task to the host computer. This is explained [here](https://gist.github.com/jarmitage/2a5dffbcfdd5532371f097e9bb80e4b0). However, this step is optional and for very small Faust projects you may be fine without it.
 
 So, here we go:
