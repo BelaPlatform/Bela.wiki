@@ -1,3 +1,5 @@
+# The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material has been superseded. [Click here](https://learn.bela.io/get-started-guide/) for the maintained version.
+
 # Getting started with Bela
 
 1. [Hardware Setup](#hardware-setup)
