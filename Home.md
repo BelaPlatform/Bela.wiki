@@ -38,7 +38,7 @@ Plus a handful of more experimental ways for the adventurous:
 
 * [ Csound on Bela](https://blog.bela.io/2019/05/03/bela-learn-csound/)
 
-* [[ Puredata and C++ ]]
+* [[ Puredata and C]]
 
 * [[ Compiling Bela projects in Eclipse]]
 
