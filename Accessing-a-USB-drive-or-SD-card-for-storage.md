@@ -1,3 +1,5 @@
+This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.
+
 To access data on a USB drive or SD card connected to Bela, the usual Linux way will work. Bela units that use a BeagleBone Black or Green, have an internal memory (eMMC) as well as support for an SD card. Bela and CTAG starter kits ship without an SD card, with the operating system stored in the eMMC. In this case, you can use an SD card for additional storage.
 
 In case you want the SD card to be accessible from your computer's operating system, as well as from Bela, you will have to format it to a filesystem that can be understood by both. If you have a Linux computer, then `ext4` will be the best choice. If you have Windows you may go for `NTFS` or `FAT32`. If you have macos, then you should probably use `FAT32` (unless you have special drivers installed that allow for R/W access to `NTFS` or `ext4` partitions). These operations can be performed from the host computer using OS-specific tools (e.g.: `Disk Utility` on macos, `fdisk`/`sfdisk` on Linux, and something else on Windows).
