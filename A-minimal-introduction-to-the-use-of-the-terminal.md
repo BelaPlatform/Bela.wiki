@@ -1,3 +1,5 @@
+This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.
+
 # A minimal introduction to the use of the terminal
 
 For the purpose of using these scripts, you do not need to be a terminal wizard. Here is a summary of the few instructions you will need. Open a terminal and go through the instructions below.
