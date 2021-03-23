@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 You may want to experiment around with the core code of Bela, if you decide to do so, be aware that you do so at YOUR OWN RISK.
 
 If you are familiar with the terminal, just ssh into the board, go to the `~/Bela` folder and hack the code in `core/`, `include/` and `pru/`.
