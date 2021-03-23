@@ -1,3 +1,5 @@
+# The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material has been superseded. [Click here](https://learn.bela.io/the-ide/) for the maintained version.
+
 # Bela IDE
 
 The Bela IDE (Integrated Development Environment) is browser-based. This means that you don't need to install any additional software to get it working - just open your browser and go to [http://192.168.7.2](http://192.168.7.2). There is no need for an internet connection.
