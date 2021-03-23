@@ -1,3 +1,5 @@
+# The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material has been superseded. [Click here](https://learn.bela.io/get-started-guide/say-hello-to-bela/) for the maintained version.
+
 # What is Bela?
 
 Bela is an open-source embedded computing platform developed for high quality, ultra-low latency interactive audio. Bela provides stereo audio, analogue and digital I/O in a single self-contained package. It combines the processing power of the [BeagleBone Black](https://beagleboard.org/black) embedded computer with the timing precision and connectivity of a microcontroller.
