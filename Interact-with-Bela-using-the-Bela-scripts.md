@@ -1,3 +1,5 @@
+# The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material has been superseded. [Click here](https://learn.bela.io/using-bela/technical-explainers/scripts/) for the maintained version.
+
 While the [[browser-based IDE|Building Bela projects with the IDE]] is the recommended method to run your code on Bela, you can alternatively use the available shell scripts in order to interact with the board via the command line interface.
 These scripts allow to access all the functions provided by the IDE and also a few extra ones.
 
