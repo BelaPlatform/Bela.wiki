@@ -1,3 +1,5 @@
+# The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material has been superseded. [Click here](https://learn.bela.io/using-bela/about-bela/bela-hardware/) for the maintained version.
+
 ![Pins](https://github.com/BelaPlatform/bela/wiki/Images/HARDWARE/pins_labelled_replaceme.png)
 
 Bela's audio capabilities make it the perfect platform for creating musical instruments, modular synths or audio effect boxes. On the cape you have the following:
