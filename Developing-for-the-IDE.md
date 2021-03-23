@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 In order to contribute to the development of the Bela IDE please follow these instructions to setup your workflow. The workflow is designed for a host running OS X but should also work with linux.
 
 Node.js version 6 or greater is required on the host computer.
