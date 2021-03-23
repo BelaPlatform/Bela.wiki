@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 # CTAG FACE and BEAST Multichannel Audio Systems
 
 Developed by Henrik Langer and Robert Manzke of [CTAG](https://hackaday.io/project/9634-ctag-face-and-beast-multichannel-audio-systems) Audio in collaboration with Bela, the [FACE](https://shop.bela.io/collections/ctag-multi-channel-audio-system/products/ctag-face) is a cape for the BeagleBone Black with 4 audio input channels and 8 audio output channels. The [BEAST](https://shop.bela.io/collections/ctag-multi-channel-audio-system/products/ctag-beast-cape), created by stacking two FACE capes on top of each other, doubles the amount of available audio I/O to 8 input channels and 16 output channels.
