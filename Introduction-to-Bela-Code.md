@@ -1,3 +1,5 @@
+# The Bela Wiki has moved to [learn.bela.io](https://learn.bela.io). This material has been superseded. [Click here](https://learn.bela.io/get-started-guide/hello-world/) for the maintained version.
+
 # Coding in Bela
 
 ## An introduction to audio and sensor processing on Bela
