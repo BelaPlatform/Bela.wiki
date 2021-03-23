@@ -1,3 +1,5 @@
+**This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.**
+
 The connectors we used for audio input and the headphone output on the Bela and BelaMini cape, as well as the CTAG breakouts are standard three-way Molex-style crimp housings with 2.54mm pitch, like [these](http://uk.rs-online.com/web/p/pcb-connector-housings/6795375/). The speaker outputs use two-way Molex-style crimp housings with 2.54mm pitch, like [these](https://uk.rs-online.com/web/p/pcb-connector-housings/2964934/). You can also use female jumpers instead if you like, such as [these](http://uk.rs-online.com/web/p/products/7916454/?tpr=1). If you are stacking a PCB on top, you could use a socket header such as [this](https://uk.rs-online.com/web/p/pcb-sockets/7655610/). 
 
 Pre-assembled audio connectors with a Molex-style connector on one end and a 3.5mm stereo female socket at the other come with every Bela board, and spares can be purchased directly from our [online shop](https://shop.bela.io/collections/extras/products/audio-adapter-cables).
