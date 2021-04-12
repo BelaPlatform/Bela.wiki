@@ -1,4 +1,4 @@
-This material has been superseded.  Visit [learn.bela.io](https://learn.bela.io) for the maintained version.
+This material has been superseded. Visit [https://learn.bela.io/using-bela/bela-techniques/accessing-a-usb-drive/](https://learn.bela.io/using-bela/bela-techniques/accessing-a-usb-drive/) for the maintained version.
 
 To access data on a USB drive or SD card connected to Bela, the usual Linux way will work. Bela units that use a BeagleBone Black or Green, have an internal memory (eMMC) as well as support for an SD card. Bela and CTAG starter kits ship without an SD card, with the operating system stored in the eMMC. In this case, you can use an SD card for additional storage.
 
