@@ -109,17 +109,24 @@ Salt comes with a white aluminium face plate pre-installed and one spare clear a
 
 ## Updating Salt
 
-If you want to update your Salt, follow the instructions [here](https://github.com/BelaPlatform/Bela/wiki/Updating-Bela) to update your board, just like a regular Bela.
+If you want to update your Salt, follow the instructions [here](https://github.com/BelaPlatform/Bela/wiki/Updating-Bela) to update your board, just like a regular Bela. If you are flashing a new image altogether, also follow the instructions below:
 
 ### Advanced: build a Salt image
 
 If you want to build a Salt image from scratch, or if you update your image and want to make it salty again, you will have to:
 - grab an image release (v0.3.3 or above) from https://github.com/BelaPlatform/bela-image-builder/releases
 - flash it on an SD card (see [here](Manage-your-SD-card#flashing-the-bela-image))
-- update the code on your board as explained in the previous section
-- boot the board with that image and the new code and run `/root/Bela/scripts/make_salt.sh`. This will change a configuration file in `/root/.bela/belaconfig` so that the board is recognized as "Salt".
+- boot the board with the new image. If you are using a brand new BeagleBone Green (i.e.: one that has not been previously flashed with a Bela image), follow the instructions [here](https://learn.bela.io/using-bela/about-bela/troubleshooting-guide/#problems-booting-bela-from-the-sd-card) to force it to boot from the SD card.
+- boot the board with the new image and open the IDE. Run the following in the console at the bottom of the IDE (one line at a time):
+```
+/root/Bela/scripts/make_salt.sh # This will change a configuration file in `/root/.bela/belaconfig` so that the board is recognized as "Salt".
+sed s/400000/100000/ /opt/bb.org-overlays/src/arm/BB-BELA-00A1.dts
+rm -rf /opt/bb.org-overlays/src/arm/BB-BELA-00A1.dtbo
+make -C /opt/bb.org-overlays/ all install
+```
 - optionally:
-  - in order to copy the Salt examples to the `projects/` folder and make them runnable in a loop at startup, run on the board:
+  - to copy the content of the SD card to the eMMC (internal memory), follow the instructions [here](https://learn.bela.io/using-bela/bela-techniques/managing-your-sd-card/#flashing-the-emmc)
+  - in order to copy the Salt examples to the `projects/` folder and make them run in a loop at startup, run on the board:
 ```
 /root/Bela/scripts/make_salt.sh --examples
 ```
