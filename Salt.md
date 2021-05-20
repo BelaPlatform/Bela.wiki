@@ -119,10 +119,10 @@ If you want to build a Salt image from scratch, or if you update your image and 
 - boot the board with the new image. If you are using a brand new BeagleBone Green (i.e.: one that has not been previously flashed with a Bela image), follow the instructions [here](https://learn.bela.io/using-bela/about-bela/troubleshooting-guide/#problems-booting-bela-from-the-sd-card) to force it to boot from the SD card.
 - boot the board with the new image and open the IDE. Run the following in the console at the bottom of the IDE (one line at a time):
 ```
-/root/Bela/scripts/make_salt.sh # This will change a configuration file in `/root/.bela/belaconfig` so that the board is recognized as "Salt".
-sed s/400000/100000/ /opt/bb.org-overlays/src/arm/BB-BELA-00A1.dts
-rm -rf /opt/bb.org-overlays/src/arm/BB-BELA-00A1.dtbo
-make -C /opt/bb.org-overlays/ all install
+/root/Bela/scripts/make_salt.sh # updates `/root/.bela/belaconfig`
+sed s/400000/100000/ /opt/bb.org-overlays/src/arm/BB-BELA-00A1.dts # slows down the I2C bus, so it works with newer BBGs
+rm -rf /opt/bb.org-overlays/src/arm/BB-BELA-00A1.dtbo # remove old overlay
+make -C /opt/bb.org-overlays/ all install # rebuild and install the overlay
 ```
 - optionally:
   - to copy the content of the SD card to the eMMC (internal memory), follow the instructions [here](https://learn.bela.io/using-bela/bela-techniques/managing-your-sd-card/#flashing-the-emmc)
