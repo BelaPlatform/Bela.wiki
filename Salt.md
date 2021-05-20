@@ -120,9 +120,10 @@ If you want to build a Salt image from scratch, or if you update your image and 
 - boot the board with the new image and open the IDE. Run the following in the console at the bottom of the IDE (one line at a time):
 ```
 /root/Bela/scripts/make_salt.sh # updates `/root/.bela/belaconfig`
-sed s/400000/100000/ /opt/bb.org-overlays/src/arm/BB-BELA-00A1.dts # slows down the I2C bus, so it works with newer BBGs
+sed -i s/400000/100000/ /opt/bb.org-overlays/src/arm/BB-BELA-00A1.dts # slows down the I2C bus, so it works with newer BBGs
 rm -rf /opt/bb.org-overlays/src/arm/BB-BELA-00A1.dtbo # remove old overlay
 make -C /opt/bb.org-overlays/ all install # rebuild and install the overlay
+reboot # reboot the board gracefully
 ```
 - optionally:
   - to copy the content of the SD card to the eMMC (internal memory), follow the instructions [here](https://learn.bela.io/using-bela/bela-techniques/managing-your-sd-card/#flashing-the-emmc)
