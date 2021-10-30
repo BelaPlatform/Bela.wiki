@@ -34,7 +34,7 @@ In order to add custom functionalities to the Pd wrapper, or modify the existing
 If they contain a definition of the `render(BelaContext*, void*)` function, then the [`core/default_libpd_render.cpp`](https://github.com/BelaPlatform/Bela/tree/master/core/default_libpd_render.cpp) file will not be used and your files will be used instead.
 * `heavy`: if you provide `.c` or `.cpp` files in the `heavy/` folder within the folder that contains your `_main.pd` file, then the [`scripts/hvresources/render.cpp`](https://github.com/BelaPlatform/Bela/tree/master/scripts/hvresources/render.cpp) file will not be used during the build and your files will be used instead.
 
-An example project which is structured this way is [`examples/08-PureData/customRender/`](https://github.com/BelaPlatform/Bela/tree/master/examples/08-PureData/customRender).
+An example project which is structured this way is [`examples/PureData/customRender/`](https://github.com/BelaPlatform/Bela/tree/master/examples/PureData/customRender).
 
 You are strongly encouraged to refer to the documentation for the [`libpd` API](https://github.com/libpd/libpd/wiki/libpd) or the [`heavy` API](https://enzienaudio.com/docs/index.html#12.c) and to the default wrappers provided by the Bela code as a starting point for your own customized wrappers.
 
