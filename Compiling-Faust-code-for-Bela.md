@@ -42,6 +42,7 @@ There is no compulsory step to do to prepare the board. There are two optional s
 - download [this file](files/libHTTPDFaust.zip), a pre-compiled version of the http library that comes with Faust
 ```
 unzip libHTTPDFaust.zip
+ssh root@bela.local rm -rf /usr/local/lib/libHTTPDFaust.*
 scp libHTTPDFaust.so.*.* libHTTPDFaust.a root@bela.local:/usr/local/lib/
 ssh root@bela.local "cd /usr/local/lib && ldconfig && ln -s libHTTPDFaust.so.? libHTTPDFaust.so"
 ```
