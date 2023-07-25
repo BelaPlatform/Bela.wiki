@@ -110,6 +110,22 @@ On the PocketBeagle (BelaMini):
 "P1.04", 0xec 0x27 /* MODE7 | INPUT | GPIO2[25], red LED */
 ```
 
+## Bela cape Rev C
+
+On Bela cape rev C, also these pins are used:
+```
+"P8.32" is the reset pin for the analog I/O ADC and DAC
+"P8.33" is the data out line for the DAC.
+"P8.34" and "P8.38" are used for the on-board bi-color LED.
+```
+
+## BelaMini Rev C
+
+On BelaMini Rev C, the following pin is also used:
+```
+"P2.17" is the reset pin for the analog input ADC
+```
+
 ## I2C1 header (broken out to the molex connector on the Bela cape but unused on the board)
 
 ```
